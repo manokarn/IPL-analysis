@@ -1,0 +1,3369 @@
+Match_ID,Team,Player,Runs
+1426265,Punjab Kings,Atharva Taide,15
+1426265,Punjab Kings,JM Bairstow,15
+1426265,Punjab Kings,P Simran Singh,10
+1426265,Punjab Kings,SM Curran,6
+1426265,Punjab Kings,JM Sharma,29
+1426265,Punjab Kings,Shashank Singh,9
+1426265,Punjab Kings,LS Livingstone,21
+1426265,Punjab Kings,Ashutosh Sharma,31
+1426265,Punjab Kings,Harpreet Brar,3
+1426265,Rajasthan Royals,YBK Jaiswal,39
+1426265,Rajasthan Royals,Tanush Kotian,24
+1426265,Rajasthan Royals,SV Samson,18
+1426265,Rajasthan Royals,R Parag,23
+1426265,Rajasthan Royals,Dhruv Jurel,6
+1426265,Rajasthan Royals,SO Hetmyer,27
+1426265,Rajasthan Royals,R Powell,11
+1426265,Rajasthan Royals,KA Maharaj,1
+1426271,Mumbai Indians,Ishan Kishan,8
+1426271,Mumbai Indians,RG Sharma,36
+1426271,Mumbai Indians,SA Yadav,78
+1426271,Mumbai Indians,Tilak Varma,34
+1426271,Mumbai Indians,HH Pandya,10
+1426271,Mumbai Indians,TH David,14
+1426271,Mumbai Indians,R Shepherd,1
+1426271,Mumbai Indians,Mohammad Nabi,0
+1426271,Punjab Kings,SM Curran,6
+1426271,Punjab Kings,P Simran Singh,0
+1426271,Punjab Kings,RR Rossouw,1
+1426271,Punjab Kings,LS Livingstone,1
+1426271,Punjab Kings,Shashank Singh,41
+1426271,Punjab Kings,Harpreet Singh,13
+1426271,Punjab Kings,JM Sharma,9
+1426271,Punjab Kings,Ashutosh Sharma,61
+1426271,Punjab Kings,Harpreet Brar,21
+1426271,Punjab Kings,HV Patel,1
+1426271,Punjab Kings,K Rabada,8
+1473502,Lucknow Super Giants,AK Markram,36
+1473502,Lucknow Super Giants,MR Marsh,117
+1473502,Lucknow Super Giants,N Pooran,56
+1473502,Lucknow Super Giants,RR Pant,16
+1473502,Gujarat Titans,B Sai Sudharsan,21
+1473502,Gujarat Titans,Shubman Gill,35
+1473502,Gujarat Titans,JC Buttler,33
+1473502,Gujarat Titans,SE Rutherford,38
+1473502,Gujarat Titans,M Shahrukh Khan,57
+1473502,Gujarat Titans,R Tewatia,2
+1473502,Gujarat Titans,Arshad Khan,1
+1473502,Gujarat Titans,Rashid Khan,4
+1473502,Gujarat Titans,K Rabada,2
+1473502,Gujarat Titans,R Sai Kishore,1
+1473489,Royal Challengers Bengaluru,JG Bethell,55
+1473489,Royal Challengers Bengaluru,V Kohli,62
+1473489,Royal Challengers Bengaluru,D Padikkal,17
+1473489,Royal Challengers Bengaluru,RM Patidar,11
+1473489,Royal Challengers Bengaluru,JM Sharma,7
+1473489,Royal Challengers Bengaluru,TH David,2
+1473489,Royal Challengers Bengaluru,R Shepherd,53
+1473489,Chennai Super Kings,A Mhatre,94
+1473489,Chennai Super Kings,SK Rasheed,14
+1473489,Chennai Super Kings,SM Curran,5
+1473489,Chennai Super Kings,RA Jadeja,77
+1473489,Chennai Super Kings,D Brevis,0
+1473489,Chennai Super Kings,MS Dhoni,12
+1473489,Chennai Super Kings,S Dube,8
+1426311,Sunrisers Hyderabad,TM Head,34
+1426311,Sunrisers Hyderabad,Abhishek Sharma,12
+1426311,Sunrisers Hyderabad,RA Tripathi,37
+1426311,Sunrisers Hyderabad,AK Markram,1
+1426311,Sunrisers Hyderabad,H Klaasen,50
+1426311,Sunrisers Hyderabad,Nithish Kumar Reddy,5
+1426311,Sunrisers Hyderabad,Abdul Samad,0
+1426311,Sunrisers Hyderabad,Shahbaz Ahmed,18
+1426311,Sunrisers Hyderabad,PJ Cummins,5
+1426311,Sunrisers Hyderabad,JD Unadkat,5
+1426311,Rajasthan Royals,YBK Jaiswal,42
+1426311,Rajasthan Royals,T Kohler-Cadmore,10
+1426311,Rajasthan Royals,SV Samson,10
+1426311,Rajasthan Royals,R Parag,6
+1426311,Rajasthan Royals,Dhruv Jurel,56
+1426311,Rajasthan Royals,R Ashwin,0
+1426311,Rajasthan Royals,SO Hetmyer,4
+1426311,Rajasthan Royals,R Powell,6
+1426311,Rajasthan Royals,TA Boult,0
+1426305,Lucknow Super Giants,KL Rahul,55
+1426305,Lucknow Super Giants,D Padikkal,0
+1426305,Lucknow Super Giants,MP Stoinis,28
+1426305,Lucknow Super Giants,DJ Hooda,11
+1426305,Lucknow Super Giants,N Pooran,75
+1426305,Lucknow Super Giants,Arshad Khan,0
+1426305,Lucknow Super Giants,KH Pandya,12
+1426305,Lucknow Super Giants,A Badoni,22
+1426305,Mumbai Indians,RG Sharma,68
+1426305,Mumbai Indians,D Brevis,23
+1426305,Mumbai Indians,SA Yadav,0
+1426305,Mumbai Indians,Ishan Kishan,14
+1426305,Mumbai Indians,HH Pandya,16
+1426305,Mumbai Indians,N Wadhera,1
+1426305,Mumbai Indians,Naman Dhir,62
+1426305,Mumbai Indians,R Shepherd,1
+1473462,Chennai Super Kings,R Ravindra,4
+1473462,Chennai Super Kings,DP Conway,12
+1473462,Chennai Super Kings,RA Tripathi,16
+1473462,Chennai Super Kings,V Shankar,29
+1473462,Chennai Super Kings,S Dube,31
+1473462,Chennai Super Kings,R Ashwin,1
+1473462,Chennai Super Kings,RA Jadeja,0
+1473462,Chennai Super Kings,DJ Hooda,0
+1473462,Chennai Super Kings,MS Dhoni,1
+1473462,Chennai Super Kings,Noor Ahmad,1
+1473462,Chennai Super Kings,A Kamboj,3
+1473462,Kolkata Knight Riders,Q de Kock,23
+1473462,Kolkata Knight Riders,SP Narine,44
+1473462,Kolkata Knight Riders,AM Rahane,20
+1473462,Kolkata Knight Riders,RK Singh,15
+1473476,Gujarat Titans,B Sai Sudharsan,52
+1473476,Gujarat Titans,Shubman Gill,90
+1473476,Gujarat Titans,JC Buttler,41
+1473476,Gujarat Titans,R Tewatia,0
+1473476,Gujarat Titans,M Shahrukh Khan,11
+1473476,Kolkata Knight Riders,Rahmanullah Gurbaz,1
+1473476,Kolkata Knight Riders,SP Narine,17
+1473476,Kolkata Knight Riders,AM Rahane,50
+1473476,Kolkata Knight Riders,VR Iyer,14
+1473476,Kolkata Knight Riders,RK Singh,17
+1473476,Kolkata Knight Riders,AD Russell,21
+1473476,Kolkata Knight Riders,Ramandeep Singh,1
+1473476,Kolkata Knight Riders,MM Ali,0
+1473476,Kolkata Knight Riders,A Raghuvanshi,27
+1473476,Kolkata Knight Riders,Harshit Rana,1
+1473477,Lucknow Super Giants,AK Markram,52
+1473477,Lucknow Super Giants,MR Marsh,45
+1473477,Lucknow Super Giants,N Pooran,9
+1473477,Lucknow Super Giants,Abdul Samad,2
+1473477,Lucknow Super Giants,DA Miller,14
+1473477,Lucknow Super Giants,A Badoni,36
+1473477,Lucknow Super Giants,RR Pant,0
+1473477,Delhi Capitals,Abishek Porel,51
+1473477,Delhi Capitals,KK Nair,15
+1473477,Delhi Capitals,KL Rahul,57
+1473477,Delhi Capitals,AR Patel,34
+1473463,Gujarat Titans,B Sai Sudharsan,56
+1473463,Gujarat Titans,Shubman Gill,60
+1473463,Gujarat Titans,JC Buttler,16
+1473463,Gujarat Titans,Washington Sundar,2
+1473463,Gujarat Titans,SE Rutherford,22
+1473463,Gujarat Titans,M Shahrukh Khan,11
+1473463,Gujarat Titans,R Tewatia,0
+1473463,Gujarat Titans,Rashid Khan,4
+1473463,Lucknow Super Giants,AK Markram,58
+1473463,Lucknow Super Giants,RR Pant,21
+1473463,Lucknow Super Giants,N Pooran,61
+1473463,Lucknow Super Giants,A Badoni,28
+1473463,Lucknow Super Giants,DA Miller,7
+1473463,Lucknow Super Giants,Abdul Samad,2
+1426310,Royal Challengers Bengaluru,V Kohli,33
+1426310,Royal Challengers Bengaluru,F du Plessis,17
+1426310,Royal Challengers Bengaluru,C Green,27
+1426310,Royal Challengers Bengaluru,RM Patidar,34
+1426310,Royal Challengers Bengaluru,GJ Maxwell,0
+1426310,Royal Challengers Bengaluru,MK Lomror,32
+1426310,Royal Challengers Bengaluru,KD Karthik,11
+1426310,Royal Challengers Bengaluru,Swapnil Singh,9
+1426310,Royal Challengers Bengaluru,KV Sharma,5
+1426310,Rajasthan Royals,YBK Jaiswal,45
+1426310,Rajasthan Royals,T Kohler-Cadmore,20
+1426310,Rajasthan Royals,SV Samson,17
+1426310,Rajasthan Royals,R Parag,36
+1426310,Rajasthan Royals,Dhruv Jurel,8
+1426310,Rajasthan Royals,SO Hetmyer,26
+1426310,Rajasthan Royals,R Powell,16
+1473488,Gujarat Titans,B Sai Sudharsan,48
+1473488,Gujarat Titans,Shubman Gill,76
+1473488,Gujarat Titans,JC Buttler,64
+1473488,Gujarat Titans,Washington Sundar,21
+1473488,Gujarat Titans,M Shahrukh Khan,6
+1473488,Gujarat Titans,R Tewatia,6
+1473488,Gujarat Titans,Rashid Khan,0
+1473488,Sunrisers Hyderabad,TM Head,20
+1473488,Sunrisers Hyderabad,Abhishek Sharma,74
+1473488,Sunrisers Hyderabad,Ishan Kishan,13
+1473488,Sunrisers Hyderabad,H Klaasen,23
+1473488,Sunrisers Hyderabad,Aniket Verma,3
+1473488,Sunrisers Hyderabad,Nithish Kumar Reddy,21
+1473488,Sunrisers Hyderabad,PHKD Mendis,0
+1473488,Sunrisers Hyderabad,PJ Cummins,19
+1473503,Sunrisers Hyderabad,Abhishek Sharma,34
+1473503,Sunrisers Hyderabad,TM Head,17
+1473503,Sunrisers Hyderabad,H Klaasen,24
+1473503,Sunrisers Hyderabad,Ishan Kishan,94
+1473503,Sunrisers Hyderabad,Aniket Verma,26
+1473503,Sunrisers Hyderabad,Nithish Kumar Reddy,4
+1473503,Sunrisers Hyderabad,A Manohar,12
+1473503,Sunrisers Hyderabad,PJ Cummins,13
+1473503,Royal Challengers Bengaluru,PD Salt,62
+1473503,Royal Challengers Bengaluru,V Kohli,43
+1473503,Royal Challengers Bengaluru,MA Agarwal,11
+1473503,Royal Challengers Bengaluru,RM Patidar,18
+1473503,Royal Challengers Bengaluru,JM Sharma,24
+1473503,Royal Challengers Bengaluru,R Shepherd,0
+1473503,Royal Challengers Bengaluru,TH David,1
+1473503,Royal Challengers Bengaluru,KH Pandya,8
+1473503,Royal Challengers Bengaluru,B Kumar,3
+1473503,Royal Challengers Bengaluru,Yash Dayal,3
+1473503,Royal Challengers Bengaluru,L Ngidi,0
+1426270,Gujarat Titans,WP Saha,2
+1426270,Gujarat Titans,Shubman Gill,8
+1426270,Gujarat Titans,B Sai Sudharsan,12
+1426270,Gujarat Titans,DA Miller,2
+1426270,Gujarat Titans,A Manohar,8
+1426270,Gujarat Titans,R Tewatia,10
+1426270,Gujarat Titans,M Shahrukh Khan,0
+1426270,Gujarat Titans,Rashid Khan,31
+1426270,Gujarat Titans,MM Sharma,2
+1426270,Gujarat Titans,Noor Ahmad,1
+1426270,Gujarat Titans,SH Johnson,1
+1426270,Delhi Capitals,PP Shaw,7
+1426270,Delhi Capitals,J Fraser-McGurk,20
+1426270,Delhi Capitals,SD Hope,19
+1426270,Delhi Capitals,Abishek Porel,15
+1426270,Delhi Capitals,RR Pant,16
+1426270,Delhi Capitals,Sumit Kumar,9
+1426264,Lucknow Super Giants,Q de Kock,19
+1426264,Lucknow Super Giants,KL Rahul,39
+1426264,Lucknow Super Giants,D Padikkal,3
+1426264,Lucknow Super Giants,MP Stoinis,8
+1426264,Lucknow Super Giants,N Pooran,0
+1426264,Lucknow Super Giants,DJ Hooda,10
+1426264,Lucknow Super Giants,A Badoni,55
+1426264,Lucknow Super Giants,KH Pandya,3
+1426264,Lucknow Super Giants,Arshad Khan,20
+1426264,Delhi Capitals,PP Shaw,32
+1426264,Delhi Capitals,DA Warner,8
+1426264,Delhi Capitals,J Fraser-McGurk,55
+1426264,Delhi Capitals,RR Pant,41
+1426264,Delhi Capitals,T Stubbs,15
+1426264,Delhi Capitals,SD Hope,11
+1426299,Rajasthan Royals,YBK Jaiswal,24
+1426299,Rajasthan Royals,JC Buttler,21
+1426299,Rajasthan Royals,SV Samson,15
+1426299,Rajasthan Royals,R Parag,47
+1426299,Rajasthan Royals,Dhruv Jurel,28
+1426299,Rajasthan Royals,SB Dubey,0
+1426299,Rajasthan Royals,R Ashwin,1
+1426299,Chennai Super Kings,R Ravindra,27
+1426299,Chennai Super Kings,RD Gaikwad,42
+1426299,Chennai Super Kings,DJ Mitchell,22
+1426299,Chennai Super Kings,MM Ali,10
+1426299,Chennai Super Kings,S Dube,18
+1426299,Chennai Super Kings,RA Jadeja,5
+1426299,Chennai Super Kings,Sameer Rizvi,15
+1426272,Chennai Super Kings,AM Rahane,36
+1426272,Chennai Super Kings,R Ravindra,0
+1426272,Chennai Super Kings,RD Gaikwad,17
+1426272,Chennai Super Kings,RA Jadeja,57
+1426272,Chennai Super Kings,S Dube,3
+1426272,Chennai Super Kings,Sameer Rizvi,1
+1426272,Chennai Super Kings,MM Ali,30
+1426272,Chennai Super Kings,MS Dhoni,28
+1426272,Lucknow Super Giants,Q de Kock,54
+1426272,Lucknow Super Giants,KL Rahul,82
+1426272,Lucknow Super Giants,N Pooran,23
+1426272,Lucknow Super Giants,MP Stoinis,8
+1426266,Lucknow Super Giants,Q de Kock,10
+1426266,Lucknow Super Giants,KL Rahul,39
+1426266,Lucknow Super Giants,DJ Hooda,8
+1426266,Lucknow Super Giants,A Badoni,29
+1426266,Lucknow Super Giants,MP Stoinis,10
+1426266,Lucknow Super Giants,N Pooran,45
+1426266,Lucknow Super Giants,KH Pandya,7
+1426266,Lucknow Super Giants,Arshad Khan (2),5
+1426266,Kolkata Knight Riders,PD Salt,89
+1426266,Kolkata Knight Riders,SP Narine,6
+1426266,Kolkata Knight Riders,A Raghuvanshi,7
+1426266,Kolkata Knight Riders,SS Iyer,38
+1473501,Mumbai Indians,RD Rickelton,25
+1473501,Mumbai Indians,RG Sharma,5
+1473501,Mumbai Indians,WG Jacks,21
+1473501,Mumbai Indians,SA Yadav,73
+1473501,Mumbai Indians,Tilak Varma,27
+1473501,Mumbai Indians,HH Pandya,3
+1473501,Mumbai Indians,Naman Dhir,24
+1473501,Delhi Capitals,KL Rahul,11
+1473501,Delhi Capitals,F du Plessis,6
+1473501,Delhi Capitals,Abishek Porel,6
+1473501,Delhi Capitals,Sameer Rizvi,39
+1473501,Delhi Capitals,V Nigam,20
+1473501,Delhi Capitals,T Stubbs,2
+1473501,Delhi Capitals,Ashutosh Sharma,18
+1473501,Delhi Capitals,M Tiwari,3
+1473501,Delhi Capitals,PVD Chameera,8
+1473501,Delhi Capitals,Kuldeep Yadav,7
+1473501,Delhi Capitals,Mustafizur Rahman,0
+1426306,Royal Challengers Bengaluru,V Kohli,47
+1426306,Royal Challengers Bengaluru,F du Plessis,54
+1426306,Royal Challengers Bengaluru,RM Patidar,41
+1426306,Royal Challengers Bengaluru,C Green,38
+1426306,Royal Challengers Bengaluru,KD Karthik,14
+1426306,Royal Challengers Bengaluru,GJ Maxwell,16
+1426306,Royal Challengers Bengaluru,MK Lomror,0
+1426306,Chennai Super Kings,RD Gaikwad,0
+1426306,Chennai Super Kings,DJ Mitchell,4
+1426306,Chennai Super Kings,R Ravindra,61
+1426306,Chennai Super Kings,AM Rahane,33
+1426306,Chennai Super Kings,S Dube,7
+1426306,Chennai Super Kings,RA Jadeja,42
+1426306,Chennai Super Kings,MJ Santner,3
+1426306,Chennai Super Kings,MS Dhoni,25
+1426306,Chennai Super Kings,SN Thakur,1
+1473449,Kolkata Knight Riders,Q de Kock,1
+1473449,Kolkata Knight Riders,SP Narine,0
+1473449,Kolkata Knight Riders,AM Rahane,11
+1473449,Kolkata Knight Riders,A Raghuvanshi,26
+1473449,Kolkata Knight Riders,VR Iyer,3
+1473449,Kolkata Knight Riders,RK Singh,17
+1473449,Kolkata Knight Riders,MK Pandey,19
+1473449,Kolkata Knight Riders,AD Russell,5
+1473449,Kolkata Knight Riders,Ramandeep Singh,22
+1473449,Kolkata Knight Riders,Harshit Rana,4
+1473449,Kolkata Knight Riders,SH Johnson,1
+1473449,Mumbai Indians,RG Sharma,13
+1473449,Mumbai Indians,RD Rickelton,62
+1473449,Mumbai Indians,WG Jacks,16
+1473449,Mumbai Indians,SA Yadav,27
+1426312,Sunrisers Hyderabad,Abhishek Sharma,2
+1426312,Sunrisers Hyderabad,RA Tripathi,9
+1426312,Sunrisers Hyderabad,TM Head,0
+1426312,Sunrisers Hyderabad,AK Markram,20
+1426312,Sunrisers Hyderabad,Nithish Kumar Reddy,13
+1426312,Sunrisers Hyderabad,H Klaasen,16
+1426312,Sunrisers Hyderabad,Shahbaz Ahmed,8
+1426312,Sunrisers Hyderabad,Abdul Samad,4
+1426312,Sunrisers Hyderabad,PJ Cummins,24
+1426312,Sunrisers Hyderabad,JD Unadkat,4
+1426312,Sunrisers Hyderabad,B Kumar,0
+1426312,Kolkata Knight Riders,Rahmanullah Gurbaz,39
+1426312,Kolkata Knight Riders,SP Narine,6
+1426312,Kolkata Knight Riders,VR Iyer,52
+1426312,Kolkata Knight Riders,SS Iyer,6
+1473475,Chennai Super Kings,SK Rasheed,19
+1473475,Chennai Super Kings,R Ravindra,5
+1473475,Chennai Super Kings,A Mhatre,32
+1473475,Chennai Super Kings,RA Jadeja,53
+1473475,Chennai Super Kings,S Dube,50
+1473475,Chennai Super Kings,MS Dhoni,4
+1473475,Chennai Super Kings,J Overton,4
+1473475,Mumbai Indians,RD Rickelton,24
+1473475,Mumbai Indians,RG Sharma,76
+1473475,Mumbai Indians,SA Yadav,68
+1473461,Royal Challengers Bengaluru,PD Salt,37
+1473461,Royal Challengers Bengaluru,V Kohli,22
+1473461,Royal Challengers Bengaluru,D Padikkal,1
+1473461,Royal Challengers Bengaluru,RM Patidar,25
+1473461,Royal Challengers Bengaluru,LS Livingstone,4
+1473461,Royal Challengers Bengaluru,JM Sharma,3
+1473461,Royal Challengers Bengaluru,KH Pandya,18
+1473461,Royal Challengers Bengaluru,TH David,37
+1473461,Royal Challengers Bengaluru,B Kumar,1
+1473461,Delhi Capitals,F du Plessis,2
+1473461,Delhi Capitals,J Fraser-McGurk,7
+1473461,Delhi Capitals,KL Rahul,93
+1473461,Delhi Capitals,Abishek Porel,7
+1473461,Delhi Capitals,AR Patel,15
+1473461,Delhi Capitals,T Stubbs,38
+1473460,Gujarat Titans,B Sai Sudharsan,82
+1473460,Gujarat Titans,Shubman Gill,2
+1473460,Gujarat Titans,JC Buttler,36
+1473460,Gujarat Titans,M Shahrukh Khan,36
+1473460,Gujarat Titans,SE Rutherford,7
+1473460,Gujarat Titans,R Tewatia,24
+1473460,Gujarat Titans,Rashid Khan,12
+1473460,Rajasthan Royals,YBK Jaiswal,6
+1473460,Rajasthan Royals,SV Samson,41
+1473460,Rajasthan Royals,N Rana,1
+1473460,Rajasthan Royals,R Parag,26
+1473460,Rajasthan Royals,Dhruv Jurel,5
+1473460,Rajasthan Royals,SO Hetmyer,52
+1473460,Rajasthan Royals,SB Dubey,1
+1473460,Rajasthan Royals,JC Archer,4
+1473460,Rajasthan Royals,M Theekshana,5
+1473460,Rajasthan Royals,TU Deshpande,3
+1473460,Rajasthan Royals,Sandeep Sharma,6
+1473474,Punjab Kings,Priyansh Arya,22
+1473474,Punjab Kings,P Simran Singh,33
+1473474,Punjab Kings,SS Iyer,6
+1473474,Punjab Kings,JP Inglis,29
+1473474,Punjab Kings,N Wadhera,5
+1473474,Punjab Kings,Shashank Singh,31
+1473474,Punjab Kings,MP Stoinis,1
+1473474,Punjab Kings,M Jansen,25
+1473474,Royal Challengers Bengaluru,PD Salt,1
+1473474,Royal Challengers Bengaluru,V Kohli,73
+1473474,Royal Challengers Bengaluru,D Padikkal,61
+1473474,Royal Challengers Bengaluru,RM Patidar,12
+1473474,Royal Challengers Bengaluru,JM Sharma,11
+1473448,Rajasthan Royals,YBK Jaiswal,4
+1473448,Rajasthan Royals,N Rana,81
+1473448,Rajasthan Royals,SV Samson,20
+1473448,Rajasthan Royals,R Parag,37
+1473448,Rajasthan Royals,Dhruv Jurel,3
+1473448,Rajasthan Royals,PWH de Silva,4
+1473448,Rajasthan Royals,SO Hetmyer,19
+1473448,Rajasthan Royals,JC Archer,0
+1473448,Rajasthan Royals,K Kartikeya,1
+1473448,Rajasthan Royals,M Theekshana,2
+1473448,Rajasthan Royals,TU Deshpande,1
+1473448,Chennai Super Kings,R Ravindra,0
+1473448,Chennai Super Kings,RD Gaikwad,63
+1473448,Chennai Super Kings,RA Tripathi,23
+1473448,Chennai Super Kings,S Dube,18
+1473448,Chennai Super Kings,V Shankar,9
+1473448,Chennai Super Kings,RA Jadeja,32
+1473448,Chennai Super Kings,MS Dhoni,16
+1473448,Chennai Super Kings,J Overton,11
+1426307,Punjab Kings,Atharva Taide,46
+1426307,Punjab Kings,P Simran Singh,71
+1426307,Punjab Kings,RR Rossouw,49
+1426307,Punjab Kings,Shashank Singh,2
+1426307,Punjab Kings,JM Sharma,32
+1426307,Punjab Kings,Ashutosh Sharma,2
+1426307,Punjab Kings,Shivam Singh,2
+1426307,Sunrisers Hyderabad,TM Head,0
+1426307,Sunrisers Hyderabad,RA Tripathi,33
+1426307,Sunrisers Hyderabad,Abhishek Sharma,66
+1426307,Sunrisers Hyderabad,Nithish Kumar Reddy,37
+1426307,Sunrisers Hyderabad,H Klaasen,42
+1426307,Sunrisers Hyderabad,Shahbaz Ahmed,3
+1426307,Sunrisers Hyderabad,Abdul Samad,11
+1426307,Sunrisers Hyderabad,Sanvir Singh,6
+1473500,Chennai Super Kings,A Mhatre,43
+1473500,Chennai Super Kings,DP Conway,10
+1473500,Chennai Super Kings,Urvil Patel,0
+1473500,Chennai Super Kings,R Ashwin,13
+1473500,Chennai Super Kings,RA Jadeja,1
+1473500,Chennai Super Kings,D Brevis,42
+1473500,Chennai Super Kings,S Dube,39
+1473500,Chennai Super Kings,MS Dhoni,16
+1473500,Chennai Super Kings,A Kamboj,5
+1473500,Chennai Super Kings,Noor Ahmad,2
+1473500,Rajasthan Royals,YBK Jaiswal,36
+1473500,Rajasthan Royals,V Suryavanshi,57
+1473500,Rajasthan Royals,SV Samson,41
+1473500,Rajasthan Royals,R Parag,3
+1473500,Rajasthan Royals,Dhruv Jurel,31
+1473500,Rajasthan Royals,SO Hetmyer,12
+1426267,Chennai Super Kings,AM Rahane,5
+1426267,Chennai Super Kings,R Ravindra,21
+1426267,Chennai Super Kings,RD Gaikwad,69
+1426267,Chennai Super Kings,S Dube,66
+1426267,Chennai Super Kings,DJ Mitchell,17
+1426267,Chennai Super Kings,MS Dhoni,20
+1426267,Mumbai Indians,RG Sharma,105
+1426267,Mumbai Indians,Ishan Kishan,23
+1426267,Mumbai Indians,SA Yadav,0
+1426267,Mumbai Indians,Tilak Varma,31
+1426267,Mumbai Indians,HH Pandya,2
+1426267,Mumbai Indians,TH David,13
+1426267,Mumbai Indians,R Shepherd,1
+1426267,Mumbai Indians,Mohammad Nabi,4
+1426273,Sunrisers Hyderabad,TM Head,89
+1426273,Sunrisers Hyderabad,Abhishek Sharma,46
+1426273,Sunrisers Hyderabad,AK Markram,1
+1426273,Sunrisers Hyderabad,H Klaasen,15
+1426273,Sunrisers Hyderabad,Shahbaz Ahmed,59
+1426273,Sunrisers Hyderabad,Nithish Kumar Reddy,37
+1426273,Sunrisers Hyderabad,Abdul Samad,13
+1426273,Sunrisers Hyderabad,PJ Cummins,1
+1426273,Delhi Capitals,PP Shaw,16
+1426273,Delhi Capitals,J Fraser-McGurk,65
+1426273,Delhi Capitals,DA Warner,1
+1426273,Delhi Capitals,Abishek Porel,42
+1426273,Delhi Capitals,T Stubbs,10
+1426273,Delhi Capitals,RR Pant,44
+1426273,Delhi Capitals,Lalit Yadav,7
+1426273,Delhi Capitals,AR Patel,6
+1426273,Delhi Capitals,A Nortje,0
+1426273,Delhi Capitals,Kuldeep Yadav,0
+1426273,Delhi Capitals,Mukesh Kumar,0
+1426298,Kolkata Knight Riders,PD Salt,6
+1426298,Kolkata Knight Riders,VR Iyer,42
+1426298,Kolkata Knight Riders,SP Narine,0
+1426298,Kolkata Knight Riders,SS Iyer,7
+1426298,Kolkata Knight Riders,N Rana,33
+1426298,Kolkata Knight Riders,AD Russell,24
+1426298,Kolkata Knight Riders,RK Singh,20
+1426298,Kolkata Knight Riders,Ramandeep Singh,17
+1426298,Kolkata Knight Riders,MA Starc,2
+1426298,Mumbai Indians,Ishan Kishan,40
+1426298,Mumbai Indians,RG Sharma,19
+1426298,Mumbai Indians,SA Yadav,11
+1426298,Mumbai Indians,Tilak Varma,32
+1426298,Mumbai Indians,HH Pandya,2
+1426298,Mumbai Indians,TH David,0
+1426298,Mumbai Indians,N Wadhera,3
+1426298,Mumbai Indians,Naman Dhir,17
+1426298,Mumbai Indians,A Kamboj,2
+1426298,Mumbai Indians,PP Chawla,1
+1426288,Sunrisers Hyderabad,TM Head,58
+1426288,Sunrisers Hyderabad,Abhishek Sharma,12
+1426288,Sunrisers Hyderabad,Anmolpreet Singh,5
+1426288,Sunrisers Hyderabad,Nithish Kumar Reddy,76
+1426288,Sunrisers Hyderabad,H Klaasen,42
+1426288,Rajasthan Royals,YBK Jaiswal,67
+1426288,Rajasthan Royals,JC Buttler,0
+1426288,Rajasthan Royals,SV Samson,0
+1426288,Rajasthan Royals,R Parag,77
+1426288,Rajasthan Royals,SO Hetmyer,13
+1426288,Rajasthan Royals,R Powell,27
+1426288,Rajasthan Royals,Dhruv Jurel,1
+1426288,Rajasthan Royals,R Ashwin,2
+1473504,Chennai Super Kings,A Mhatre,34
+1473504,Chennai Super Kings,DP Conway,52
+1473504,Chennai Super Kings,Urvil Patel,37
+1473504,Chennai Super Kings,S Dube,17
+1473504,Chennai Super Kings,D Brevis,57
+1473504,Chennai Super Kings,RA Jadeja,21
+1473504,Gujarat Titans,B Sai Sudharsan,41
+1473504,Gujarat Titans,Shubman Gill,13
+1473504,Gujarat Titans,JC Buttler,5
+1473504,Gujarat Titans,SE Rutherford,0
+1473504,Gujarat Titans,M Shahrukh Khan,19
+1473504,Gujarat Titans,R Tewatia,14
+1473504,Gujarat Titans,Rashid Khan,12
+1473504,Gujarat Titans,G Coetzee,5
+1473504,Gujarat Titans,Arshad Khan,20
+1473504,Gujarat Titans,R Sai Kishore,3
+1473504,Gujarat Titans,Mohammed Siraj,3
+1473510,Mumbai Indians,RG Sharma,8
+1473510,Mumbai Indians,JM Bairstow,38
+1473510,Mumbai Indians,Tilak Varma,44
+1473510,Mumbai Indians,SA Yadav,44
+1473510,Mumbai Indians,HH Pandya,15
+1473510,Mumbai Indians,Naman Dhir,37
+1473510,Mumbai Indians,RA Bawa,8
+1473510,Mumbai Indians,MJ Santner,0
+1473510,Punjab Kings,Priyansh Arya,20
+1473510,Punjab Kings,P Simran Singh,6
+1473510,Punjab Kings,JP Inglis,38
+1473510,Punjab Kings,SS Iyer,87
+1473510,Punjab Kings,N Wadhera,48
+1473510,Punjab Kings,Shashank Singh,2
+1473510,Punjab Kings,MP Stoinis,2
+1426277,Chennai Super Kings,AM Rahane,1
+1426277,Chennai Super Kings,RD Gaikwad,108
+1426277,Chennai Super Kings,DJ Mitchell,11
+1426277,Chennai Super Kings,RA Jadeja,16
+1426277,Chennai Super Kings,S Dube,66
+1426277,Chennai Super Kings,MS Dhoni,4
+1426277,Lucknow Super Giants,Q de Kock,0
+1426277,Lucknow Super Giants,MP Stoinis,124
+1426277,Lucknow Super Giants,KL Rahul,16
+1426277,Lucknow Super Giants,D Padikkal,13
+1426277,Lucknow Super Giants,N Pooran,34
+1426277,Lucknow Super Giants,DJ Hooda,17
+1426263,Royal Challengers Bengaluru,V Kohli,3
+1426263,Royal Challengers Bengaluru,F du Plessis,61
+1426263,Royal Challengers Bengaluru,WG Jacks,8
+1426263,Royal Challengers Bengaluru,RM Patidar,50
+1426263,Royal Challengers Bengaluru,GJ Maxwell,0
+1426263,Royal Challengers Bengaluru,KD Karthik,53
+1426263,Royal Challengers Bengaluru,MK Lomror,0
+1426263,Royal Challengers Bengaluru,Saurav Chauhan,9
+1426263,Royal Challengers Bengaluru,Vijaykumar Vyshak,0
+1426263,Royal Challengers Bengaluru,Akash Deep,2
+1426263,Mumbai Indians,Ishan Kishan,69
+1426263,Mumbai Indians,RG Sharma,38
+1426263,Mumbai Indians,SA Yadav,52
+1426263,Mumbai Indians,HH Pandya,21
+1426263,Mumbai Indians,Tilak Varma,16
+1473470,Sunrisers Hyderabad,Abhishek Sharma,40
+1473470,Sunrisers Hyderabad,TM Head,28
+1473470,Sunrisers Hyderabad,Ishan Kishan,2
+1473470,Sunrisers Hyderabad,Nithish Kumar Reddy,19
+1473470,Sunrisers Hyderabad,H Klaasen,37
+1473470,Sunrisers Hyderabad,Aniket Verma,18
+1473470,Sunrisers Hyderabad,PJ Cummins,8
+1473470,Mumbai Indians,RD Rickelton,31
+1473470,Mumbai Indians,RG Sharma,26
+1473470,Mumbai Indians,WG Jacks,36
+1473470,Mumbai Indians,SA Yadav,26
+1473470,Mumbai Indians,Tilak Varma,21
+1473470,Mumbai Indians,HH Pandya,21
+1473470,Mumbai Indians,Naman Dhir,0
+1473470,Mumbai Indians,MJ Santner,0
+1473464,Punjab Kings,Priyansh Arya,36
+1473464,Punjab Kings,P Simran Singh,42
+1473464,Punjab Kings,SS Iyer,82
+1473464,Punjab Kings,N Wadhera,27
+1473464,Punjab Kings,Shashank Singh,2
+1473464,Punjab Kings,GJ Maxwell,3
+1473464,Punjab Kings,MP Stoinis,34
+1473464,Punjab Kings,M Jansen,5
+1473464,Sunrisers Hyderabad,TM Head,66
+1473464,Sunrisers Hyderabad,Abhishek Sharma,141
+1473464,Sunrisers Hyderabad,H Klaasen,21
+1473464,Sunrisers Hyderabad,Ishan Kishan,9
+1426303,Rajasthan Royals,YBK Jaiswal,4
+1426303,Rajasthan Royals,SV Samson,18
+1426303,Rajasthan Royals,T Kohler-Cadmore,18
+1426303,Rajasthan Royals,R Parag,48
+1426303,Rajasthan Royals,R Ashwin,28
+1426303,Rajasthan Royals,Dhruv Jurel,0
+1426303,Rajasthan Royals,R Powell,4
+1426303,Rajasthan Royals,D Ferreira,7
+1426303,Rajasthan Royals,TA Boult,12
+1426303,Rajasthan Royals,Avesh Khan,3
+1426303,Punjab Kings,P Simran Singh,6
+1426303,Punjab Kings,RR Rossouw,22
+1426303,Punjab Kings,JM Bairstow,14
+1426303,Punjab Kings,Shashank Singh,0
+1426303,Punjab Kings,SM Curran,63
+1426303,Punjab Kings,JM Sharma,22
+1426303,Punjab Kings,Ashutosh Sharma,17
+1473458,Royal Challengers Bengaluru,PD Salt,4
+1473458,Royal Challengers Bengaluru,D Padikkal,37
+1473458,Royal Challengers Bengaluru,V Kohli,67
+1473458,Royal Challengers Bengaluru,RM Patidar,64
+1473458,Royal Challengers Bengaluru,LS Livingstone,0
+1473458,Royal Challengers Bengaluru,JM Sharma,40
+1473458,Royal Challengers Bengaluru,TH David,1
+1473458,Mumbai Indians,RG Sharma,17
+1473458,Mumbai Indians,RD Rickelton,17
+1473458,Mumbai Indians,WG Jacks,22
+1473458,Mumbai Indians,SA Yadav,28
+1473458,Mumbai Indians,Tilak Varma,56
+1473458,Mumbai Indians,HH Pandya,42
+1473458,Mumbai Indians,Naman Dhir,11
+1473458,Mumbai Indians,MJ Santner,8
+1473458,Mumbai Indians,DL Chahar,0
+1473458,Mumbai Indians,TA Boult,1
+1473458,Mumbai Indians,JJ Bumrah,0
+1473459,Punjab Kings,Priyansh Arya,103
+1473459,Punjab Kings,P Simran Singh,0
+1473459,Punjab Kings,SS Iyer,9
+1473459,Punjab Kings,MP Stoinis,4
+1473459,Punjab Kings,N Wadhera,9
+1473459,Punjab Kings,GJ Maxwell,1
+1473459,Punjab Kings,Shashank Singh,52
+1473459,Punjab Kings,M Jansen,34
+1473459,Chennai Super Kings,R Ravindra,36
+1473459,Chennai Super Kings,DP Conway,69
+1473459,Chennai Super Kings,RD Gaikwad,1
+1473459,Chennai Super Kings,S Dube,42
+1473459,Chennai Super Kings,MS Dhoni,27
+1473459,Chennai Super Kings,RA Jadeja,9
+1473459,Chennai Super Kings,V Shankar,2
+1426302,Delhi Capitals,J Fraser-McGurk,0
+1426302,Delhi Capitals,SD Hope,38
+1426302,Delhi Capitals,Abishek Porel,58
+1426302,Delhi Capitals,RR Pant,33
+1426302,Delhi Capitals,T Stubbs,57
+1426302,Delhi Capitals,AR Patel,14
+1426302,Lucknow Super Giants,Q de Kock,12
+1426302,Lucknow Super Giants,KL Rahul,5
+1426302,Lucknow Super Giants,MP Stoinis,5
+1426302,Lucknow Super Giants,DJ Hooda,0
+1426302,Lucknow Super Giants,N Pooran,61
+1426302,Lucknow Super Giants,A Badoni,6
+1426302,Lucknow Super Giants,KH Pandya,18
+1426302,Lucknow Super Giants,Arshad Khan,58
+1426302,Lucknow Super Giants,Yudhvir Singh,14
+1426302,Lucknow Super Giants,Ravi Bishnoi,2
+1426302,Lucknow Super Giants,Naveen-ul-Haq,2
+1473465,Rajasthan Royals,YBK Jaiswal,75
+1473465,Rajasthan Royals,SV Samson,15
+1473465,Rajasthan Royals,R Parag,30
+1473465,Rajasthan Royals,Dhruv Jurel,35
+1473465,Rajasthan Royals,SO Hetmyer,9
+1473465,Rajasthan Royals,N Rana,4
+1473465,Royal Challengers Bengaluru,PD Salt,65
+1473465,Royal Challengers Bengaluru,V Kohli,62
+1473465,Royal Challengers Bengaluru,D Padikkal,40
+1473471,Royal Challengers Bengaluru,PD Salt,4
+1473471,Royal Challengers Bengaluru,RM Patidar,23
+1473471,Royal Challengers Bengaluru,V Kohli,1
+1473471,Royal Challengers Bengaluru,LS Livingstone,4
+1473471,Royal Challengers Bengaluru,JM Sharma,2
+1473471,Royal Challengers Bengaluru,KH Pandya,1
+1473471,Royal Challengers Bengaluru,TH David,50
+1473471,Royal Challengers Bengaluru,MS Bhandage,1
+1473471,Royal Challengers Bengaluru,B Kumar,8
+1473471,Royal Challengers Bengaluru,Yash Dayal,0
+1473471,Royal Challengers Bengaluru,JR Hazlewood,0
+1473471,Punjab Kings,Priyansh Arya,16
+1473471,Punjab Kings,P Simran Singh,13
+1473471,Punjab Kings,SS Iyer,7
+1473471,Punjab Kings,JP Inglis,14
+1473471,Punjab Kings,N Wadhera,33
+1473471,Punjab Kings,Shashank Singh,1
+1473471,Punjab Kings,MP Stoinis,7
+1426262,Rajasthan Royals,YBK Jaiswal,24
+1426262,Rajasthan Royals,JC Buttler,8
+1426262,Rajasthan Royals,SV Samson,68
+1426262,Rajasthan Royals,R Parag,76
+1426262,Rajasthan Royals,SO Hetmyer,13
+1426262,Gujarat Titans,B Sai Sudharsan,35
+1426262,Gujarat Titans,Shubman Gill,72
+1426262,Gujarat Titans,MS Wade,4
+1426262,Gujarat Titans,A Manohar,1
+1426262,Gujarat Titans,V Shankar,16
+1426262,Gujarat Titans,R Tewatia,22
+1426262,Gujarat Titans,M Shahrukh Khan,14
+1426262,Gujarat Titans,Rashid Khan,24
+1426276,Mumbai Indians,RG Sharma,6
+1426276,Mumbai Indians,SA Yadav,10
+1426276,Mumbai Indians,Ishan Kishan,0
+1426276,Mumbai Indians,Tilak Varma,65
+1426276,Mumbai Indians,Mohammad Nabi,23
+1426276,Mumbai Indians,N Wadhera,49
+1426276,Mumbai Indians,HH Pandya,10
+1426276,Mumbai Indians,TH David,3
+1426276,Mumbai Indians,G Coetzee,0
+1426276,Mumbai Indians,PP Chawla,1
+1426276,Mumbai Indians,JJ Bumrah,2
+1426276,Rajasthan Royals,YBK Jaiswal,104
+1426276,Rajasthan Royals,JC Buttler,35
+1426276,Rajasthan Royals,SV Samson,38
+1473511,Royal Challengers Bengaluru,PD Salt,16
+1473511,Royal Challengers Bengaluru,V Kohli,43
+1473511,Royal Challengers Bengaluru,MA Agarwal,24
+1473511,Royal Challengers Bengaluru,RM Patidar,26
+1473511,Royal Challengers Bengaluru,LS Livingstone,25
+1473511,Royal Challengers Bengaluru,JM Sharma,24
+1473511,Royal Challengers Bengaluru,R Shepherd,17
+1473511,Royal Challengers Bengaluru,KH Pandya,4
+1473511,Royal Challengers Bengaluru,B Kumar,1
+1473511,Royal Challengers Bengaluru,Yash Dayal,1
+1473511,Punjab Kings,Priyansh Arya,24
+1473511,Punjab Kings,P Simran Singh,26
+1473511,Punjab Kings,JP Inglis,39
+1473511,Punjab Kings,SS Iyer,1
+1473511,Punjab Kings,N Wadhera,15
+1473511,Punjab Kings,Shashank Singh,61
+1473511,Punjab Kings,MP Stoinis,6
+1473511,Punjab Kings,Azmatullah Omarzai,1
+1473511,Punjab Kings,KA Jamieson,0
+1473505,Sunrisers Hyderabad,Abhishek Sharma,32
+1473505,Sunrisers Hyderabad,TM Head,76
+1473505,Sunrisers Hyderabad,H Klaasen,105
+1473505,Sunrisers Hyderabad,Ishan Kishan,29
+1473505,Sunrisers Hyderabad,Aniket Verma,12
+1473505,Kolkata Knight Riders,Q de Kock,9
+1473505,Kolkata Knight Riders,SP Narine,31
+1473505,Kolkata Knight Riders,AM Rahane,15
+1473505,Kolkata Knight Riders,A Raghuvanshi,14
+1473505,Kolkata Knight Riders,RK Singh,9
+1473505,Kolkata Knight Riders,AD Russell,0
+1473505,Kolkata Knight Riders,MK Pandey,37
+1473505,Kolkata Knight Riders,Ramandeep Singh,13
+1473505,Kolkata Knight Riders,Harshit Rana,34
+1473505,Kolkata Knight Riders,VG Arora,0
+1426289,Kolkata Knight Riders,PD Salt,5
+1426289,Kolkata Knight Riders,SP Narine,8
+1426289,Kolkata Knight Riders,A Raghuvanshi,13
+1426289,Kolkata Knight Riders,SS Iyer,6
+1426289,Kolkata Knight Riders,VR Iyer,70
+1426289,Kolkata Knight Riders,RK Singh,9
+1426289,Kolkata Knight Riders,MK Pandey,42
+1426289,Kolkata Knight Riders,AD Russell,7
+1426289,Kolkata Knight Riders,Ramandeep Singh,2
+1426289,Kolkata Knight Riders,MA Starc,0
+1426289,Mumbai Indians,Ishan Kishan,13
+1426289,Mumbai Indians,RG Sharma,11
+1426289,Mumbai Indians,Naman Dhir,11
+1426289,Mumbai Indians,SA Yadav,56
+1426289,Mumbai Indians,Tilak Varma,4
+1426289,Mumbai Indians,N Wadhera,6
+1426289,Mumbai Indians,HH Pandya,1
+1426289,Mumbai Indians,TH David,24
+1426289,Mumbai Indians,G Coetzee,8
+1426289,Mumbai Indians,PP Chawla,0
+1426289,Mumbai Indians,JJ Bumrah,1
+1473507,Lucknow Super Giants,MR Marsh,67
+1473507,Lucknow Super Giants,MP Breetzke,14
+1473507,Lucknow Super Giants,RR Pant,118
+1473507,Lucknow Super Giants,N Pooran,13
+1473507,Lucknow Super Giants,Abdul Samad,1
+1473507,Royal Challengers Bengaluru,PD Salt,30
+1473507,Royal Challengers Bengaluru,V Kohli,54
+1473507,Royal Challengers Bengaluru,RM Patidar,14
+1473507,Royal Challengers Bengaluru,LS Livingstone,0
+1473507,Royal Challengers Bengaluru,MA Agarwal,41
+1473507,Royal Challengers Bengaluru,JM Sharma,85
+1426260,Kolkata Knight Riders,PD Salt,0
+1426260,Kolkata Knight Riders,A Raghuvanshi,24
+1426260,Kolkata Knight Riders,SP Narine,27
+1426260,Kolkata Knight Riders,SS Iyer,34
+1426260,Kolkata Knight Riders,VR Iyer,3
+1426260,Kolkata Knight Riders,Ramandeep Singh,13
+1426260,Kolkata Knight Riders,RK Singh,9
+1426260,Kolkata Knight Riders,AD Russell,10
+1426260,Kolkata Knight Riders,AS Roy,3
+1426260,Kolkata Knight Riders,MA Starc,0
+1426260,Kolkata Knight Riders,VG Arora,1
+1426260,Chennai Super Kings,R Ravindra,15
+1426260,Chennai Super Kings,RD Gaikwad,67
+1426260,Chennai Super Kings,DJ Mitchell,25
+1426260,Chennai Super Kings,S Dube,28
+1426260,Chennai Super Kings,MS Dhoni,1
+1426274,Kolkata Knight Riders,PD Salt,48
+1426274,Kolkata Knight Riders,SP Narine,10
+1426274,Kolkata Knight Riders,A Raghuvanshi,3
+1426274,Kolkata Knight Riders,VR Iyer,16
+1426274,Kolkata Knight Riders,SS Iyer,50
+1426274,Kolkata Knight Riders,RK Singh,24
+1426274,Kolkata Knight Riders,AD Russell,27
+1426274,Kolkata Knight Riders,Ramandeep Singh,24
+1426274,Royal Challengers Bengaluru,V Kohli,18
+1426274,Royal Challengers Bengaluru,F du Plessis,7
+1426274,Royal Challengers Bengaluru,WG Jacks,55
+1426274,Royal Challengers Bengaluru,RM Patidar,52
+1426274,Royal Challengers Bengaluru,C Green,6
+1426274,Royal Challengers Bengaluru,SS Prabhudessai,24
+1426274,Royal Challengers Bengaluru,MK Lomror,4
+1426274,Royal Challengers Bengaluru,KD Karthik,25
+1426274,Royal Challengers Bengaluru,KV Sharma,20
+1426274,Royal Challengers Bengaluru,LH Ferguson,1
+1473498,Delhi Capitals,KL Rahul,112
+1473498,Delhi Capitals,F du Plessis,5
+1473498,Delhi Capitals,Abishek Porel,30
+1473498,Delhi Capitals,AR Patel,25
+1473498,Delhi Capitals,T Stubbs,21
+1473498,Gujarat Titans,B Sai Sudharsan,108
+1473498,Gujarat Titans,Shubman Gill,93
+1473467,Lucknow Super Giants,AK Markram,6
+1473467,Lucknow Super Giants,MR Marsh,30
+1473467,Lucknow Super Giants,N Pooran,8
+1473467,Lucknow Super Giants,RR Pant,63
+1473467,Lucknow Super Giants,A Badoni,22
+1473467,Lucknow Super Giants,Abdul Samad,20
+1473467,Lucknow Super Giants,SN Thakur,6
+1473467,Chennai Super Kings,SK Rasheed,27
+1473467,Chennai Super Kings,R Ravindra,37
+1473467,Chennai Super Kings,RA Tripathi,9
+1473467,Chennai Super Kings,RA Jadeja,7
+1473467,Chennai Super Kings,S Dube,43
+1473467,Chennai Super Kings,V Shankar,9
+1473467,Chennai Super Kings,MS Dhoni,26
+1473473,Lucknow Super Giants,MR Marsh,4
+1473473,Lucknow Super Giants,AK Markram,66
+1473473,Lucknow Super Giants,N Pooran,11
+1473473,Lucknow Super Giants,RR Pant,3
+1473473,Lucknow Super Giants,A Badoni,50
+1473473,Lucknow Super Giants,DA Miller,7
+1473473,Lucknow Super Giants,Abdul Samad,30
+1473473,Rajasthan Royals,YBK Jaiswal,74
+1473473,Rajasthan Royals,V Suryavanshi,34
+1473473,Rajasthan Royals,N Rana,8
+1473473,Rajasthan Royals,R Parag,39
+1473473,Rajasthan Royals,Dhruv Jurel,6
+1473473,Rajasthan Royals,SO Hetmyer,12
+1473473,Rajasthan Royals,SB Dubey,3
+1426300,Royal Challengers Bengaluru,V Kohli,27
+1426300,Royal Challengers Bengaluru,F du Plessis,6
+1426300,Royal Challengers Bengaluru,WG Jacks,41
+1426300,Royal Challengers Bengaluru,RM Patidar,52
+1426300,Royal Challengers Bengaluru,C Green,32
+1426300,Royal Challengers Bengaluru,MK Lomror,13
+1426300,Royal Challengers Bengaluru,KD Karthik,0
+1426300,Royal Challengers Bengaluru,Swapnil Singh,0
+1426300,Royal Challengers Bengaluru,KV Sharma,6
+1426300,Delhi Capitals,DA Warner,1
+1426300,Delhi Capitals,J Fraser-McGurk,21
+1426300,Delhi Capitals,Abishek Porel,2
+1426300,Delhi Capitals,SD Hope,29
+1426300,Delhi Capitals,Kumar Kushagra,2
+1426300,Delhi Capitals,AR Patel,57
+1426300,Delhi Capitals,T Stubbs,3
+1426300,Delhi Capitals,Rasikh Salam,10
+1426300,Delhi Capitals,Mukesh Kumar,3
+1426300,Delhi Capitals,Kuldeep Yadav,6
+1426300,Delhi Capitals,I Sharma,0
+1473472,Delhi Capitals,Abishek Porel,18
+1473472,Delhi Capitals,KK Nair,31
+1473472,Delhi Capitals,KL Rahul,28
+1473472,Delhi Capitals,AR Patel,39
+1473472,Delhi Capitals,T Stubbs,31
+1473472,Delhi Capitals,Ashutosh Sharma,37
+1473472,Delhi Capitals,V Nigam,0
+1473472,Delhi Capitals,D Ferreira,1
+1473472,Delhi Capitals,MA Starc,2
+1473472,Delhi Capitals,Kuldeep Yadav,4
+1473472,Gujarat Titans,B Sai Sudharsan,36
+1473472,Gujarat Titans,Shubman Gill,7
+1473472,Gujarat Titans,JC Buttler,97
+1473472,Gujarat Titans,SE Rutherford,43
+1473472,Gujarat Titans,R Tewatia,11
+1473466,Mumbai Indians,RG Sharma,18
+1473466,Mumbai Indians,RD Rickelton,41
+1473466,Mumbai Indians,SA Yadav,40
+1473466,Mumbai Indians,Tilak Varma,59
+1473466,Mumbai Indians,HH Pandya,2
+1473466,Mumbai Indians,Naman Dhir,38
+1473466,Mumbai Indians,WG Jacks,1
+1473466,Delhi Capitals,J Fraser-McGurk,0
+1473466,Delhi Capitals,KK Nair,89
+1473466,Delhi Capitals,Abishek Porel,33
+1473466,Delhi Capitals,KL Rahul,15
+1473466,Delhi Capitals,AR Patel,9
+1473466,Delhi Capitals,T Stubbs,1
+1473466,Delhi Capitals,Ashutosh Sharma,17
+1473466,Delhi Capitals,V Nigam,14
+1473466,Delhi Capitals,MA Starc,1
+1473466,Delhi Capitals,Kuldeep Yadav,1
+1473466,Delhi Capitals,MM Sharma,0
+1473499,Lucknow Super Giants,MR Marsh,65
+1473499,Lucknow Super Giants,AK Markram,61
+1473499,Lucknow Super Giants,RR Pant,7
+1473499,Lucknow Super Giants,N Pooran,45
+1473499,Lucknow Super Giants,A Badoni,3
+1473499,Lucknow Super Giants,Abdul Samad,3
+1473499,Lucknow Super Giants,SN Thakur,4
+1473499,Lucknow Super Giants,Akash Deep,6
+1473499,Sunrisers Hyderabad,Atharva Taide,13
+1473499,Sunrisers Hyderabad,Abhishek Sharma,59
+1473499,Sunrisers Hyderabad,Ishan Kishan,35
+1473499,Sunrisers Hyderabad,H Klaasen,47
+1473499,Sunrisers Hyderabad,PHKD Mendis,32
+1473499,Sunrisers Hyderabad,Aniket Verma,5
+1473499,Sunrisers Hyderabad,Nithish Kumar Reddy,5
+1426275,Punjab Kings,SM Curran,20
+1426275,Punjab Kings,P Simran Singh,35
+1426275,Punjab Kings,RR Rossouw,9
+1426275,Punjab Kings,JM Sharma,13
+1426275,Punjab Kings,LS Livingstone,6
+1426275,Punjab Kings,Shashank Singh,8
+1426275,Punjab Kings,Ashutosh Sharma,3
+1426275,Punjab Kings,Harpreet Singh,14
+1426275,Punjab Kings,Harpreet Brar,29
+1426275,Punjab Kings,HV Patel,0
+1426275,Punjab Kings,K Rabada,1
+1426275,Gujarat Titans,WP Saha,13
+1426275,Gujarat Titans,Shubman Gill,35
+1426275,Gujarat Titans,B Sai Sudharsan,31
+1426275,Gujarat Titans,DA Miller,4
+1426275,Gujarat Titans,Azmatullah Omarzai,13
+1426275,Gujarat Titans,R Tewatia,36
+1426275,Gujarat Titans,M Shahrukh Khan,8
+1426275,Gujarat Titans,Rashid Khan,3
+1426261,Sunrisers Hyderabad,TM Head,21
+1426261,Sunrisers Hyderabad,Abhishek Sharma,16
+1426261,Sunrisers Hyderabad,AK Markram,0
+1426261,Sunrisers Hyderabad,Nithish Kumar Reddy,64
+1426261,Sunrisers Hyderabad,RA Tripathi,11
+1426261,Sunrisers Hyderabad,H Klaasen,9
+1426261,Sunrisers Hyderabad,Abdul Samad,25
+1426261,Sunrisers Hyderabad,Shahbaz Ahmed,14
+1426261,Sunrisers Hyderabad,PJ Cummins,3
+1426261,Sunrisers Hyderabad,B Kumar,6
+1426261,Sunrisers Hyderabad,JD Unadkat,6
+1426261,Punjab Kings,S Dhawan,14
+1426261,Punjab Kings,JM Bairstow,0
+1426261,Punjab Kings,P Simran Singh,4
+1426261,Punjab Kings,SM Curran,29
+1426261,Punjab Kings,Sikandar Raza,28
+1426261,Punjab Kings,Shashank Singh,46
+1426261,Punjab Kings,JM Sharma,19
+1426261,Punjab Kings,Ashutosh Sharma,33
+1473506,Mumbai Indians,RD Rickelton,27
+1473506,Mumbai Indians,RG Sharma,24
+1473506,Mumbai Indians,SA Yadav,57
+1473506,Mumbai Indians,Tilak Varma,1
+1473506,Mumbai Indians,WG Jacks,17
+1473506,Mumbai Indians,HH Pandya,26
+1473506,Mumbai Indians,Naman Dhir,20
+1473506,Mumbai Indians,MJ Santner,1
+1473506,Punjab Kings,Priyansh Arya,62
+1473506,Punjab Kings,P Simran Singh,13
+1473506,Punjab Kings,JP Inglis,73
+1473506,Punjab Kings,SS Iyer,26
+1473506,Punjab Kings,N Wadhera,2
+1527681,Mumbai Indians,RD Rickelton,9
+1527681,Mumbai Indians,RG Sharma,35
+1527681,Mumbai Indians,Tilak Varma,0
+1527681,Mumbai Indians,SA Yadav,51
+1527681,Mumbai Indians,SE Rutherford,5
+1527681,Mumbai Indians,Naman Dhir,28
+1527681,Mumbai Indians,MJ Santner,18
+1527681,Mumbai Indians,C Bosch,11
+1527681,Delhi Capitals,KL Rahul,1
+1527681,Delhi Capitals,P Nissanka,44
+1527681,Delhi Capitals,N Rana,0
+1527681,Delhi Capitals,Sameer Rizvi,90
+1527681,Delhi Capitals,DA Miller,21
+1527681,Delhi Capitals,T Stubbs,3
+1422128,Royal Challengers Bengaluru,V Kohli,83
+1422128,Royal Challengers Bengaluru,F du Plessis,8
+1422128,Royal Challengers Bengaluru,C Green,33
+1422128,Royal Challengers Bengaluru,GJ Maxwell,28
+1422128,Royal Challengers Bengaluru,RM Patidar,3
+1422128,Royal Challengers Bengaluru,Anuj Rawat,3
+1422128,Royal Challengers Bengaluru,KD Karthik,20
+1422128,Kolkata Knight Riders,PD Salt,30
+1422128,Kolkata Knight Riders,SP Narine,47
+1422128,Kolkata Knight Riders,VR Iyer,50
+1422128,Kolkata Knight Riders,SS Iyer,39
+1422128,Kolkata Knight Riders,RK Singh,5
+1529294,Delhi Capitals,P Nissanka,50
+1529294,Delhi Capitals,KL Rahul,23
+1529294,Delhi Capitals,N Rana,8
+1529294,Delhi Capitals,Sameer Rizvi,3
+1529294,Delhi Capitals,T Stubbs,2
+1529294,Delhi Capitals,AR Patel,11
+1529294,Delhi Capitals,Ashutosh Sharma,39
+1529294,Delhi Capitals,V Nigam,3
+1529294,Delhi Capitals,MA Starc,0
+1529294,Delhi Capitals,L Ngidi,1
+1529294,Kolkata Knight Riders,AM Rahane,13
+1529294,Kolkata Knight Riders,FH Allen,100
+1529294,Kolkata Knight Riders,A Raghuvanshi,1
+1529294,Kolkata Knight Riders,C Green,33
+1529280,Chennai Super Kings,SV Samson,11
+1529280,Chennai Super Kings,RD Gaikwad,74
+1529280,Chennai Super Kings,Urvil Patel,4
+1529280,Chennai Super Kings,SN Khan,0
+1529280,Chennai Super Kings,D Brevis,2
+1529280,Chennai Super Kings,S Dube,22
+1529280,Chennai Super Kings,Kartik Sharma,15
+1529280,Chennai Super Kings,J Overton,18
+1529280,Gujarat Titans,B Sai Sudharsan,87
+1529280,Gujarat Titans,Shubman Gill,33
+1529280,Gujarat Titans,JC Buttler,39
+1529280,Gujarat Titans,Washington Sundar,1
+1529281,Kolkata Knight Riders,AM Rahane,10
+1529281,Kolkata Knight Riders,TL Seifert,0
+1529281,Kolkata Knight Riders,A Raghuvanshi,9
+1529281,Kolkata Knight Riders,C Green,34
+1529281,Kolkata Knight Riders,R Powell,1
+1529281,Kolkata Knight Riders,RK Singh,87
+1529281,Kolkata Knight Riders,AS Roy,0
+1529281,Kolkata Knight Riders,Ramandeep Singh,6
+1529281,Kolkata Knight Riders,SP Narine,4
+1529281,Lucknow Super Giants,AK Markram,31
+1529281,Lucknow Super Giants,MR Marsh,2
+1529281,Lucknow Super Giants,RR Pant,43
+1529281,Lucknow Super Giants,N Pooran,9
+1529281,Lucknow Super Giants,A Badoni,24
+1529281,Lucknow Super Giants,MD Choudhary,1
+1529281,Lucknow Super Giants,Himmat Singh,19
+1529281,Lucknow Super Giants,GF Linde,8
+1529281,Lucknow Super Giants,Mohammed Shami,11
+1529281,Lucknow Super Giants,Prince Yadav,0
+1529295,Gujarat Titans,B Sai Sudharsan,55
+1529295,Gujarat Titans,Shubman Gill,84
+1529295,Gujarat Titans,JC Buttler,13
+1529295,Gujarat Titans,Washington Sundar,37
+1529295,Gujarat Titans,JO Holder,7
+1529295,Gujarat Titans,R Tewatia,14
+1529295,Rajasthan Royals,YBK Jaiswal,3
+1529295,Rajasthan Royals,V Suryavanshi,36
+1529295,Rajasthan Royals,Dhruv Jurel,24
+1529295,Rajasthan Royals,SO Hetmyer,6
+1529295,Rajasthan Royals,RA Jadeja,38
+1529295,Rajasthan Royals,D Ferreira,4
+1529295,Rajasthan Royals,SB Dubey,15
+1529295,Rajasthan Royals,MD Shanaka,16
+1529295,Rajasthan Royals,JC Archer,5
+1529295,Rajasthan Royals,TU Deshpande,1
+1529295,Rajasthan Royals,Brijesh Sharma,1
+1422129,Lucknow Super Giants,Q de Kock,54
+1422129,Lucknow Super Giants,KL Rahul,15
+1422129,Lucknow Super Giants,D Padikkal,9
+1422129,Lucknow Super Giants,MP Stoinis,19
+1422129,Lucknow Super Giants,N Pooran,42
+1422129,Lucknow Super Giants,A Badoni,8
+1422129,Lucknow Super Giants,KH Pandya,43
+1422129,Lucknow Super Giants,Ravi Bishnoi,0
+1422129,Lucknow Super Giants,Mohsin Khan,2
+1422129,Punjab Kings,S Dhawan,70
+1422129,Punjab Kings,JM Bairstow,42
+1422129,Punjab Kings,P Simran Singh,19
+1422129,Punjab Kings,JM Sharma,6
+1422129,Punjab Kings,LS Livingstone,28
+1422129,Punjab Kings,SM Curran,0
+1422129,Punjab Kings,Shashank Singh,9
+1527680,Chennai Super Kings,SV Samson,7
+1527680,Chennai Super Kings,RD Gaikwad,28
+1527680,Chennai Super Kings,A Mhatre,73
+1527680,Chennai Super Kings,S Dube,45
+1527680,Chennai Super Kings,Kartik Sharma,1
+1527680,Chennai Super Kings,SN Khan,32
+1527680,Chennai Super Kings,PR Veer,6
+1527680,Punjab Kings,Priyansh Arya,39
+1527680,Punjab Kings,P Simran Singh,43
+1527680,Punjab Kings,C Connolly,36
+1527680,Punjab Kings,SS Iyer,50
+1527680,Punjab Kings,N Wadhera,10
+1527680,Punjab Kings,MP Stoinis,9
+1527680,Punjab Kings,Shashank Singh,14
+1485779,Punjab Kings,Priyansh Arya,6
+1485779,Punjab Kings,P Simran Singh,28
+1485779,Punjab Kings,JP Inglis,32
+1485779,Punjab Kings,SS Iyer,53
+1485779,Punjab Kings,N Wadhera,16
+1485779,Punjab Kings,Shashank Singh,11
+1485779,Punjab Kings,MP Stoinis,44
+1485779,Punjab Kings,Azmatullah Omarzai,1
+1485779,Punjab Kings,M Jansen,0
+1485779,Punjab Kings,Harpreet Brar,7
+1485779,Delhi Capitals,KL Rahul,35
+1485779,Delhi Capitals,F du Plessis,23
+1485779,Delhi Capitals,KK Nair,44
+1485779,Delhi Capitals,Sediqullah Atal,22
+1485779,Delhi Capitals,Sameer Rizvi,58
+1485779,Delhi Capitals,T Stubbs,18
+1529308,Mumbai Indians,RD Rickelton,6
+1529308,Mumbai Indians,RG Sharma,15
+1529308,Mumbai Indians,Naman Dhir,0
+1529308,Mumbai Indians,Tilak Varma,20
+1529308,Mumbai Indians,SA Yadav,15
+1529308,Mumbai Indians,HH Pandya,26
+1529308,Mumbai Indians,WG Jacks,14
+1529308,Mumbai Indians,C Bosch,32
+1529308,Mumbai Indians,DL Chahar,10
+1529308,Kolkata Knight Riders,AM Rahane,21
+1529308,Kolkata Knight Riders,FH Allen,8
+1529308,Kolkata Knight Riders,MK Pandey,45
+1529308,Kolkata Knight Riders,C Green,4
+1529308,Kolkata Knight Riders,R Powell,40
+1529308,Kolkata Knight Riders,T Dahiya,11
+1529308,Kolkata Knight Riders,RK Singh,9
+1529308,Kolkata Knight Riders,AS Roy,4
+1527682,Rajasthan Royals,YBK Jaiswal,55
+1527682,Rajasthan Royals,V Suryavanshi,31
+1527682,Rajasthan Royals,Dhruv Jurel,75
+1527682,Rajasthan Royals,R Parag,8
+1527682,Rajasthan Royals,SO Hetmyer,18
+1527682,Rajasthan Royals,D Ferreira,1
+1527682,Rajasthan Royals,RA Jadeja,7
+1527682,Rajasthan Royals,JC Archer,1
+1527682,Gujarat Titans,B Sai Sudharsan,73
+1527682,Gujarat Titans,Kumar Kushagra,18
+1527682,Gujarat Titans,JC Buttler,26
+1527682,Gujarat Titans,GD Phillips,3
+1527682,Gujarat Titans,Washington Sundar,4
+1527682,Gujarat Titans,R Tewatia,12
+1527682,Gujarat Titans,M Shahrukh Khan,11
+1527682,Gujarat Titans,Rashid Khan,24
+1527682,Gujarat Titans,K Rabada,23
+1527682,Gujarat Titans,Ashok Sharma,0
+1529283,Punjab Kings,P Simran Singh,59
+1529283,Punjab Kings,Priyansh Arya,29
+1529283,Punjab Kings,C Connolly,30
+1529283,Punjab Kings,SS Iyer,30
+1529283,Punjab Kings,MP Stoinis,62
+1529283,Punjab Kings,Suryansh Shedge,3
+1529283,Rajasthan Royals,YBK Jaiswal,51
+1529283,Rajasthan Royals,V Suryavanshi,43
+1529283,Rajasthan Royals,Dhruv Jurel,16
+1529283,Rajasthan Royals,R Parag,29
+1529283,Rajasthan Royals,D Ferreira,52
+1529283,Rajasthan Royals,SB Dubey,31
+1529297,Mumbai Indians,RD Rickelton,2
+1529297,Mumbai Indians,RG Sharma,22
+1529297,Mumbai Indians,Naman Dhir,47
+1529297,Mumbai Indians,SA Yadav,0
+1529297,Mumbai Indians,Tilak Varma,57
+1529297,Mumbai Indians,WG Jacks,10
+1529297,Mumbai Indians,RA Bawa,16
+1529297,Mumbai Indians,C Bosch,5
+1529297,Mumbai Indians,DL Chahar,1
+1529297,Royal Challengers Bengaluru,JG Bethell,27
+1529297,Royal Challengers Bengaluru,V Kohli,0
+1529297,Royal Challengers Bengaluru,D Padikkal,12
+1529297,Royal Challengers Bengaluru,RM Patidar,8
+1529297,Royal Challengers Bengaluru,KH Pandya,73
+1529297,Royal Challengers Bengaluru,JM Sharma,18
+1529297,Royal Challengers Bengaluru,TH David,0
+1529297,Royal Challengers Bengaluru,R Shepherd,4
+1529297,Royal Challengers Bengaluru,Rasikh Salam,3
+1529297,Royal Challengers Bengaluru,B Kumar,7
+1529268,Kolkata Knight Riders,TL Seifert,19
+1529268,Kolkata Knight Riders,AM Rahane,0
+1529268,Kolkata Knight Riders,A Raghuvanshi,8
+1529268,Kolkata Knight Riders,C Green,79
+1529268,Kolkata Knight Riders,R Powell,27
+1529268,Kolkata Knight Riders,AS Roy,9
+1529268,Kolkata Knight Riders,RK Singh,1
+1529268,Kolkata Knight Riders,Ramandeep Singh,17
+1529268,Kolkata Knight Riders,SP Narine,0
+1529268,Kolkata Knight Riders,Kartik Tyagi,6
+1529268,Kolkata Knight Riders,VG Arora,0
+1529268,Gujarat Titans,B Sai Sudharsan,22
+1529268,Gujarat Titans,Shubman Gill,86
+1529268,Gujarat Titans,JC Buttler,25
+1529268,Gujarat Titans,Washington Sundar,13
+1529268,Gujarat Titans,GD Phillips,19
+1529268,Gujarat Titans,R Tewatia,7
+1529268,Gujarat Titans,M Shahrukh Khan,3
+1529269,Royal Challengers Bengaluru,PD Salt,63
+1529269,Royal Challengers Bengaluru,V Kohli,19
+1529269,Royal Challengers Bengaluru,D Padikkal,18
+1529269,Royal Challengers Bengaluru,TH David,26
+1529269,Royal Challengers Bengaluru,RM Patidar,8
+1529269,Royal Challengers Bengaluru,JM Sharma,14
+1529269,Royal Challengers Bengaluru,R Shepherd,1
+1529269,Royal Challengers Bengaluru,KH Pandya,12
+1529269,Royal Challengers Bengaluru,B Kumar,3
+1529269,Delhi Capitals,P Nissanka,1
+1529269,Delhi Capitals,KL Rahul,57
+1529269,Delhi Capitals,KK Nair,5
+1529269,Delhi Capitals,Sameer Rizvi,2
+1529269,Delhi Capitals,T Stubbs,60
+1529269,Delhi Capitals,AR Patel,26
+1529269,Delhi Capitals,DA Miller,22
+1529296,Lucknow Super Giants,JP Inglis,85
+1529296,Lucknow Super Giants,MR Marsh,10
+1529296,Lucknow Super Giants,N Pooran,1
+1529296,Lucknow Super Giants,RR Pant,15
+1529296,Lucknow Super Giants,AK Markram,6
+1529296,Lucknow Super Giants,Akshat Raghuwanshi,18
+1529296,Lucknow Super Giants,Shahbaz Ahmed,43
+1529296,Lucknow Super Giants,Himmat Singh,17
+1529296,Lucknow Super Giants,Mohammed Shami,0
+1529296,Chennai Super Kings,SV Samson,28
+1529296,Chennai Super Kings,RD Gaikwad,42
+1529296,Chennai Super Kings,Urvil Patel,65
+1529296,Chennai Super Kings,Kartik Sharma,20
+1529296,Chennai Super Kings,D Brevis,10
+1529296,Chennai Super Kings,PR Veer,17
+1529296,Chennai Super Kings,S Dube,15
+1529282,Delhi Capitals,SU Parakh,0
+1529282,Delhi Capitals,N Rana,1
+1529282,Delhi Capitals,KL Rahul,1
+1529282,Delhi Capitals,Sameer Rizvi,0
+1529282,Delhi Capitals,T Stubbs,5
+1529282,Delhi Capitals,AR Patel,0
+1529282,Delhi Capitals,Abishek Porel,30
+1529282,Delhi Capitals,DA Miller,19
+1529282,Delhi Capitals,KA Jamieson,12
+1529282,Delhi Capitals,Kuldeep Yadav,3
+1529282,Delhi Capitals,PVD Chameera,0
+1529282,Royal Challengers Bengaluru,JG Bethell,20
+1529282,Royal Challengers Bengaluru,V Kohli,23
+1529282,Royal Challengers Bengaluru,D Padikkal,34
+1527683,Sunrisers Hyderabad,TM Head,7
+1527683,Sunrisers Hyderabad,Abhishek Sharma,0
+1527683,Sunrisers Hyderabad,Ishan Kishan,1
+1527683,Sunrisers Hyderabad,LS Livingstone,14
+1527683,Sunrisers Hyderabad,H Klaasen,62
+1527683,Sunrisers Hyderabad,Nithish Kumar Reddy,56
+1527683,Sunrisers Hyderabad,Aniket Verma,2
+1527683,Sunrisers Hyderabad,Harsh Dubey,0
+1527683,Sunrisers Hyderabad,Shivang Kumar,5
+1527683,Sunrisers Hyderabad,HV Patel,4
+1527683,Lucknow Super Giants,AK Markram,45
+1527683,Lucknow Super Giants,MR Marsh,14
+1527683,Lucknow Super Giants,RR Pant,68
+1527683,Lucknow Super Giants,A Badoni,12
+1527683,Lucknow Super Giants,N Pooran,1
+1527683,Lucknow Super Giants,Abdul Samad,16
+1527683,Lucknow Super Giants,MD Choudhary,2
+1529309,Gujarat Titans,B Sai Sudharsan,84
+1529309,Gujarat Titans,Shubman Gill,64
+1529309,Gujarat Titans,JC Buttler,57
+1529309,Gujarat Titans,R Tewatia,0
+1529309,Gujarat Titans,Washington Sundar,7
+1529309,Chennai Super Kings,SV Samson,0
+1529309,Chennai Super Kings,RD Gaikwad,16
+1529309,Chennai Super Kings,MW Short,24
+1529309,Chennai Super Kings,Urvil Patel,0
+1529309,Chennai Super Kings,Kartik Sharma,19
+1529309,Chennai Super Kings,D Brevis,8
+1529309,Chennai Super Kings,S Dube,47
+1529309,Chennai Super Kings,A Kamboj,19
+1529309,Chennai Super Kings,Noor Ahmad,1
+1529309,Chennai Super Kings,Mukesh Choudhary,2
+1529309,Chennai Super Kings,SH Johnson,0
+1527687,Gujarat Titans,B Sai Sudharsan,12
+1527687,Gujarat Titans,Shubman Gill,70
+1527687,Gujarat Titans,JC Buttler,52
+1527687,Gujarat Titans,Washington Sundar,55
+1527687,Gujarat Titans,GD Phillips,14
+1527687,Gujarat Titans,R Tewatia,1
+1527687,Delhi Capitals,P Nissanka,41
+1527687,Delhi Capitals,KL Rahul,92
+1527687,Delhi Capitals,N Rana,5
+1527687,Delhi Capitals,Sameer Rizvi,0
+1527687,Delhi Capitals,DA Miller,41
+1527687,Delhi Capitals,AR Patel,2
+1527687,Delhi Capitals,T Stubbs,7
+1527687,Delhi Capitals,V Nigam,12
+1527687,Delhi Capitals,Kuldeep Yadav,1
+1527693,Royal Challengers Bengaluru,PD Salt,78
+1527693,Royal Challengers Bengaluru,V Kohli,50
+1527693,Royal Challengers Bengaluru,RM Patidar,53
+1527693,Royal Challengers Bengaluru,TH David,34
+1527693,Royal Challengers Bengaluru,JM Sharma,10
+1527693,Royal Challengers Bengaluru,R Shepherd,2
+1527693,Mumbai Indians,RD Rickelton,37
+1527693,Mumbai Indians,RG Sharma,19
+1527693,Mumbai Indians,SA Yadav,33
+1527693,Mumbai Indians,Tilak Varma,1
+1527693,Mumbai Indians,HH Pandya,40
+1527693,Mumbai Indians,SE Rutherford,71
+1527693,Mumbai Indians,Naman Dhir,1
+1527693,Mumbai Indians,MJ Santner,8
+1527678,Lucknow Super Giants,MR Marsh,35
+1527678,Lucknow Super Giants,RR Pant,7
+1527678,Lucknow Super Giants,AK Markram,11
+1527678,Lucknow Super Giants,A Badoni,0
+1527678,Lucknow Super Giants,N Pooran,8
+1527678,Lucknow Super Giants,Abdul Samad,36
+1527678,Lucknow Super Giants,MD Choudhary,14
+1527678,Lucknow Super Giants,Shahbaz Ahmed,15
+1527678,Lucknow Super Giants,Mohammed Shami,1
+1527678,Lucknow Super Giants,A Nortje,0
+1527678,Lucknow Super Giants,Mohsin Khan,0
+1527678,Delhi Capitals,KL Rahul,0
+1527678,Delhi Capitals,N Rana,15
+1527678,Delhi Capitals,P Nissanka,1
+1527678,Delhi Capitals,Sameer Rizvi,70
+1527678,Delhi Capitals,AR Patel,0
+1527678,Delhi Capitals,T Stubbs,39
+1529286,Rajasthan Royals,YBK Jaiswal,6
+1529286,Rajasthan Royals,Dhruv Jurel,42
+1529286,Rajasthan Royals,V Suryavanshi,4
+1529286,Rajasthan Royals,R Parag,90
+1529286,Rajasthan Royals,RA Jadeja,20
+1529286,Rajasthan Royals,D Ferreira,47
+1529286,Rajasthan Royals,SB Dubey,6
+1529286,Rajasthan Royals,JC Archer,1
+1529286,Delhi Capitals,P Nissanka,62
+1529286,Delhi Capitals,KL Rahul,75
+1529286,Delhi Capitals,N Rana,33
+1529286,Delhi Capitals,T Stubbs,18
+1529286,Delhi Capitals,Ashutosh Sharma,25
+1529292,Sunrisers Hyderabad,Abhishek Sharma,35
+1529292,Sunrisers Hyderabad,TM Head,38
+1529292,Sunrisers Hyderabad,Ishan Kishan,55
+1529292,Sunrisers Hyderabad,H Klaasen,69
+1529292,Sunrisers Hyderabad,Nithish Kumar Reddy,29
+1529292,Punjab Kings,Priyansh Arya,1
+1529292,Punjab Kings,P Simran Singh,3
+1529292,Punjab Kings,SS Iyer,5
+1529292,Punjab Kings,C Connolly,107
+1529292,Punjab Kings,MP Stoinis,28
+1529292,Punjab Kings,Suryansh Shedge,25
+1529292,Punjab Kings,Shashank Singh,4
+1529292,Punjab Kings,M Jansen,19
+1529292,Punjab Kings,Vijaykumar Vyshak,1
+1529279,Rajasthan Royals,YBK Jaiswal,10
+1529279,Rajasthan Royals,V Suryavanshi,103
+1529279,Rajasthan Royals,Dhruv Jurel,51
+1529279,Rajasthan Royals,R Parag,7
+1529279,Rajasthan Royals,D Ferreira,33
+1529279,Rajasthan Royals,SO Hetmyer,11
+1529279,Rajasthan Royals,RA Jadeja,4
+1529279,Rajasthan Royals,JC Archer,2
+1529279,Sunrisers Hyderabad,TM Head,6
+1529279,Sunrisers Hyderabad,Ishan Kishan,74
+1529279,Sunrisers Hyderabad,Abhishek Sharma,57
+1529279,Sunrisers Hyderabad,H Klaasen,29
+1529279,Sunrisers Hyderabad,Nithish Kumar Reddy,36
+1529279,Sunrisers Hyderabad,S Arora,8
+1529279,Sunrisers Hyderabad,Aniket Verma,1
+1529278,Delhi Capitals,P Nissanka,11
+1529278,Delhi Capitals,KL Rahul,152
+1529278,Delhi Capitals,N Rana,91
+1529278,Delhi Capitals,DA Miller,3
+1529278,Punjab Kings,Priyansh Arya,43
+1529278,Punjab Kings,P Simran Singh,76
+1529278,Punjab Kings,C Connolly,17
+1529278,Punjab Kings,SS Iyer,71
+1529278,Punjab Kings,N Wadhera,25
+1529278,Punjab Kings,Shashank Singh,19
+1529293,Lucknow Super Giants,MR Marsh,111
+1529293,Lucknow Super Giants,AA Kulkarni,17
+1529293,Lucknow Super Giants,N Pooran,38
+1529293,Lucknow Super Giants,RR Pant,32
+1529293,Lucknow Super Giants,AK Markram,1
+1529293,Royal Challengers Bengaluru,JG Bethell,4
+1529293,Royal Challengers Bengaluru,D Padikkal,34
+1529293,Royal Challengers Bengaluru,V Kohli,0
+1529293,Royal Challengers Bengaluru,RM Patidar,61
+1529293,Royal Challengers Bengaluru,JM Sharma,1
+1529293,Royal Challengers Bengaluru,TH David,40
+1529293,Royal Challengers Bengaluru,KH Pandya,28
+1529293,Royal Challengers Bengaluru,R Shepherd,23
+1529287,Mumbai Indians,WG Jacks,1
+1529287,Mumbai Indians,RD Rickelton,37
+1529287,Mumbai Indians,Naman Dhir,57
+1529287,Mumbai Indians,SA Yadav,21
+1529287,Mumbai Indians,Tilak Varma,5
+1529287,Mumbai Indians,HH Pandya,18
+1529287,Mumbai Indians,R Minz,5
+1529287,Mumbai Indians,Krish Bhagat,3
+1529287,Mumbai Indians,TA Boult,7
+1529287,Chennai Super Kings,SV Samson,11
+1529287,Chennai Super Kings,RD Gaikwad,67
+1529287,Chennai Super Kings,Urvil Patel,24
+1529287,Chennai Super Kings,Kartik Sharma,54
+1527679,Sunrisers Hyderabad,TM Head,46
+1527679,Sunrisers Hyderabad,Abhishek Sharma,48
+1527679,Sunrisers Hyderabad,Ishan Kishan,14
+1527679,Sunrisers Hyderabad,H Klaasen,52
+1527679,Sunrisers Hyderabad,Aniket Verma,1
+1527679,Sunrisers Hyderabad,Nithish Kumar Reddy,39
+1527679,Sunrisers Hyderabad,S Arora,0
+1527679,Sunrisers Hyderabad,Harsh Dubey,9
+1527679,Sunrisers Hyderabad,Shivang Kumar,4
+1527679,Kolkata Knight Riders,AM Rahane,8
+1527679,Kolkata Knight Riders,FH Allen,28
+1527679,Kolkata Knight Riders,A Raghuvanshi,52
+1527679,Kolkata Knight Riders,C Green,2
+1527679,Kolkata Knight Riders,RK Singh,35
+1527679,Kolkata Knight Riders,AS Roy,0
+1527679,Kolkata Knight Riders,Ramandeep Singh,10
+1527679,Kolkata Knight Riders,SP Narine,12
+1527679,Kolkata Knight Riders,Kartik Tyagi,5
+1527679,Kolkata Knight Riders,VG Arora,1
+1527679,Kolkata Knight Riders,CV Varun,0
+1527692,Lucknow Super Giants,AK Markram,30
+1527692,Lucknow Super Giants,MR Marsh,11
+1527692,Lucknow Super Giants,RR Pant,18
+1527692,Lucknow Super Giants,A Badoni,9
+1527692,Lucknow Super Giants,N Pooran,19
+1527692,Lucknow Super Giants,Abdul Samad,18
+1527692,Lucknow Super Giants,MD Choudhary,18
+1527692,Lucknow Super Giants,GF Linde,16
+1527692,Lucknow Super Giants,Mohammed Shami,12
+1527692,Lucknow Super Giants,Avesh Khan,4
+1527692,Gujarat Titans,B Sai Sudharsan,15
+1527692,Gujarat Titans,Shubman Gill,56
+1527692,Gujarat Titans,JC Buttler,60
+1527692,Gujarat Titans,Washington Sundar,21
+1527692,Gujarat Titans,R Tewatia,10
+1527686,Rajasthan Royals,YBK Jaiswal,77
+1527686,Rajasthan Royals,V Suryavanshi,39
+1527686,Rajasthan Royals,Dhruv Jurel,2
+1527686,Rajasthan Royals,R Parag,20
+1527686,Rajasthan Royals,SO Hetmyer,6
+1527686,Mumbai Indians,RD Rickelton,8
+1527686,Mumbai Indians,RG Sharma,5
+1527686,Mumbai Indians,SA Yadav,6
+1527686,Mumbai Indians,Tilak Varma,14
+1527686,Mumbai Indians,HH Pandya,9
+1527686,Mumbai Indians,Naman Dhir,25
+1527686,Mumbai Indians,SE Rutherford,25
+1527686,Mumbai Indians,SN Thakur,8
+1527686,Mumbai Indians,DL Chahar,6
+1527686,Mumbai Indians,TA Boult,1
+1527686,Mumbai Indians,JJ Bumrah,5
+1527690,Sunrisers Hyderabad,Abhishek Sharma,74
+1527690,Sunrisers Hyderabad,TM Head,38
+1527690,Sunrisers Hyderabad,Ishan Kishan,27
+1527690,Sunrisers Hyderabad,H Klaasen,39
+1527690,Sunrisers Hyderabad,Aniket Verma,18
+1527690,Sunrisers Hyderabad,S Arora,9
+1527690,Sunrisers Hyderabad,Nithish Kumar Reddy,0
+1527690,Sunrisers Hyderabad,Harsh Dubey,1
+1527690,Punjab Kings,Priyansh Arya,57
+1527690,Punjab Kings,P Simran Singh,51
+1527690,Punjab Kings,C Connolly,11
+1527690,Punjab Kings,SS Iyer,69
+1527690,Punjab Kings,N Wadhera,14
+1527690,Punjab Kings,Shashank Singh,16
+1527684,Royal Challengers Bengaluru,PD Salt,46
+1527684,Royal Challengers Bengaluru,V Kohli,28
+1527684,Royal Challengers Bengaluru,D Padikkal,50
+1527684,Royal Challengers Bengaluru,RM Patidar,48
+1527684,Royal Challengers Bengaluru,TH David,70
+1527684,Chennai Super Kings,SV Samson,9
+1527684,Chennai Super Kings,RD Gaikwad,7
+1527684,Chennai Super Kings,A Mhatre,1
+1527684,Chennai Super Kings,SN Khan,50
+1527684,Chennai Super Kings,Kartik Sharma,6
+1527684,Chennai Super Kings,S Dube,18
+1527684,Chennai Super Kings,PR Veer,43
+1527684,Chennai Super Kings,J Overton,37
+1527684,Chennai Super Kings,A Kamboj,19
+1527684,Chennai Super Kings,Noor Ahmad,8
+1527684,Chennai Super Kings,MJ Henry,2
+1422139,Lucknow Super Giants,Q de Kock,6
+1422139,Lucknow Super Giants,D Padikkal,7
+1422139,Lucknow Super Giants,KL Rahul,33
+1422139,Lucknow Super Giants,MP Stoinis,58
+1422139,Lucknow Super Giants,N Pooran,32
+1422139,Lucknow Super Giants,A Badoni,20
+1422139,Lucknow Super Giants,KH Pandya,2
+1422139,Gujarat Titans,B Sai Sudharsan,31
+1422139,Gujarat Titans,Shubman Gill,19
+1422139,Gujarat Titans,KS Williamson,1
+1422139,Gujarat Titans,BR Sharath,2
+1422139,Gujarat Titans,V Shankar,17
+1422139,Gujarat Titans,DG Nalkande,12
+1422139,Gujarat Titans,R Tewatia,30
+1422139,Gujarat Titans,Rashid Khan,0
+1422139,Gujarat Titans,UT Yadav,2
+1422139,Gujarat Titans,SH Johnson,0
+1422139,Gujarat Titans,Noor Ahmad,4
+1473438,Kolkata Knight Riders,Q de Kock,4
+1473438,Kolkata Knight Riders,AM Rahane,56
+1473438,Kolkata Knight Riders,SP Narine,44
+1473438,Kolkata Knight Riders,VR Iyer,6
+1473438,Kolkata Knight Riders,A Raghuvanshi,30
+1473438,Kolkata Knight Riders,RK Singh,12
+1473438,Kolkata Knight Riders,AD Russell,4
+1473438,Kolkata Knight Riders,Ramandeep Singh,6
+1473438,Kolkata Knight Riders,Harshit Rana,5
+1473438,Kolkata Knight Riders,SH Johnson,1
+1473438,Royal Challengers Bengaluru,PD Salt,56
+1473438,Royal Challengers Bengaluru,V Kohli,59
+1473438,Royal Challengers Bengaluru,D Padikkal,10
+1473438,Royal Challengers Bengaluru,RM Patidar,34
+1473438,Royal Challengers Bengaluru,LS Livingstone,15
+1529291,Delhi Capitals,P Nissanka,19
+1529291,Delhi Capitals,KL Rahul,12
+1529291,Delhi Capitals,N Rana,15
+1529291,Delhi Capitals,KK Nair,13
+1529291,Delhi Capitals,AR Patel,2
+1529291,Delhi Capitals,T Stubbs,38
+1529291,Delhi Capitals,Sameer Rizvi,40
+1529291,Delhi Capitals,Ashutosh Sharma,14
+1529291,Chennai Super Kings,SV Samson,87
+1529291,Chennai Super Kings,RD Gaikwad,6
+1529291,Chennai Super Kings,Urvil Patel,17
+1529291,Chennai Super Kings,Kartik Sharma,41
+1529285,Royal Challengers Bengaluru,JG Bethell,5
+1529285,Royal Challengers Bengaluru,V Kohli,28
+1529285,Royal Challengers Bengaluru,D Padikkal,40
+1529285,Royal Challengers Bengaluru,RM Patidar,19
+1529285,Royal Challengers Bengaluru,JM Sharma,1
+1529285,Royal Challengers Bengaluru,TH David,9
+1529285,Royal Challengers Bengaluru,KH Pandya,4
+1529285,Royal Challengers Bengaluru,R Shepherd,17
+1529285,Royal Challengers Bengaluru,B Kumar,15
+1529285,Royal Challengers Bengaluru,VR Iyer,12
+1529285,Royal Challengers Bengaluru,JR Hazlewood,0
+1529285,Gujarat Titans,B Sai Sudharsan,6
+1529285,Gujarat Titans,Shubman Gill,43
+1529285,Gujarat Titans,JC Buttler,39
+1529285,Gujarat Titans,Washington Sundar,12
+1529285,Gujarat Titans,M Shahrukh Khan,8
+1529285,Gujarat Titans,R Tewatia,27
+1529285,Gujarat Titans,JO Holder,12
+1529285,Gujarat Titans,Rashid Khan,7
+1529284,Mumbai Indians,WG Jacks,46
+1529284,Mumbai Indians,RD Rickelton,123
+1529284,Mumbai Indians,SA Yadav,5
+1529284,Mumbai Indians,Naman Dhir,22
+1529284,Mumbai Indians,HH Pandya,31
+1529284,Mumbai Indians,Tilak Varma,7
+1529284,Mumbai Indians,R Minz,1
+1529284,Sunrisers Hyderabad,Abhishek Sharma,45
+1529284,Sunrisers Hyderabad,TM Head,76
+1529284,Sunrisers Hyderabad,Ishan Kishan,0
+1529284,Sunrisers Hyderabad,H Klaasen,65
+1529284,Sunrisers Hyderabad,Nithish Kumar Reddy,21
+1529284,Sunrisers Hyderabad,S Arora,30
+1529290,Lucknow Super Giants,MR Marsh,44
+1529290,Lucknow Super Giants,JP Inglis,13
+1529290,Lucknow Super Giants,N Pooran,63
+1529290,Lucknow Super Giants,RR Pant,15
+1529290,Lucknow Super Giants,AK Markram,31
+1529290,Lucknow Super Giants,Akshat Raghuwanshi,11
+1529290,Lucknow Super Giants,Himmat Singh,40
+1529290,Mumbai Indians,RD Rickelton,83
+1529290,Mumbai Indians,RG Sharma,84
+1529290,Mumbai Indians,Tilak Varma,11
+1529290,Mumbai Indians,SA Yadav,12
+1529290,Mumbai Indians,Naman Dhir,23
+1529290,Mumbai Indians,WG Jacks,10
+1473439,Sunrisers Hyderabad,Abhishek Sharma,24
+1473439,Sunrisers Hyderabad,TM Head,67
+1473439,Sunrisers Hyderabad,Ishan Kishan,106
+1473439,Sunrisers Hyderabad,Nithish Kumar Reddy,30
+1473439,Sunrisers Hyderabad,H Klaasen,34
+1473439,Sunrisers Hyderabad,Aniket Verma,7
+1473439,Sunrisers Hyderabad,A Manohar,0
+1473439,Sunrisers Hyderabad,PJ Cummins,0
+1473439,Rajasthan Royals,YBK Jaiswal,1
+1473439,Rajasthan Royals,SV Samson,66
+1473439,Rajasthan Royals,R Parag,4
+1473439,Rajasthan Royals,N Rana,11
+1473439,Rajasthan Royals,Dhruv Jurel,70
+1473439,Rajasthan Royals,SB Dubey,34
+1473439,Rajasthan Royals,SO Hetmyer,42
+1473439,Rajasthan Royals,JC Archer,1
+1422138,Mumbai Indians,RG Sharma,49
+1422138,Mumbai Indians,Ishan Kishan,42
+1422138,Mumbai Indians,SA Yadav,0
+1422138,Mumbai Indians,HH Pandya,39
+1422138,Mumbai Indians,Tilak Varma,6
+1422138,Mumbai Indians,TH David,45
+1422138,Mumbai Indians,R Shepherd,39
+1422138,Delhi Capitals,PP Shaw,66
+1422138,Delhi Capitals,DA Warner,10
+1422138,Delhi Capitals,Abishek Porel,41
+1422138,Delhi Capitals,T Stubbs,71
+1422138,Delhi Capitals,RR Pant,1
+1422138,Delhi Capitals,AR Patel,8
+1422138,Delhi Capitals,Lalit Yadav,3
+1422138,Delhi Capitals,Kumar Kushagra,0
+1422138,Delhi Capitals,JA Richardson,2
+1527685,Kolkata Knight Riders,AM Rahane,8
+1527685,Kolkata Knight Riders,FH Allen,6
+1527685,Kolkata Knight Riders,C Green,4
+1527685,Kolkata Knight Riders,A Raghuvanshi,7
+1527691,Chennai Super Kings,SV Samson,115
+1527691,Chennai Super Kings,RD Gaikwad,15
+1527691,Chennai Super Kings,A Mhatre,59
+1527691,Chennai Super Kings,S Dube,20
+1527691,Delhi Capitals,P Nissanka,41
+1527691,Delhi Capitals,KL Rahul,18
+1527691,Delhi Capitals,AR Patel,1
+1527691,Delhi Capitals,Sameer Rizvi,6
+1527691,Delhi Capitals,DA Miller,17
+1527691,Delhi Capitals,T Stubbs,60
+1527691,Delhi Capitals,Ashutosh Sharma,19
+1527691,Delhi Capitals,Auqib Nabi,4
+1527691,Delhi Capitals,Kuldeep Yadav,4
+1527691,Delhi Capitals,L Ngidi,3
+1527691,Delhi Capitals,T Natarajan,1
+1529302,Chennai Super Kings,SV Samson,20
+1529302,Chennai Super Kings,RD Gaikwad,13
+1529302,Chennai Super Kings,Urvil Patel,6
+1529302,Chennai Super Kings,Kartik Sharma,71
+1529302,Chennai Super Kings,D Brevis,25
+1529302,Chennai Super Kings,S Dube,32
+1529302,Chennai Super Kings,PR Veer,13
+1529302,Lucknow Super Giants,MR Marsh,90
+1529302,Lucknow Super Giants,JP Inglis,36
+1529302,Lucknow Super Giants,N Pooran,32
+1529302,Lucknow Super Giants,Abdul Samad,7
+1529302,Lucknow Super Giants,MD Choudhary,13
+1527688,Kolkata Knight Riders,AM Rahane,41
+1527688,Kolkata Knight Riders,FH Allen,9
+1527688,Kolkata Knight Riders,A Raghuvanshi,45
+1527688,Kolkata Knight Riders,C Green,32
+1527688,Kolkata Knight Riders,RK Singh,4
+1527688,Kolkata Knight Riders,R Powell,39
+1527688,Lucknow Super Giants,MR Marsh,15
+1527688,Lucknow Super Giants,AK Markram,22
+1527688,Lucknow Super Giants,RR Pant,10
+1527688,Lucknow Super Giants,A Badoni,54
+1527688,Lucknow Super Giants,N Pooran,13
+1527688,Lucknow Super Giants,Abdul Samad,2
+1527688,Lucknow Super Giants,MD Choudhary,54
+1527688,Lucknow Super Giants,Mohammed Shami,1
+1527688,Lucknow Super Giants,Avesh Khan,1
+1527677,Gujarat Titans,B Sai Sudharsan,13
+1527677,Gujarat Titans,Shubman Gill,39
+1527677,Gujarat Titans,JC Buttler,38
+1527677,Gujarat Titans,GD Phillips,25
+1527677,Gujarat Titans,Washington Sundar,18
+1527677,Gujarat Titans,M Shahrukh Khan,4
+1527677,Gujarat Titans,R Tewatia,11
+1527677,Gujarat Titans,Rashid Khan,0
+1527677,Punjab Kings,Priyansh Arya,7
+1527677,Punjab Kings,C Connolly,72
+1527677,Punjab Kings,P Simran Singh,37
+1527677,Punjab Kings,SS Iyer,18
+1527677,Punjab Kings,N Wadhera,3
+1527677,Punjab Kings,Shashank Singh,4
+1527677,Punjab Kings,MP Stoinis,0
+1527677,Punjab Kings,M Jansen,9
+1527677,Punjab Kings,XC Bartlett,11
+1422135,Gujarat Titans,WP Saha,11
+1422135,Gujarat Titans,Shubman Gill,89
+1422135,Gujarat Titans,KS Williamson,26
+1422135,Gujarat Titans,B Sai Sudharsan,33
+1422135,Gujarat Titans,V Shankar,8
+1422135,Gujarat Titans,R Tewatia,23
+1422135,Punjab Kings,S Dhawan,1
+1422135,Punjab Kings,JM Bairstow,22
+1422135,Punjab Kings,P Simran Singh,35
+1422135,Punjab Kings,SM Curran,5
+1422135,Punjab Kings,Sikandar Raza,15
+1422135,Punjab Kings,Shashank Singh,61
+1422135,Punjab Kings,JM Sharma,16
+1422135,Punjab Kings,Ashutosh Sharma,31
+1422135,Punjab Kings,Harpreet Brar,1
+1422121,Kolkata Knight Riders,PD Salt,54
+1422121,Kolkata Knight Riders,SP Narine,2
+1422121,Kolkata Knight Riders,VR Iyer,7
+1422121,Kolkata Knight Riders,SS Iyer,0
+1422121,Kolkata Knight Riders,N Rana,9
+1422121,Kolkata Knight Riders,Ramandeep Singh,35
+1422121,Kolkata Knight Riders,RK Singh,23
+1422121,Kolkata Knight Riders,AD Russell,64
+1422121,Kolkata Knight Riders,MA Starc,6
+1422121,Sunrisers Hyderabad,MA Agarwal,32
+1422121,Sunrisers Hyderabad,Abhishek Sharma,32
+1422121,Sunrisers Hyderabad,RA Tripathi,20
+1422121,Sunrisers Hyderabad,AK Markram,18
+1422121,Sunrisers Hyderabad,H Klaasen,63
+1422121,Sunrisers Hyderabad,Abdul Samad,15
+1422121,Sunrisers Hyderabad,Shahbaz Ahmed,16
+1422121,Sunrisers Hyderabad,M Jansen,1
+1422121,Sunrisers Hyderabad,PJ Cummins,0
+1529289,Punjab Kings,Priyansh Arya,2
+1529289,Punjab Kings,C Connolly,0
+1529289,Punjab Kings,SS Iyer,19
+1529289,Punjab Kings,P Simran Singh,15
+1529289,Punjab Kings,N Wadhera,0
+1529289,Punjab Kings,Suryansh Shedge,57
+1529289,Punjab Kings,MP Stoinis,40
+1529289,Punjab Kings,M Jansen,20
+1529289,Punjab Kings,XC Bartlett,0
+1529289,Punjab Kings,Vijaykumar Vyshak,1
+1529289,Punjab Kings,Arshdeep Singh,1
+1529289,Gujarat Titans,B Sai Sudharsan,57
+1529289,Gujarat Titans,Shubman Gill,5
+1529289,Gujarat Titans,JC Buttler,26
+1529289,Gujarat Titans,N Sindhu,15
+1529289,Gujarat Titans,Washington Sundar,40
+1529289,Gujarat Titans,R Tewatia,2
+1529289,Gujarat Titans,JO Holder,5
+1529289,Gujarat Titans,Arshad Khan,8
+1529276,Chennai Super Kings,SV Samson,101
+1529276,Chennai Super Kings,RD Gaikwad,22
+1529276,Chennai Super Kings,SN Khan,14
+1529276,Chennai Super Kings,S Dube,5
+1529276,Chennai Super Kings,D Brevis,21
+1529276,Chennai Super Kings,Kartik Sharma,18
+1529276,Chennai Super Kings,J Overton,15
+1529276,Chennai Super Kings,AJ Hosein,2
+1529276,Mumbai Indians,Q de Kock,7
+1529276,Mumbai Indians,DV Malewar,0
+1529276,Mumbai Indians,SA Yadav,36
+1529276,Mumbai Indians,Naman Dhir,0
+1529276,Mumbai Indians,Tilak Varma,37
+1529276,Mumbai Indians,HH Pandya,1
+1529276,Mumbai Indians,SE Rutherford,0
+1529276,Mumbai Indians,SN Thakur,6
+1529276,Mumbai Indians,Krish Bhagat,7
+1529276,Mumbai Indians,JJ Bumrah,2
+1529276,Mumbai Indians,Ashwani Kumar,1
+1529277,Gujarat Titans,B Sai Sudharsan,100
+1529277,Gujarat Titans,Shubman Gill,32
+1529277,Gujarat Titans,JC Buttler,25
+1529277,Gujarat Titans,Washington Sundar,19
+1529277,Gujarat Titans,JO Holder,23
+1529277,Royal Challengers Bengaluru,JG Bethell,14
+1529277,Royal Challengers Bengaluru,V Kohli,81
+1529277,Royal Challengers Bengaluru,D Padikkal,55
+1529277,Royal Challengers Bengaluru,RM Patidar,8
+1529277,Royal Challengers Bengaluru,JM Sharma,10
+1529277,Royal Challengers Bengaluru,TH David,10
+1529277,Royal Challengers Bengaluru,KH Pandya,23
+1529288,Sunrisers Hyderabad,Abhishek Sharma,15
+1529288,Sunrisers Hyderabad,TM Head,61
+1529288,Sunrisers Hyderabad,Ishan Kishan,42
+1529288,Sunrisers Hyderabad,H Klaasen,11
+1529288,Sunrisers Hyderabad,R Smaran,4
+1529288,Sunrisers Hyderabad,Aniket Verma,6
+1529288,Sunrisers Hyderabad,S Arora,2
+1529288,Sunrisers Hyderabad,PJ Cummins,10
+1529288,Sunrisers Hyderabad,Shivang Kumar,1
+1529288,Sunrisers Hyderabad,E Malinga,2
+1529288,Sunrisers Hyderabad,HV Patel,6
+1529288,Kolkata Knight Riders,AM Rahane,43
+1529288,Kolkata Knight Riders,FH Allen,29
+1529288,Kolkata Knight Riders,A Raghuvanshi,59
+1529288,Kolkata Knight Riders,RK Singh,22
+1529288,Kolkata Knight Riders,C Green,3
+1422120,Delhi Capitals,DA Warner,29
+1422120,Delhi Capitals,MR Marsh,20
+1422120,Delhi Capitals,SD Hope,33
+1422120,Delhi Capitals,RR Pant,18
+1422120,Delhi Capitals,RK Bhui,3
+1422120,Delhi Capitals,T Stubbs,5
+1422120,Delhi Capitals,AR Patel,21
+1422120,Delhi Capitals,Sumit Kumar,2
+1422120,Delhi Capitals,Abishek Porel,32
+1422120,Delhi Capitals,Kuldeep Yadav,1
+1422120,Punjab Kings,S Dhawan,22
+1422120,Punjab Kings,JM Bairstow,9
+1422120,Punjab Kings,P Simran Singh,26
+1422120,Punjab Kings,SM Curran,63
+1422120,Punjab Kings,JM Sharma,9
+1422120,Punjab Kings,LS Livingstone,38
+1422120,Punjab Kings,Shashank Singh,0
+1422120,Punjab Kings,Harpreet Brar,2
+1422134,Kolkata Knight Riders,PD Salt,18
+1422134,Kolkata Knight Riders,SP Narine,85
+1422134,Kolkata Knight Riders,A Raghuvanshi,54
+1422134,Kolkata Knight Riders,AD Russell,41
+1422134,Kolkata Knight Riders,SS Iyer,18
+1422134,Kolkata Knight Riders,RK Singh,26
+1422134,Kolkata Knight Riders,Ramandeep Singh,2
+1422134,Kolkata Knight Riders,MA Starc,1
+1422134,Kolkata Knight Riders,VR Iyer,5
+1422134,Delhi Capitals,DA Warner,18
+1422134,Delhi Capitals,PP Shaw,10
+1422134,Delhi Capitals,MR Marsh,0
+1422134,Delhi Capitals,Abishek Porel,0
+1422134,Delhi Capitals,T Stubbs,54
+1422134,Delhi Capitals,RR Pant,55
+1422134,Delhi Capitals,AR Patel,0
+1422134,Delhi Capitals,Sumit Kumar,7
+1422134,Delhi Capitals,Rasikh Salam,1
+1422134,Delhi Capitals,A Nortje,4
+1422134,Delhi Capitals,I Sharma,1
+1527676,Chennai Super Kings,SV Samson,6
+1527676,Chennai Super Kings,RD Gaikwad,6
+1527676,Chennai Super Kings,A Mhatre,0
+1527676,Chennai Super Kings,SN Khan,17
+1527676,Chennai Super Kings,MW Short,2
+1527676,Chennai Super Kings,Kartik Sharma,18
+1527676,Chennai Super Kings,S Dube,6
+1527676,Chennai Super Kings,J Overton,43
+1527676,Chennai Super Kings,Noor Ahmad,1
+1527676,Chennai Super Kings,MJ Henry,5
+1527676,Chennai Super Kings,A Kamboj,7
+1527676,Rajasthan Royals,YBK Jaiswal,38
+1527676,Rajasthan Royals,V Suryavanshi,52
+1527676,Rajasthan Royals,Dhruv Jurel,18
+1527676,Rajasthan Royals,R Parag,14
+1527689,Royal Challengers Bengaluru,PD Salt,0
+1527689,Royal Challengers Bengaluru,D Padikkal,14
+1527689,Royal Challengers Bengaluru,V Kohli,32
+1527689,Royal Challengers Bengaluru,RM Patidar,63
+1527689,Royal Challengers Bengaluru,KH Pandya,1
+1527689,Royal Challengers Bengaluru,JM Sharma,5
+1527689,Royal Challengers Bengaluru,TH David,13
+1527689,Royal Challengers Bengaluru,R Shepherd,22
+1527689,Royal Challengers Bengaluru,VR Iyer,29
+1527689,Royal Challengers Bengaluru,B Kumar,9
+1527689,Rajasthan Royals,YBK Jaiswal,13
+1527689,Rajasthan Royals,V Suryavanshi,78
+1527689,Rajasthan Royals,Dhruv Jurel,81
+1527689,Rajasthan Royals,SO Hetmyer,0
+1527689,Rajasthan Royals,R Parag,3
+1527689,Rajasthan Royals,RA Jadeja,24
+1529303,Kolkata Knight Riders,AM Rahane,14
+1529303,Kolkata Knight Riders,FH Allen,93
+1529303,Kolkata Knight Riders,A Raghuvanshi,82
+1529303,Kolkata Knight Riders,C Green,52
+1529303,Gujarat Titans,B Sai Sudharsan,53
+1529303,Gujarat Titans,Shubman Gill,85
+1529303,Gujarat Titans,N Sindhu,1
+1529303,Gujarat Titans,JC Buttler,57
+1529303,Gujarat Titans,R Tewatia,2
+1529301,Punjab Kings,Priyansh Arya,22
+1529301,Punjab Kings,P Simran Singh,57
+1529301,Punjab Kings,C Connolly,21
+1529301,Punjab Kings,SS Iyer,4
+1529301,Punjab Kings,Suryansh Shedge,8
+1529301,Punjab Kings,Shashank Singh,2
+1529301,Punjab Kings,Azmatullah Omarzai,38
+1529301,Punjab Kings,M Jansen,2
+1529301,Punjab Kings,Vishnu Vinod,15
+1529301,Punjab Kings,XC Bartlett,18
+1529301,Mumbai Indians,RG Sharma,25
+1529301,Mumbai Indians,RD Rickelton,48
+1529301,Mumbai Indians,Naman Dhir,9
+1529301,Mumbai Indians,Tilak Varma,75
+1529301,Mumbai Indians,SE Rutherford,20
+1529301,Mumbai Indians,WG Jacks,25
+1527674,Sunrisers Hyderabad,TM Head,11
+1527674,Sunrisers Hyderabad,Abhishek Sharma,7
+1527674,Sunrisers Hyderabad,Ishan Kishan,80
+1527674,Sunrisers Hyderabad,Nithish Kumar Reddy,1
+1527674,Sunrisers Hyderabad,H Klaasen,31
+1527674,Sunrisers Hyderabad,S Arora,9
+1527674,Sunrisers Hyderabad,Aniket Verma,43
+1527674,Sunrisers Hyderabad,Harsh Dubey,3
+1527674,Sunrisers Hyderabad,HV Patel,0
+1527674,Sunrisers Hyderabad,DA Payne,6
+1527674,Sunrisers Hyderabad,JD Unadkat,4
+1527674,Royal Challengers Bengaluru,PD Salt,8
+1527674,Royal Challengers Bengaluru,D Padikkal,61
+1527674,Royal Challengers Bengaluru,V Kohli,69
+1527674,Royal Challengers Bengaluru,RM Patidar,31
+1527674,Royal Challengers Bengaluru,JM Sharma,0
+1527674,Royal Challengers Bengaluru,TH David,16
+1422122,Rajasthan Royals,YBK Jaiswal,24
+1422122,Rajasthan Royals,JC Buttler,11
+1422122,Rajasthan Royals,SV Samson,82
+1422122,Rajasthan Royals,R Parag,43
+1422122,Rajasthan Royals,SO Hetmyer,5
+1422122,Rajasthan Royals,Dhruv Jurel,20
+1422122,Lucknow Super Giants,Q de Kock,4
+1422122,Lucknow Super Giants,D Padikkal,0
+1422122,Lucknow Super Giants,KL Rahul,58
+1422122,Lucknow Super Giants,A Badoni,1
+1422122,Lucknow Super Giants,DJ Hooda,26
+1422122,Lucknow Super Giants,N Pooran,64
+1422122,Lucknow Super Giants,MP Stoinis,3
+1422122,Lucknow Super Giants,KH Pandya,3
+1422136,Chennai Super Kings,R Ravindra,12
+1422136,Chennai Super Kings,RD Gaikwad,26
+1422136,Chennai Super Kings,AM Rahane,35
+1422136,Chennai Super Kings,S Dube,45
+1422136,Chennai Super Kings,RA Jadeja,31
+1422136,Chennai Super Kings,DJ Mitchell,13
+1422136,Chennai Super Kings,MS Dhoni,1
+1422136,Sunrisers Hyderabad,TM Head,31
+1422136,Sunrisers Hyderabad,Abhishek Sharma,37
+1422136,Sunrisers Hyderabad,AK Markram,50
+1422136,Sunrisers Hyderabad,Shahbaz Ahmed,18
+1422136,Sunrisers Hyderabad,H Klaasen,10
+1422136,Sunrisers Hyderabad,Nithish Kumar Reddy,14
+1535462,Royal Challengers Bengaluru,VR Iyer,19
+1535462,Royal Challengers Bengaluru,V Kohli,43
+1535462,Royal Challengers Bengaluru,D Padikkal,30
+1535462,Royal Challengers Bengaluru,RM Patidar,93
+1535462,Royal Challengers Bengaluru,KH Pandya,43
+1535462,Royal Challengers Bengaluru,TH David,4
+1535462,Royal Challengers Bengaluru,JM Sharma,15
+1535462,Gujarat Titans,B Sai Sudharsan,14
+1535462,Gujarat Titans,Shubman Gill,2
+1535462,Gujarat Titans,JC Buttler,29
+1535462,Gujarat Titans,N Sindhu,5
+1535462,Gujarat Titans,Washington Sundar,8
+1535462,Gujarat Titans,JO Holder,0
+1535462,Gujarat Titans,R Tewatia,68
+1535462,Gujarat Titans,Rashid Khan,8
+1535462,Gujarat Titans,K Rabada,9
+1535462,Gujarat Titans,Mohammed Siraj,5
+1535462,Gujarat Titans,M Prasidh Krishna,6
+1529275,Rajasthan Royals,YBK Jaiswal,22
+1529275,Rajasthan Royals,V Suryavanshi,8
+1529275,Rajasthan Royals,Dhruv Jurel,0
+1529275,Rajasthan Royals,R Parag,20
+1529275,Rajasthan Royals,SO Hetmyer,22
+1529275,Rajasthan Royals,RA Jadeja,43
+1529275,Rajasthan Royals,D Ferreira,20
+1529275,Rajasthan Royals,SB Dubey,19
+1529275,Lucknow Super Giants,MR Marsh,55
+1529275,Lucknow Super Giants,A Badoni,0
+1529275,Lucknow Super Giants,RR Pant,0
+1529275,Lucknow Super Giants,AK Markram,0
+1529275,Lucknow Super Giants,N Pooran,22
+1529275,Lucknow Super Giants,Himmat Singh,15
+1529275,Lucknow Super Giants,MD Choudhary,7
+1529275,Lucknow Super Giants,Mohammed Shami,6
+1529275,Lucknow Super Giants,MP Yadav,5
+1529275,Lucknow Super Giants,DS Rathi,2
+1529275,Lucknow Super Giants,Mohsin Khan,0
+1529274,Sunrisers Hyderabad,Abhishek Sharma,135
+1529274,Sunrisers Hyderabad,TM Head,37
+1529274,Sunrisers Hyderabad,Ishan Kishan,25
+1529274,Sunrisers Hyderabad,H Klaasen,37
+1529274,Delhi Capitals,P Nissanka,8
+1529274,Delhi Capitals,KL Rahul,37
+1529274,Delhi Capitals,N Rana,57
+1529274,Delhi Capitals,Sameer Rizvi,41
+1529274,Delhi Capitals,DA Miller,0
+1529274,Delhi Capitals,T Stubbs,27
+1529274,Delhi Capitals,Ashutosh Sharma,14
+1529274,Delhi Capitals,AR Patel,2
+1529274,Delhi Capitals,Kuldeep Yadav,1
+1529274,Delhi Capitals,L Ngidi,0
+1535463,Rajasthan Royals,YBK Jaiswal,29
+1535463,Rajasthan Royals,V Suryavanshi,97
+1535463,Rajasthan Royals,Dhruv Jurel,50
+1535463,Rajasthan Royals,R Parag,26
+1535463,Rajasthan Royals,D Ferreira,12
+1535463,Rajasthan Royals,MD Shanaka,5
+1535463,Rajasthan Royals,RA Jadeja,12
+1535463,Rajasthan Royals,JC Archer,4
+1535463,Rajasthan Royals,N Burger,1
+1535463,Rajasthan Royals,SS Mishra,1
+1535463,Sunrisers Hyderabad,Abhishek Sharma,0
+1535463,Sunrisers Hyderabad,Ishan Kishan,33
+1535463,Sunrisers Hyderabad,TM Head,17
+1535463,Sunrisers Hyderabad,R Smaran,1
+1535463,Sunrisers Hyderabad,H Klaasen,18
+1535463,Sunrisers Hyderabad,Nithish Kumar Reddy,38
+1535463,Sunrisers Hyderabad,Salil Arora,35
+1535463,Sunrisers Hyderabad,PJ Cummins,1
+1535463,Sunrisers Hyderabad,Shivang Kumar,27
+1535463,Sunrisers Hyderabad,E Malinga,5
+1535463,Sunrisers Hyderabad,Sakib Hussain,5
+1422137,Royal Challengers Bengaluru,V Kohli,113
+1422137,Royal Challengers Bengaluru,F du Plessis,44
+1422137,Royal Challengers Bengaluru,GJ Maxwell,1
+1422137,Royal Challengers Bengaluru,Saurav Chauhan,9
+1422137,Royal Challengers Bengaluru,C Green,5
+1422137,Rajasthan Royals,YBK Jaiswal,0
+1422137,Rajasthan Royals,SV Samson,69
+1422137,Rajasthan Royals,JC Buttler,100
+1422137,Rajasthan Royals,R Parag,4
+1422137,Rajasthan Royals,Dhruv Jurel,2
+1422137,Rajasthan Royals,SO Hetmyer,11
+1422123,Gujarat Titans,WP Saha,19
+1422123,Gujarat Titans,Shubman Gill,31
+1422123,Gujarat Titans,B Sai Sudharsan,45
+1422123,Gujarat Titans,Azmatullah Omarzai,17
+1422123,Gujarat Titans,DA Miller,12
+1422123,Gujarat Titans,V Shankar,6
+1422123,Gujarat Titans,R Tewatia,22
+1422123,Gujarat Titans,Rashid Khan,4
+1422123,Mumbai Indians,Ishan Kishan,0
+1422123,Mumbai Indians,Naman Dhir,20
+1422123,Mumbai Indians,RG Sharma,43
+1422123,Mumbai Indians,D Brevis,46
+1422123,Mumbai Indians,Tilak Varma,25
+1422123,Mumbai Indians,TH David,11
+1422123,Mumbai Indians,G Coetzee,1
+1422123,Mumbai Indians,HH Pandya,11
+1422123,Mumbai Indians,PP Chawla,0
+1422123,Mumbai Indians,JJ Bumrah,1
+1422123,Mumbai Indians,SZ Mulani,1
+1527675,Kolkata Knight Riders,AM Rahane,67
+1527675,Kolkata Knight Riders,FH Allen,37
+1527675,Kolkata Knight Riders,C Green,18
+1527675,Kolkata Knight Riders,A Raghuvanshi,51
+1527675,Kolkata Knight Riders,RK Singh,33
+1527675,Kolkata Knight Riders,Ramandeep Singh,4
+1527675,Mumbai Indians,RD Rickelton,81
+1527675,Mumbai Indians,RG Sharma,78
+1527675,Mumbai Indians,SA Yadav,16
+1527675,Mumbai Indians,Tilak Varma,20
+1527675,Mumbai Indians,HH Pandya,18
+1527675,Mumbai Indians,Naman Dhir,5
+1529300,Kolkata Knight Riders,AM Rahane,19
+1529300,Kolkata Knight Riders,FH Allen,18
+1529300,Kolkata Knight Riders,A Raghuvanshi,71
+1529300,Kolkata Knight Riders,C Green,32
+1529300,Kolkata Knight Riders,RK Singh,49
+1529300,Royal Challengers Bengaluru,JG Bethell,15
+1529300,Royal Challengers Bengaluru,V Kohli,105
+1529300,Royal Challengers Bengaluru,D Padikkal,39
+1529300,Royal Challengers Bengaluru,RM Patidar,11
+1529300,Royal Challengers Bengaluru,TH David,2
+1529300,Royal Challengers Bengaluru,JM Sharma,8
+1529310,Sunrisers Hyderabad,Abhishek Sharma,56
+1529310,Sunrisers Hyderabad,TM Head,26
+1529310,Sunrisers Hyderabad,Ishan Kishan,79
+1529310,Sunrisers Hyderabad,H Klaasen,51
+1529310,Sunrisers Hyderabad,Nithish Kumar Reddy,29
+1529310,Royal Challengers Bengaluru,VR Iyer,44
+1529310,Royal Challengers Bengaluru,V Kohli,15
+1529310,Royal Challengers Bengaluru,D Padikkal,21
+1529310,Royal Challengers Bengaluru,RM Patidar,56
+1529310,Royal Challengers Bengaluru,KH Pandya,41
+1529310,Royal Challengers Bengaluru,TH David,15
+1529304,Royal Challengers Bengaluru,JG Bethell,11
+1529304,Royal Challengers Bengaluru,V Kohli,58
+1529304,Royal Challengers Bengaluru,D Padikkal,45
+1529304,Royal Challengers Bengaluru,VR Iyer,73
+1529304,Royal Challengers Bengaluru,TH David,28
+1529304,Punjab Kings,Priyansh Arya,0
+1529304,Punjab Kings,C Connolly,37
+1529304,Punjab Kings,P Simran Singh,2
+1529304,Punjab Kings,SS Iyer,1
+1529304,Punjab Kings,Suryansh Shedge,35
+1529304,Punjab Kings,MP Stoinis,37
+1529304,Punjab Kings,Shashank Singh,56
+1529304,Punjab Kings,Azmatullah Omarzai,14
+1529304,Punjab Kings,Harpreet Brar,5
+1422127,Rajasthan Royals,YBK Jaiswal,5
+1422127,Rajasthan Royals,JC Buttler,11
+1422127,Rajasthan Royals,SV Samson,15
+1422127,Rajasthan Royals,R Parag,84
+1422127,Rajasthan Royals,R Ashwin,29
+1422127,Rajasthan Royals,Dhruv Jurel,20
+1422127,Rajasthan Royals,SO Hetmyer,14
+1422127,Delhi Capitals,DA Warner,49
+1422127,Delhi Capitals,MR Marsh,23
+1422127,Delhi Capitals,RK Bhui,0
+1422127,Delhi Capitals,RR Pant,28
+1422127,Delhi Capitals,T Stubbs,44
+1422127,Delhi Capitals,Abishek Porel,9
+1422127,Delhi Capitals,AR Patel,15
+1422133,Lucknow Super Giants,Q de Kock,81
+1422133,Lucknow Super Giants,KL Rahul,20
+1422133,Lucknow Super Giants,D Padikkal,6
+1422133,Lucknow Super Giants,MP Stoinis,24
+1422133,Lucknow Super Giants,N Pooran,40
+1422133,Lucknow Super Giants,A Badoni,0
+1422133,Royal Challengers Bengaluru,V Kohli,22
+1422133,Royal Challengers Bengaluru,F du Plessis,19
+1422133,Royal Challengers Bengaluru,RM Patidar,29
+1422133,Royal Challengers Bengaluru,GJ Maxwell,0
+1422133,Royal Challengers Bengaluru,C Green,9
+1422133,Royal Challengers Bengaluru,Anuj Rawat,11
+1422133,Royal Challengers Bengaluru,MK Lomror,33
+1422133,Royal Challengers Bengaluru,KD Karthik,4
+1422133,Royal Challengers Bengaluru,Mayank Dagar,0
+1422133,Royal Challengers Bengaluru,RJW Topley,3
+1422133,Royal Challengers Bengaluru,Mohammed Siraj,12
+1529264,Sunrisers Hyderabad,Abhishek Sharma,0
+1529264,Sunrisers Hyderabad,Ishan Kishan,91
+1529264,Sunrisers Hyderabad,TM Head,18
+1529264,Sunrisers Hyderabad,H Klaasen,40
+1529264,Sunrisers Hyderabad,Nithish Kumar Reddy,28
+1529264,Sunrisers Hyderabad,S Arora,24
+1529264,Sunrisers Hyderabad,Aniket Verma,6
+1529264,Rajasthan Royals,YBK Jaiswal,1
+1529264,Rajasthan Royals,V Suryavanshi,0
+1529264,Rajasthan Royals,Dhruv Jurel,0
+1529264,Rajasthan Royals,LG Pretorius,0
+1529264,Rajasthan Royals,RA Jadeja,45
+1529264,Rajasthan Royals,R Parag,4
+1529264,Rajasthan Royals,D Ferreira,69
+1529264,Rajasthan Royals,JC Archer,2
+1529264,Rajasthan Royals,TU Deshpande,25
+1529264,Rajasthan Royals,Ravi Bishnoi,0
+1529264,Rajasthan Royals,N Burger,3
+1529270,Sunrisers Hyderabad,Abhishek Sharma,59
+1529270,Sunrisers Hyderabad,TM Head,23
+1529270,Sunrisers Hyderabad,Ishan Kishan,0
+1529270,Sunrisers Hyderabad,H Klaasen,59
+1529270,Sunrisers Hyderabad,Aniket Verma,2
+1529270,Sunrisers Hyderabad,Nithish Kumar Reddy,12
+1529270,Sunrisers Hyderabad,S Arora,13
+1529270,Sunrisers Hyderabad,LS Livingstone,1
+1529270,Sunrisers Hyderabad,Shivang Kumar,12
+1529270,Sunrisers Hyderabad,PP Hinge,0
+1529270,Chennai Super Kings,SV Samson,7
+1529270,Chennai Super Kings,RD Gaikwad,19
+1529270,Chennai Super Kings,A Mhatre,30
+1529270,Chennai Super Kings,MW Short,34
+1529270,Chennai Super Kings,SN Khan,25
+1529270,Chennai Super Kings,D Brevis,0
+1529270,Chennai Super Kings,S Dube,21
+1529270,Chennai Super Kings,J Overton,16
+1529270,Chennai Super Kings,A Kamboj,13
+1529270,Chennai Super Kings,Noor Ahmad,1
+1529271,Rajasthan Royals,YBK Jaiswal,39
+1529271,Rajasthan Royals,V Suryavanshi,46
+1529271,Rajasthan Royals,Dhruv Jurel,5
+1529271,Rajasthan Royals,R Parag,12
+1529271,Rajasthan Royals,SO Hetmyer,15
+1529271,Rajasthan Royals,D Ferreira,7
+1529271,Rajasthan Royals,RA Jadeja,9
+1529271,Rajasthan Royals,JC Archer,8
+1529271,Rajasthan Royals,Ravi Bishnoi,0
+1529271,Rajasthan Royals,Brijesh Sharma,1
+1529271,Kolkata Knight Riders,TL Seifert,0
+1529271,Kolkata Knight Riders,A Raghuvanshi,10
+1529271,Kolkata Knight Riders,AM Rahane,0
+1529271,Kolkata Knight Riders,C Green,27
+1529271,Kolkata Knight Riders,R Powell,23
+1529271,Kolkata Knight Riders,RK Singh,53
+1529271,Kolkata Knight Riders,Ramandeep Singh,10
+1529271,Kolkata Knight Riders,AS Roy,29
+1529265,Chennai Super Kings,SV Samson,48
+1529265,Chennai Super Kings,RD Gaikwad,7
+1529265,Chennai Super Kings,A Mhatre,38
+1529265,Chennai Super Kings,D Brevis,41
+1529265,Chennai Super Kings,SN Khan,23
+1529265,Chennai Super Kings,S Dube,13
+1529265,Chennai Super Kings,J Overton,7
+1529265,Kolkata Knight Riders,FH Allen,1
+1529265,Kolkata Knight Riders,SP Narine,24
+1529265,Kolkata Knight Riders,AM Rahane,28
+1529265,Kolkata Knight Riders,A Raghuvanshi,27
+1529265,Kolkata Knight Riders,RK Singh,6
+1529265,Kolkata Knight Riders,C Green,0
+1529265,Kolkata Knight Riders,R Powell,31
+1529265,Kolkata Knight Riders,Ramandeep Singh,35
+1529265,Kolkata Knight Riders,AS Roy,1
+1422132,Mumbai Indians,Ishan Kishan,16
+1422132,Mumbai Indians,RG Sharma,0
+1422132,Mumbai Indians,Naman Dhir,0
+1422132,Mumbai Indians,D Brevis,0
+1422132,Mumbai Indians,Tilak Varma,32
+1422132,Mumbai Indians,HH Pandya,34
+1422132,Mumbai Indians,PP Chawla,3
+1422132,Mumbai Indians,TH David,17
+1422132,Mumbai Indians,G Coetzee,4
+1422132,Mumbai Indians,JJ Bumrah,8
+1422132,Mumbai Indians,Akash Madhwal,4
+1422132,Rajasthan Royals,YBK Jaiswal,10
+1422132,Rajasthan Royals,JC Buttler,13
+1422132,Rajasthan Royals,SV Samson,12
+1422132,Rajasthan Royals,R Parag,54
+1422132,Rajasthan Royals,R Ashwin,16
+1422132,Rajasthan Royals,SB Dubey,8
+1422126,Sunrisers Hyderabad,MA Agarwal,11
+1422126,Sunrisers Hyderabad,TM Head,62
+1422126,Sunrisers Hyderabad,Abhishek Sharma,63
+1422126,Sunrisers Hyderabad,AK Markram,42
+1422126,Sunrisers Hyderabad,H Klaasen,80
+1422126,Mumbai Indians,RG Sharma,26
+1422126,Mumbai Indians,Ishan Kishan,34
+1422126,Mumbai Indians,Naman Dhir,30
+1422126,Mumbai Indians,Tilak Varma,64
+1422126,Mumbai Indians,HH Pandya,24
+1422126,Mumbai Indians,TH David,42
+1422126,Mumbai Indians,R Shepherd,15
+1529305,Rajasthan Royals,YBK Jaiswal,12
+1529305,Rajasthan Royals,V Suryavanshi,46
+1529305,Rajasthan Royals,Dhruv Jurel,53
+1529305,Rajasthan Royals,R Parag,51
+1529305,Rajasthan Royals,D Ferreira,0
+1529305,Rajasthan Royals,Ravi Singh,4
+1529305,Rajasthan Royals,SB Dubey,5
+1529305,Rajasthan Royals,MD Shanaka,10
+1529305,Rajasthan Royals,JC Archer,2
+1529305,Rajasthan Royals,AF Milne,2
+1529305,Delhi Capitals,Abishek Porel,51
+1529305,Delhi Capitals,KL Rahul,56
+1529305,Delhi Capitals,SU Parakh,9
+1529305,Delhi Capitals,AR Patel,34
+1529305,Delhi Capitals,T Stubbs,4
+1529305,Delhi Capitals,DA Miller,9
+1529305,Delhi Capitals,Ashutosh Sharma,18
+1529311,Lucknow Super Giants,JP Inglis,72
+1529311,Lucknow Super Giants,AA Kulkarni,0
+1529311,Lucknow Super Giants,N Pooran,2
+1529311,Lucknow Super Giants,A Badoni,43
+1529311,Lucknow Super Giants,RR Pant,26
+1529311,Lucknow Super Giants,Abdul Samad,37
+1529311,Lucknow Super Giants,MD Choudhary,1
+1529311,Lucknow Super Giants,Arjun Tendulkar,5
+1529311,Punjab Kings,Priyansh Arya,0
+1529311,Punjab Kings,C Connolly,18
+1529311,Punjab Kings,P Simran Singh,69
+1529311,Punjab Kings,SS Iyer,101
+1529311,Punjab Kings,Suryansh Shedge,9
+1529307,Lucknow Super Giants,MR Marsh,96
+1529307,Lucknow Super Giants,JP Inglis,60
+1529307,Lucknow Super Giants,N Pooran,16
+1529307,Lucknow Super Giants,RR Pant,35
+1529307,Lucknow Super Giants,A Badoni,0
+1529307,Rajasthan Royals,YBK Jaiswal,43
+1529307,Rajasthan Royals,V Suryavanshi,93
+1529307,Rajasthan Royals,Dhruv Jurel,53
+1529307,Rajasthan Royals,LG Pretorius,7
+1529307,Rajasthan Royals,D Ferreira,16
+1529313,Delhi Capitals,Abishek Porel,22
+1529313,Delhi Capitals,KL Rahul,60
+1529313,Delhi Capitals,SU Parakh,24
+1529313,Delhi Capitals,AR Patel,39
+1529313,Delhi Capitals,DA Miller,28
+1529313,Delhi Capitals,Ashutosh Sharma,18
+1529313,Delhi Capitals,T Stubbs,0
+1529313,Kolkata Knight Riders,AM Rahane,63
+1529313,Kolkata Knight Riders,FH Allen,20
+1529313,Kolkata Knight Riders,MK Pandey,25
+1529313,Kolkata Knight Riders,C Green,2
+1529313,Kolkata Knight Riders,R Powell,29
+1529313,Kolkata Knight Riders,RK Singh,0
+1529313,Kolkata Knight Riders,T Dahiya,1
+1529313,Kolkata Knight Riders,AS Roy,9
+1529313,Kolkata Knight Riders,CV Varun,5
+1529313,Kolkata Knight Riders,Kartik Tyagi,0
+1529313,Kolkata Knight Riders,SR Dubey,4
+1535464,Rajasthan Royals,YBK Jaiswal,1
+1535464,Rajasthan Royals,V Suryavanshi,96
+1535464,Rajasthan Royals,Dhruv Jurel,7
+1535464,Rajasthan Royals,RA Jadeja,45
+1535464,Rajasthan Royals,R Parag,11
+1535464,Rajasthan Royals,MD Shanaka,3
+1535464,Rajasthan Royals,JC Archer,7
+1535464,Rajasthan Royals,D Ferreira,38
+1535464,Gujarat Titans,B Sai Sudharsan,58
+1535464,Gujarat Titans,Shubman Gill,104
+1535464,Gujarat Titans,JC Buttler,9
+1535464,Gujarat Titans,Washington Sundar,16
+1535464,Gujarat Titans,R Tewatia,17
+1422130,Sunrisers Hyderabad,MA Agarwal,16
+1422130,Sunrisers Hyderabad,TM Head,19
+1422130,Sunrisers Hyderabad,Abhishek Sharma,29
+1422130,Sunrisers Hyderabad,AK Markram,17
+1422130,Sunrisers Hyderabad,H Klaasen,24
+1422130,Sunrisers Hyderabad,Shahbaz Ahmed,22
+1422130,Sunrisers Hyderabad,Abdul Samad,29
+1422130,Sunrisers Hyderabad,Washington Sundar,0
+1422130,Sunrisers Hyderabad,PJ Cummins,2
+1422130,Gujarat Titans,WP Saha,25
+1422130,Gujarat Titans,Shubman Gill,36
+1422130,Gujarat Titans,B Sai Sudharsan,45
+1422130,Gujarat Titans,DA Miller,44
+1422130,Gujarat Titans,V Shankar,14
+1422124,Punjab Kings,S Dhawan,45
+1422124,Punjab Kings,JM Bairstow,8
+1422124,Punjab Kings,P Simran Singh,25
+1422124,Punjab Kings,LS Livingstone,17
+1422124,Punjab Kings,JM Sharma,27
+1422124,Punjab Kings,SM Curran,23
+1422124,Punjab Kings,Shashank Singh,21
+1422124,Punjab Kings,Harpreet Brar,2
+1422124,Royal Challengers Bengaluru,V Kohli,77
+1422124,Royal Challengers Bengaluru,F du Plessis,3
+1422124,Royal Challengers Bengaluru,C Green,3
+1422124,Royal Challengers Bengaluru,RM Patidar,18
+1422124,Royal Challengers Bengaluru,GJ Maxwell,3
+1422124,Royal Challengers Bengaluru,Anuj Rawat,11
+1422124,Royal Challengers Bengaluru,MK Lomror,17
+1422124,Royal Challengers Bengaluru,KD Karthik,28
+1529298,Punjab Kings,Priyansh Arya,56
+1529298,Punjab Kings,P Simran Singh,18
+1529298,Punjab Kings,SS Iyer,59
+1529298,Punjab Kings,C Connolly,38
+1529298,Punjab Kings,MP Stoinis,1
+1529298,Punjab Kings,Shashank Singh,0
+1529298,Punjab Kings,Suryansh Shedge,21
+1529298,Delhi Capitals,KL Rahul,9
+1529298,Delhi Capitals,Abishek Porel,5
+1529298,Delhi Capitals,SU Parakh,13
+1529298,Delhi Capitals,T Stubbs,12
+1529298,Delhi Capitals,AR Patel,56
+1529298,Delhi Capitals,DA Miller,51
+1529298,Delhi Capitals,Ashutosh Sharma,24
+1529298,Delhi Capitals,M Tiwari,18
+1529298,Delhi Capitals,Auqib Nabi,10
+1529273,Mumbai Indians,Q de Kock,13
+1529273,Mumbai Indians,DV Malewar,2
+1529273,Mumbai Indians,Naman Dhir,45
+1529273,Mumbai Indians,SA Yadav,15
+1529273,Mumbai Indians,Tilak Varma,101
+1529273,Mumbai Indians,HH Pandya,15
+1529273,Mumbai Indians,SE Rutherford,1
+1529273,Gujarat Titans,B Sai Sudharsan,0
+1529273,Gujarat Titans,JC Buttler,5
+1529273,Gujarat Titans,Shubman Gill,14
+1529273,Gujarat Titans,Washington Sundar,26
+1529273,Gujarat Titans,GD Phillips,6
+1529273,Gujarat Titans,R Tewatia,8
+1529273,Gujarat Titans,M Shahrukh Khan,17
+1529273,Gujarat Titans,Rashid Khan,4
+1529273,Gujarat Titans,K Rabada,12
+1529273,Gujarat Titans,Ashok Sharma,1
+1529273,Gujarat Titans,Mohammed Siraj,0
+1529267,Mumbai Indians,RD Rickelton,2
+1529267,Mumbai Indians,Q de Kock,112
+1529267,Mumbai Indians,SA Yadav,0
+1529267,Mumbai Indians,Naman Dhir,50
+1529267,Mumbai Indians,HH Pandya,14
+1529267,Mumbai Indians,SE Rutherford,1
+1529267,Mumbai Indians,Tilak Varma,8
+1529267,Punjab Kings,Priyansh Arya,15
+1529267,Punjab Kings,P Simran Singh,80
+1529267,Punjab Kings,C Connolly,17
+1529267,Punjab Kings,SS Iyer,66
+1529267,Punjab Kings,MP Stoinis,10
+1529266,Lucknow Super Giants,MR Marsh,40
+1529266,Lucknow Super Giants,AK Markram,12
+1529266,Lucknow Super Giants,RR Pant,1
+1529266,Lucknow Super Giants,N Pooran,1
+1529266,Lucknow Super Giants,A Badoni,38
+1529266,Lucknow Super Giants,Abdul Samad,0
+1529266,Lucknow Super Giants,MD Choudhary,39
+1529266,Lucknow Super Giants,GF Linde,7
+1529266,Lucknow Super Giants,Mohammed Shami,0
+1529266,Lucknow Super Giants,Avesh Khan,1
+1529266,Lucknow Super Giants,DS Rathi,0
+1529266,Royal Challengers Bengaluru,PD Salt,7
+1529266,Royal Challengers Bengaluru,V Kohli,49
+1529266,Royal Challengers Bengaluru,D Padikkal,10
+1529266,Royal Challengers Bengaluru,RM Patidar,27
+1529266,Royal Challengers Bengaluru,JM Sharma,23
+1529266,Royal Challengers Bengaluru,TH David,14
+1529266,Royal Challengers Bengaluru,R Shepherd,14
+1529272,Punjab Kings,Priyansh Arya,93
+1529272,Punjab Kings,P Simran Singh,0
+1529272,Punjab Kings,C Connolly,87
+1529272,Punjab Kings,SS Iyer,5
+1529272,Punjab Kings,MP Stoinis,29
+1529272,Punjab Kings,N Wadhera,13
+1529272,Punjab Kings,Shashank Singh,17
+1529272,Punjab Kings,M Jansen,1
+1529272,Lucknow Super Giants,MR Marsh,40
+1529272,Lucknow Super Giants,A Badoni,35
+1529272,Lucknow Super Giants,RR Pant,43
+1529272,Lucknow Super Giants,N Pooran,9
+1529272,Lucknow Super Giants,AK Markram,42
+1529272,Lucknow Super Giants,MD Choudhary,21
+1529272,Lucknow Super Giants,Himmat Singh,1
+1529299,Gujarat Titans,B Sai Sudharsan,61
+1529299,Gujarat Titans,Shubman Gill,5
+1529299,Gujarat Titans,JC Buttler,7
+1529299,Gujarat Titans,N Sindhu,22
+1529299,Gujarat Titans,Washington Sundar,50
+1529299,Gujarat Titans,JO Holder,11
+1529299,Gujarat Titans,R Tewatia,4
+1529299,Sunrisers Hyderabad,TM Head,0
+1529299,Sunrisers Hyderabad,Ishan Kishan,11
+1529299,Sunrisers Hyderabad,Abhishek Sharma,6
+1529299,Sunrisers Hyderabad,R Smaran,9
+1529299,Sunrisers Hyderabad,H Klaasen,14
+1529299,Sunrisers Hyderabad,S Arora,16
+1529299,Sunrisers Hyderabad,Nithish Kumar Reddy,2
+1529299,Sunrisers Hyderabad,PJ Cummins,19
+1529299,Sunrisers Hyderabad,Shivang Kumar,4
+1529299,Sunrisers Hyderabad,PP Hinge,3
+1529299,Sunrisers Hyderabad,E Malinga,0
+1422125,Chennai Super Kings,RD Gaikwad,46
+1422125,Chennai Super Kings,R Ravindra,46
+1422125,Chennai Super Kings,AM Rahane,12
+1422125,Chennai Super Kings,S Dube,51
+1422125,Chennai Super Kings,DJ Mitchell,24
+1422125,Chennai Super Kings,Sameer Rizvi,14
+1422125,Chennai Super Kings,RA Jadeja,7
+1422125,Gujarat Titans,WP Saha,21
+1422125,Gujarat Titans,Shubman Gill,8
+1422125,Gujarat Titans,B Sai Sudharsan,37
+1422125,Gujarat Titans,V Shankar,12
+1422125,Gujarat Titans,DA Miller,21
+1422125,Gujarat Titans,Azmatullah Omarzai,11
+1422125,Gujarat Titans,R Tewatia,6
+1422125,Gujarat Titans,Rashid Khan,1
+1422125,Gujarat Titans,UT Yadav,10
+1422125,Gujarat Titans,SH Johnson,5
+1422131,Delhi Capitals,PP Shaw,43
+1422131,Delhi Capitals,DA Warner,52
+1422131,Delhi Capitals,RR Pant,51
+1422131,Delhi Capitals,MR Marsh,18
+1422131,Delhi Capitals,T Stubbs,0
+1422131,Delhi Capitals,AR Patel,7
+1422131,Delhi Capitals,Abishek Porel,9
+1422131,Chennai Super Kings,RD Gaikwad,1
+1422131,Chennai Super Kings,R Ravindra,2
+1422131,Chennai Super Kings,AM Rahane,45
+1422131,Chennai Super Kings,DJ Mitchell,34
+1422131,Chennai Super Kings,S Dube,18
+1422131,Chennai Super Kings,Sameer Rizvi,0
+1422131,Chennai Super Kings,RA Jadeja,21
+1422131,Chennai Super Kings,MS Dhoni,37
+1422119,Royal Challengers Bengaluru,V Kohli,21
+1422119,Royal Challengers Bengaluru,F du Plessis,35
+1422119,Royal Challengers Bengaluru,RM Patidar,0
+1422119,Royal Challengers Bengaluru,GJ Maxwell,0
+1422119,Royal Challengers Bengaluru,C Green,18
+1422119,Royal Challengers Bengaluru,Anuj Rawat,48
+1422119,Royal Challengers Bengaluru,KD Karthik,38
+1422119,Chennai Super Kings,RD Gaikwad,15
+1422119,Chennai Super Kings,R Ravindra,37
+1422119,Chennai Super Kings,AM Rahane,27
+1422119,Chennai Super Kings,DJ Mitchell,22
+1422119,Chennai Super Kings,S Dube,34
+1422119,Chennai Super Kings,RA Jadeja,25
+1535465,Gujarat Titans,B Sai Sudharsan,12
+1535465,Gujarat Titans,Shubman Gill,10
+1535465,Gujarat Titans,N Sindhu,20
+1535465,Gujarat Titans,JC Buttler,19
+1535465,Gujarat Titans,Washington Sundar,50
+1535465,Gujarat Titans,Arshad Khan,15
+1535465,Gujarat Titans,R Tewatia,7
+1535465,Gujarat Titans,JO Holder,7
+1535465,Gujarat Titans,Rashid Khan,7
+1535465,Gujarat Titans,K Rabada,3
+1535465,Royal Challengers Bengaluru,VR Iyer,32
+1535465,Royal Challengers Bengaluru,V Kohli,75
+1535465,Royal Challengers Bengaluru,D Padikkal,1
+1535465,Royal Challengers Bengaluru,RM Patidar,15
+1535465,Royal Challengers Bengaluru,KH Pandya,1
+1535465,Royal Challengers Bengaluru,TH David,24
+1535465,Royal Challengers Bengaluru,JM Sharma,11
+1529312,Rajasthan Royals,YBK Jaiswal,27
+1529312,Rajasthan Royals,V Suryavanshi,4
+1529312,Rajasthan Royals,Dhruv Jurel,38
+1529312,Rajasthan Royals,R Parag,14
+1529312,Rajasthan Royals,MD Shanaka,29
+1529312,Rajasthan Royals,D Ferreira,18
+1529312,Rajasthan Royals,JC Archer,32
+1529312,Rajasthan Royals,SB Dubey,5
+1529312,Rajasthan Royals,RA Jadeja,19
+1529312,Rajasthan Royals,N Burger,10
+1529312,Mumbai Indians,RG Sharma,0
+1529312,Mumbai Indians,Naman Dhir,6
+1529312,Mumbai Indians,RD Rickelton,12
+1529312,Mumbai Indians,SA Yadav,60
+1529312,Mumbai Indians,Tilak Varma,3
+1529312,Mumbai Indians,WG Jacks,33
+1529312,Mumbai Indians,HH Pandya,34
+1529312,Mumbai Indians,C Bosch,2
+1529312,Mumbai Indians,SN Thakur,10
+1529312,Mumbai Indians,DL Chahar,8
+1529312,Mumbai Indians,AM Ghazanfar,2
+1529306,Chennai Super Kings,SV Samson,27
+1529306,Chennai Super Kings,RD Gaikwad,15
+1529306,Chennai Super Kings,Urvil Patel,13
+1529306,Chennai Super Kings,Kartik Sharma,32
+1529306,Chennai Super Kings,D Brevis,44
+1529306,Chennai Super Kings,S Dube,26
+1529306,Chennai Super Kings,PR Veer,11
+1529306,Chennai Super Kings,AJ Hosein,3
+1529306,Sunrisers Hyderabad,Abhishek Sharma,26
+1529306,Sunrisers Hyderabad,TM Head,6
+1529306,Sunrisers Hyderabad,Ishan Kishan,70
+1529306,Sunrisers Hyderabad,H Klaasen,47
+1529306,Sunrisers Hyderabad,Nithish Kumar Reddy,11
+1529306,Sunrisers Hyderabad,S Arora,10
+1529306,Sunrisers Hyderabad,R Smaran,5
+1426287,Chennai Super Kings,AM Rahane,29
+1426287,Chennai Super Kings,RD Gaikwad,62
+1426287,Chennai Super Kings,S Dube,0
+1426287,Chennai Super Kings,RA Jadeja,2
+1426287,Chennai Super Kings,Sameer Rizvi,21
+1426287,Chennai Super Kings,MM Ali,15
+1426287,Chennai Super Kings,MS Dhoni,14
+1426287,Chennai Super Kings,DJ Mitchell,1
+1426287,Punjab Kings,P Simran Singh,13
+1426287,Punjab Kings,JM Bairstow,46
+1426287,Punjab Kings,RR Rossouw,43
+1426287,Punjab Kings,Shashank Singh,25
+1426287,Punjab Kings,SM Curran,26
+1426293,Sunrisers Hyderabad,TM Head,48
+1426293,Sunrisers Hyderabad,Abhishek Sharma,11
+1426293,Sunrisers Hyderabad,MA Agarwal,5
+1426293,Sunrisers Hyderabad,Nithish Kumar Reddy,20
+1426293,Sunrisers Hyderabad,H Klaasen,2
+1426293,Sunrisers Hyderabad,M Jansen,17
+1426293,Sunrisers Hyderabad,Shahbaz Ahmed,10
+1426293,Sunrisers Hyderabad,Abdul Samad,3
+1426293,Sunrisers Hyderabad,PJ Cummins,35
+1426293,Sunrisers Hyderabad,Sanvir Singh,8
+1426293,Mumbai Indians,Ishan Kishan,9
+1426293,Mumbai Indians,RG Sharma,4
+1426293,Mumbai Indians,Naman Dhir,0
+1426293,Mumbai Indians,SA Yadav,102
+1426293,Mumbai Indians,Tilak Varma,37
+1426278,Delhi Capitals,PP Shaw,11
+1426278,Delhi Capitals,J Fraser-McGurk,23
+1426278,Delhi Capitals,AR Patel,66
+1426278,Delhi Capitals,SD Hope,5
+1426278,Delhi Capitals,RR Pant,88
+1426278,Delhi Capitals,T Stubbs,26
+1426278,Gujarat Titans,WP Saha,39
+1426278,Gujarat Titans,Shubman Gill,6
+1426278,Gujarat Titans,B Sai Sudharsan,65
+1426278,Gujarat Titans,Azmatullah Omarzai,1
+1426278,Gujarat Titans,DA Miller,55
+1426278,Gujarat Titans,M Shahrukh Khan,8
+1426278,Gujarat Titans,R Tewatia,4
+1426278,Gujarat Titans,Rashid Khan,21
+1426278,Gujarat Titans,R Sai Kishore,13
+1473480,Chennai Super Kings,SK Rasheed,0
+1473480,Chennai Super Kings,SM Curran,9
+1473480,Chennai Super Kings,A Mhatre,30
+1473480,Chennai Super Kings,RA Jadeja,21
+1473480,Chennai Super Kings,D Brevis,42
+1473480,Chennai Super Kings,S Dube,12
+1473480,Chennai Super Kings,DJ Hooda,22
+1473480,Chennai Super Kings,MS Dhoni,6
+1473480,Chennai Super Kings,A Kamboj,2
+1473480,Chennai Super Kings,Noor Ahmad,2
+1473480,Chennai Super Kings,KK Ahmed,1
+1473480,Sunrisers Hyderabad,Abhishek Sharma,0
+1473480,Sunrisers Hyderabad,Ishan Kishan,44
+1473480,Sunrisers Hyderabad,TM Head,19
+1473480,Sunrisers Hyderabad,H Klaasen,7
+1473480,Sunrisers Hyderabad,Aniket Verma,19
+1473480,Sunrisers Hyderabad,PHKD Mendis,32
+1473480,Sunrisers Hyderabad,Nithish Kumar Reddy,19
+1473494,Kolkata Knight Riders,Rahmanullah Gurbaz,11
+1473494,Kolkata Knight Riders,AM Rahane,48
+1473494,Kolkata Knight Riders,SP Narine,26
+1473494,Kolkata Knight Riders,A Raghuvanshi,1
+1473494,Kolkata Knight Riders,MK Pandey,36
+1473494,Kolkata Knight Riders,AD Russell,38
+1473494,Kolkata Knight Riders,RK Singh,9
+1473494,Kolkata Knight Riders,Ramandeep Singh,4
+1473494,Chennai Super Kings,A Mhatre,0
+1473494,Chennai Super Kings,Urvil Patel,31
+1473494,Chennai Super Kings,DP Conway,0
+1473494,Chennai Super Kings,R Ashwin,8
+1473494,Chennai Super Kings,RA Jadeja,19
+1473494,Chennai Super Kings,S Dube,45
+1473494,Chennai Super Kings,D Brevis,52
+1473494,Chennai Super Kings,MS Dhoni,17
+1473494,Chennai Super Kings,Noor Ahmad,2
+1473494,Chennai Super Kings,A Kamboj,4
+1473443,Rajasthan Royals,YBK Jaiswal,29
+1473443,Rajasthan Royals,SV Samson,13
+1473443,Rajasthan Royals,R Parag,25
+1473443,Rajasthan Royals,N Rana,8
+1473443,Rajasthan Royals,PWH de Silva,4
+1473443,Rajasthan Royals,Dhruv Jurel,33
+1473443,Rajasthan Royals,SB Dubey,9
+1473443,Rajasthan Royals,SO Hetmyer,7
+1473443,Rajasthan Royals,JC Archer,16
+1473443,Rajasthan Royals,M Theekshana,1
+1473443,Rajasthan Royals,TU Deshpande,2
+1473443,Kolkata Knight Riders,MM Ali,5
+1473443,Kolkata Knight Riders,Q de Kock,97
+1473443,Kolkata Knight Riders,AM Rahane,18
+1473443,Kolkata Knight Riders,A Raghuvanshi,22
+1473457,Sunrisers Hyderabad,Abhishek Sharma,18
+1473457,Sunrisers Hyderabad,TM Head,8
+1473457,Sunrisers Hyderabad,Ishan Kishan,17
+1473457,Sunrisers Hyderabad,Nithish Kumar Reddy,31
+1473457,Sunrisers Hyderabad,H Klaasen,27
+1473457,Sunrisers Hyderabad,Aniket Verma,18
+1473457,Sunrisers Hyderabad,PHKD Mendis,1
+1473457,Sunrisers Hyderabad,PJ Cummins,22
+1473457,Sunrisers Hyderabad,Simarjeet Singh,0
+1473457,Sunrisers Hyderabad,Mohammed Shami,6
+1473457,Gujarat Titans,B Sai Sudharsan,5
+1473457,Gujarat Titans,Shubman Gill,61
+1473457,Gujarat Titans,JC Buttler,0
+1473457,Gujarat Titans,Washington Sundar,49
+1473457,Gujarat Titans,SE Rutherford,35
+1473456,Lucknow Super Giants,AK Markram,47
+1473456,Lucknow Super Giants,MR Marsh,81
+1473456,Lucknow Super Giants,N Pooran,87
+1473456,Lucknow Super Giants,Abdul Samad,6
+1473456,Lucknow Super Giants,DA Miller,4
+1473456,Kolkata Knight Riders,Q de Kock,15
+1473456,Kolkata Knight Riders,SP Narine,30
+1473456,Kolkata Knight Riders,AM Rahane,61
+1473456,Kolkata Knight Riders,VR Iyer,45
+1473456,Kolkata Knight Riders,Ramandeep Singh,1
+1473456,Kolkata Knight Riders,A Raghuvanshi,5
+1473456,Kolkata Knight Riders,RK Singh,38
+1473456,Kolkata Knight Riders,AD Russell,7
+1473456,Kolkata Knight Riders,Harshit Rana,10
+1473442,Punjab Kings,Priyansh Arya,47
+1473442,Punjab Kings,P Simran Singh,5
+1473442,Punjab Kings,SS Iyer,97
+1473442,Punjab Kings,Azmatullah Omarzai,16
+1473442,Punjab Kings,GJ Maxwell,0
+1473442,Punjab Kings,MP Stoinis,20
+1473442,Punjab Kings,Shashank Singh,44
+1473442,Gujarat Titans,B Sai Sudharsan,74
+1473442,Gujarat Titans,Shubman Gill,33
+1473442,Gujarat Titans,JC Buttler,54
+1473442,Gujarat Titans,SE Rutherford,46
+1473442,Gujarat Titans,R Tewatia,6
+1473442,Gujarat Titans,Arshad Khan,1
+1473442,Gujarat Titans,M Shahrukh Khan,6
+1473495,Punjab Kings,Priyansh Arya,70
+1473495,Punjab Kings,P Simran Singh,50
+1473481,Punjab Kings,Priyansh Arya,69
+1473481,Punjab Kings,P Simran Singh,83
+1473481,Punjab Kings,SS Iyer,25
+1473481,Punjab Kings,GJ Maxwell,7
+1473481,Punjab Kings,M Jansen,3
+1473481,Punjab Kings,JP Inglis,11
+1473481,Kolkata Knight Riders,Rahmanullah Gurbaz,1
+1473481,Kolkata Knight Riders,SP Narine,4
+1426279,Royal Challengers Bengaluru,V Kohli,51
+1426279,Royal Challengers Bengaluru,F du Plessis,25
+1426279,Royal Challengers Bengaluru,WG Jacks,6
+1426279,Royal Challengers Bengaluru,RM Patidar,50
+1426279,Royal Challengers Bengaluru,C Green,37
+1426279,Royal Challengers Bengaluru,MK Lomror,7
+1426279,Royal Challengers Bengaluru,KD Karthik,11
+1426279,Royal Challengers Bengaluru,Swapnil Singh,12
+1426279,Sunrisers Hyderabad,Abhishek Sharma,31
+1426279,Sunrisers Hyderabad,TM Head,1
+1426279,Sunrisers Hyderabad,AK Markram,7
+1426279,Sunrisers Hyderabad,Nithish Kumar Reddy,13
+1426279,Sunrisers Hyderabad,H Klaasen,7
+1426279,Sunrisers Hyderabad,Shahbaz Ahmed,40
+1426279,Sunrisers Hyderabad,Abdul Samad,10
+1426279,Sunrisers Hyderabad,PJ Cummins,31
+1426279,Sunrisers Hyderabad,B Kumar,13
+1426279,Sunrisers Hyderabad,JD Unadkat,8
+1426292,Kolkata Knight Riders,PD Salt,32
+1426292,Kolkata Knight Riders,SP Narine,81
+1426292,Kolkata Knight Riders,A Raghuvanshi,32
+1426292,Kolkata Knight Riders,AD Russell,12
+1426292,Kolkata Knight Riders,RK Singh,16
+1426292,Kolkata Knight Riders,SS Iyer,23
+1426292,Kolkata Knight Riders,Ramandeep Singh,25
+1426292,Kolkata Knight Riders,VR Iyer,1
+1426292,Lucknow Super Giants,KL Rahul,25
+1426292,Lucknow Super Giants,AA Kulkarni,9
+1426292,Lucknow Super Giants,MP Stoinis,36
+1426292,Lucknow Super Giants,DJ Hooda,5
+1426292,Lucknow Super Giants,N Pooran,10
+1426292,Lucknow Super Giants,A Badoni,15
+1426292,Lucknow Super Giants,AJ Turner,16
+1426292,Lucknow Super Giants,KH Pandya,5
+1426292,Lucknow Super Giants,Yudhvir Singh,7
+1426292,Lucknow Super Giants,Ravi Bishnoi,2
+1426286,Mumbai Indians,Ishan Kishan,32
+1426286,Mumbai Indians,RG Sharma,4
+1426286,Mumbai Indians,SA Yadav,10
+1426286,Mumbai Indians,Tilak Varma,7
+1426286,Mumbai Indians,HH Pandya,0
+1426286,Mumbai Indians,N Wadhera,46
+1426286,Mumbai Indians,TH David,35
+1426286,Mumbai Indians,Mohammad Nabi,1
+1426286,Mumbai Indians,G Coetzee,1
+1426286,Lucknow Super Giants,KL Rahul,28
+1426286,Lucknow Super Giants,AA Kulkarni,0
+1426286,Lucknow Super Giants,MP Stoinis,62
+1426286,Lucknow Super Giants,DJ Hooda,18
+1426286,Lucknow Super Giants,N Pooran,14
+1426286,Lucknow Super Giants,AJ Turner,5
+1426286,Lucknow Super Giants,A Badoni,6
+1426286,Lucknow Super Giants,KH Pandya,1
+1426290,Gujarat Titans,WP Saha,1
+1426290,Gujarat Titans,Shubman Gill,2
+1426290,Gujarat Titans,B Sai Sudharsan,6
+1426290,Gujarat Titans,M Shahrukh Khan,37
+1426290,Gujarat Titans,DA Miller,30
+1426290,Gujarat Titans,R Tewatia,35
+1426290,Gujarat Titans,Rashid Khan,18
+1426290,Gujarat Titans,V Shankar,10
+1426290,Gujarat Titans,MJ Suthar,1
+1426290,Gujarat Titans,MM Sharma,0
+1426290,Royal Challengers Bengaluru,V Kohli,42
+1426290,Royal Challengers Bengaluru,F du Plessis,64
+1426290,Royal Challengers Bengaluru,WG Jacks,1
+1426290,Royal Challengers Bengaluru,RM Patidar,2
+1426290,Royal Challengers Bengaluru,GJ Maxwell,4
+1426290,Royal Challengers Bengaluru,C Green,1
+1426290,Royal Challengers Bengaluru,KD Karthik,21
+1426290,Royal Challengers Bengaluru,Swapnil Singh,15
+1426284,Chennai Super Kings,AM Rahane,9
+1426284,Chennai Super Kings,RD Gaikwad,98
+1426284,Chennai Super Kings,DJ Mitchell,52
+1426284,Chennai Super Kings,S Dube,39
+1426284,Chennai Super Kings,MS Dhoni,5
+1426284,Sunrisers Hyderabad,TM Head,13
+1426284,Sunrisers Hyderabad,Abhishek Sharma,15
+1426284,Sunrisers Hyderabad,Anmolpreet Singh,0
+1426284,Sunrisers Hyderabad,AK Markram,32
+1426284,Sunrisers Hyderabad,Nithish Kumar Reddy,15
+1426284,Sunrisers Hyderabad,H Klaasen,20
+1426284,Sunrisers Hyderabad,Abdul Samad,19
+1426284,Sunrisers Hyderabad,Shahbaz Ahmed,7
+1426284,Sunrisers Hyderabad,PJ Cummins,5
+1426284,Sunrisers Hyderabad,B Kumar,4
+1426284,Sunrisers Hyderabad,JD Unadkat,1
+1473508,Punjab Kings,Priyansh Arya,7
+1473508,Punjab Kings,P Simran Singh,18
+1473508,Punjab Kings,JP Inglis,4
+1473508,Punjab Kings,SS Iyer,2
+1473508,Punjab Kings,N Wadhera,8
+1473508,Punjab Kings,MP Stoinis,26
+1473508,Punjab Kings,Shashank Singh,3
+1473508,Punjab Kings,Musheer Khan,0
+1473508,Punjab Kings,Azmatullah Omarzai,18
+1473508,Punjab Kings,Harpreet Brar,4
+1473508,Punjab Kings,KA Jamieson,0
+1473508,Royal Challengers Bengaluru,PD Salt,56
+1473508,Royal Challengers Bengaluru,V Kohli,12
+1473508,Royal Challengers Bengaluru,MA Agarwal,19
+1473508,Royal Challengers Bengaluru,RM Patidar,15
+1473497,Punjab Kings,Priyansh Arya,9
+1473497,Punjab Kings,P Simran Singh,21
+1473497,Punjab Kings,MJ Owen,0
+1473497,Punjab Kings,SS Iyer,30
+1473497,Punjab Kings,N Wadhera,70
+1473497,Punjab Kings,Shashank Singh,59
+1473497,Punjab Kings,Azmatullah Omarzai,21
+1473497,Rajasthan Royals,YBK Jaiswal,50
+1473497,Rajasthan Royals,V Suryavanshi,40
+1473497,Rajasthan Royals,SV Samson,20
+1473497,Rajasthan Royals,R Parag,13
+1473497,Rajasthan Royals,Dhruv Jurel,53
+1473497,Rajasthan Royals,SO Hetmyer,11
+1473497,Rajasthan Royals,SB Dubey,7
+1473497,Rajasthan Royals,PWH de Silva,0
+1473497,Rajasthan Royals,KT Maphaka,8
+1473483,Delhi Capitals,Abishek Porel,28
+1473483,Delhi Capitals,F du Plessis,22
+1473483,Delhi Capitals,KK Nair,4
+1473483,Delhi Capitals,KL Rahul,41
+1473483,Delhi Capitals,AR Patel,15
+1473483,Delhi Capitals,T Stubbs,34
+1473483,Delhi Capitals,Ashutosh Sharma,2
+1473483,Delhi Capitals,V Nigam,12
+1473483,Delhi Capitals,PVD Chameera,0
+1473483,Royal Challengers Bengaluru,JG Bethell,12
+1473483,Royal Challengers Bengaluru,V Kohli,51
+1473483,Royal Challengers Bengaluru,D Padikkal,0
+1473483,Royal Challengers Bengaluru,RM Patidar,6
+1473483,Royal Challengers Bengaluru,KH Pandya,73
+1473483,Royal Challengers Bengaluru,TH David,19
+1473468,Punjab Kings,Priyansh Arya,22
+1473468,Punjab Kings,P Simran Singh,30
+1473468,Punjab Kings,SS Iyer,0
+1473468,Punjab Kings,JP Inglis,2
+1473468,Punjab Kings,N Wadhera,10
+1473468,Punjab Kings,GJ Maxwell,7
+1473468,Punjab Kings,Suryansh Shedge,4
+1473468,Punjab Kings,Shashank Singh,18
+1473468,Punjab Kings,M Jansen,1
+1473468,Punjab Kings,XC Bartlett,11
+1473468,Punjab Kings,Arshdeep Singh,1
+1473468,Kolkata Knight Riders,Q de Kock,2
+1473468,Kolkata Knight Riders,SP Narine,5
+1473468,Kolkata Knight Riders,A Raghuvanshi,37
+1473468,Kolkata Knight Riders,AM Rahane,17
+1473468,Kolkata Knight Riders,VR Iyer,7
+1473468,Kolkata Knight Riders,RK Singh,2
+1473468,Kolkata Knight Riders,AD Russell,17
+1473468,Kolkata Knight Riders,Ramandeep Singh,0
+1473468,Kolkata Knight Riders,Harshit Rana,3
+1473468,Kolkata Knight Riders,VG Arora,0
+1473454,Delhi Capitals,J Fraser-McGurk,0
+1473454,Delhi Capitals,Abishek Porel,33
+1473454,Delhi Capitals,KL Rahul,77
+1473454,Delhi Capitals,AR Patel,21
+1473454,Delhi Capitals,Sameer Rizvi,20
+1473454,Delhi Capitals,T Stubbs,24
+1473454,Delhi Capitals,Ashutosh Sharma,1
+1473454,Delhi Capitals,V Nigam,1
+1473454,Chennai Super Kings,R Ravindra,3
+1473454,Chennai Super Kings,DP Conway,13
+1473454,Chennai Super Kings,RD Gaikwad,5
+1473454,Chennai Super Kings,V Shankar,69
+1473454,Chennai Super Kings,S Dube,18
+1473454,Chennai Super Kings,RA Jadeja,2
+1473454,Chennai Super Kings,MS Dhoni,30
+1473440,Mumbai Indians,RG Sharma,0
+1473440,Mumbai Indians,WG Jacks,11
+1473440,Mumbai Indians,RD Rickelton,13
+1473440,Mumbai Indians,SA Yadav,29
+1473440,Mumbai Indians,Tilak Varma,31
+1473440,Mumbai Indians,R Minz,3
+1473440,Mumbai Indians,Naman Dhir,17
+1473440,Mumbai Indians,MJ Santner,11
+1473440,Mumbai Indians,DL Chahar,28
+1473440,Mumbai Indians,TA Boult,1
+1473440,Mumbai Indians,PVSN Raju,1
+1473440,Chennai Super Kings,R Ravindra,65
+1473440,Chennai Super Kings,RA Tripathi,2
+1473440,Chennai Super Kings,RD Gaikwad,53
+1473440,Chennai Super Kings,S Dube,9
+1473440,Chennai Super Kings,DJ Hooda,3
+1473440,Chennai Super Kings,SM Curran,4
+1473440,Chennai Super Kings,RA Jadeja,17
+1473440,Chennai Super Kings,MS Dhoni,0
+1473441,Lucknow Super Giants,AK Markram,15
+1473441,Lucknow Super Giants,MR Marsh,72
+1473441,Lucknow Super Giants,N Pooran,75
+1473441,Lucknow Super Giants,RR Pant,0
+1473441,Lucknow Super Giants,DA Miller,27
+1473441,Lucknow Super Giants,A Badoni,4
+1473441,Lucknow Super Giants,SN Thakur,0
+1473441,Lucknow Super Giants,Shahbaz Ahmed,9
+1473441,Lucknow Super Giants,Ravi Bishnoi,0
+1473441,Delhi Capitals,J Fraser-McGurk,1
+1473441,Delhi Capitals,F du Plessis,29
+1473441,Delhi Capitals,Abishek Porel,0
+1473441,Delhi Capitals,Sameer Rizvi,4
+1473441,Delhi Capitals,AR Patel,22
+1473441,Delhi Capitals,T Stubbs,34
+1473441,Delhi Capitals,Ashutosh Sharma,66
+1473441,Delhi Capitals,V Nigam,39
+1473441,Delhi Capitals,MA Starc,2
+1473441,Delhi Capitals,Kuldeep Yadav,5
+1473441,Delhi Capitals,MM Sharma,1
+1473455,Rajasthan Royals,YBK Jaiswal,67
+1473455,Rajasthan Royals,SV Samson,38
+1473455,Rajasthan Royals,R Parag,43
+1473455,Rajasthan Royals,N Rana,12
+1473455,Rajasthan Royals,SO Hetmyer,20
+1473455,Rajasthan Royals,Dhruv Jurel,13
+1473455,Punjab Kings,Priyansh Arya,0
+1473455,Punjab Kings,SS Iyer,10
+1473455,Punjab Kings,P Simran Singh,17
+1473455,Punjab Kings,MP Stoinis,1
+1473455,Punjab Kings,N Wadhera,62
+1473455,Punjab Kings,GJ Maxwell,30
+1473455,Punjab Kings,Suryansh Shedge,2
+1473455,Punjab Kings,Shashank Singh,10
+1473455,Punjab Kings,M Jansen,3
+1473455,Punjab Kings,Arshdeep Singh,1
+1473455,Punjab Kings,LH Ferguson,4
+1473469,Delhi Capitals,J Fraser-McGurk,9
+1473469,Delhi Capitals,Abishek Porel,49
+1473469,Delhi Capitals,KK Nair,0
+1473469,Delhi Capitals,KL Rahul,45
+1473469,Delhi Capitals,T Stubbs,40
+1473469,Delhi Capitals,AR Patel,34
+1473469,Delhi Capitals,Ashutosh Sharma,15
+1473469,Rajasthan Royals,YBK Jaiswal,51
+1473469,Rajasthan Royals,SV Samson,31
+1473469,Rajasthan Royals,R Parag,12
+1473469,Rajasthan Royals,N Rana,51
+1473469,Rajasthan Royals,Dhruv Jurel,26
+1473469,Rajasthan Royals,SO Hetmyer,21
+1473482,Mumbai Indians,RD Rickelton,58
+1473482,Mumbai Indians,RG Sharma,12
+1473482,Mumbai Indians,WG Jacks,29
+1473482,Mumbai Indians,SA Yadav,54
+1473482,Mumbai Indians,Tilak Varma,6
+1473482,Mumbai Indians,HH Pandya,5
+1473482,Mumbai Indians,Naman Dhir,25
+1473482,Mumbai Indians,C Bosch,20
+1473482,Mumbai Indians,DL Chahar,1
+1473482,Lucknow Super Giants,MR Marsh,34
+1473482,Lucknow Super Giants,AK Markram,9
+1473482,Lucknow Super Giants,N Pooran,27
+1473482,Lucknow Super Giants,RR Pant,4
+1473482,Lucknow Super Giants,A Badoni,35
+1473482,Lucknow Super Giants,DA Miller,24
+1473482,Lucknow Super Giants,Abdul Samad,2
+1473482,Lucknow Super Giants,Ravi Bishnoi,13
+1473482,Lucknow Super Giants,Avesh Khan,0
+1473482,Lucknow Super Giants,Prince Yadav,4
+1473482,Lucknow Super Giants,DS Rathi,1
+1473509,Mumbai Indians,RG Sharma,81
+1473509,Mumbai Indians,JM Bairstow,47
+1473509,Mumbai Indians,SA Yadav,33
+1473509,Mumbai Indians,Tilak Varma,25
+1473509,Mumbai Indians,HH Pandya,22
+1473509,Mumbai Indians,Naman Dhir,9
+1473509,Mumbai Indians,MJ Santner,0
+1473509,Gujarat Titans,B Sai Sudharsan,80
+1473509,Gujarat Titans,Shubman Gill,1
+1473509,Gujarat Titans,BKG Mendis,20
+1473509,Gujarat Titans,Washington Sundar,48
+1473509,Gujarat Titans,SE Rutherford,24
+1473509,Gujarat Titans,R Tewatia,16
+1473509,Gujarat Titans,M Shahrukh Khan,13
+1473509,Gujarat Titans,Rashid Khan,0
+1426285,Delhi Capitals,PP Shaw,13
+1426285,Delhi Capitals,J Fraser-McGurk,12
+1426285,Delhi Capitals,Abishek Porel,18
+1426285,Delhi Capitals,SD Hope,6
+1426285,Delhi Capitals,RR Pant,27
+1426285,Delhi Capitals,AR Patel,15
+1426285,Delhi Capitals,T Stubbs,4
+1426285,Delhi Capitals,Kumar Kushagra,1
+1426285,Delhi Capitals,Kuldeep Yadav,35
+1426285,Delhi Capitals,Rasikh Salam,8
+1426285,Delhi Capitals,LB Williams,1
+1426285,Kolkata Knight Riders,PD Salt,68
+1426285,Kolkata Knight Riders,SP Narine,15
+1426285,Kolkata Knight Riders,RK Singh,11
+1426285,Kolkata Knight Riders,SS Iyer,33
+1426285,Kolkata Knight Riders,VR Iyer,26
+1426291,Chennai Super Kings,AM Rahane,9
+1426291,Chennai Super Kings,RD Gaikwad,32
+1426291,Chennai Super Kings,DJ Mitchell,30
+1426291,Chennai Super Kings,S Dube,0
+1426291,Chennai Super Kings,MM Ali,17
+1426291,Chennai Super Kings,RA Jadeja,43
+1426291,Chennai Super Kings,MJ Santner,11
+1426291,Chennai Super Kings,SN Thakur,17
+1426291,Chennai Super Kings,MS Dhoni,0
+1426291,Chennai Super Kings,TU Deshpande,0
+1426291,Chennai Super Kings,RJ Gleeson,2
+1426291,Punjab Kings,P Simran Singh,30
+1426291,Punjab Kings,JM Bairstow,7
+1426291,Punjab Kings,RR Rossouw,0
+1426291,Punjab Kings,Shashank Singh,27
+1426291,Punjab Kings,SM Curran,7
+1426291,Punjab Kings,JM Sharma,0
+1426291,Punjab Kings,Ashutosh Sharma,3
+1426291,Punjab Kings,Harpreet Brar,17
+1426291,Punjab Kings,HV Patel,12
+1426291,Punjab Kings,RD Chahar,16
+1426291,Punjab Kings,K Rabada,11
+1426295,Lucknow Super Giants,KL Rahul,29
+1426295,Lucknow Super Giants,Q de Kock,2
+1426295,Lucknow Super Giants,MP Stoinis,3
+1426295,Lucknow Super Giants,KH Pandya,24
+1426295,Lucknow Super Giants,N Pooran,48
+1426295,Lucknow Super Giants,A Badoni,55
+1426295,Sunrisers Hyderabad,Abhishek Sharma,75
+1426295,Sunrisers Hyderabad,TM Head,89
+1426281,Delhi Capitals,J Fraser-McGurk,84
+1426281,Delhi Capitals,Abishek Porel,36
+1426281,Delhi Capitals,SD Hope,41
+1426281,Delhi Capitals,RR Pant,29
+1426281,Delhi Capitals,T Stubbs,48
+1426281,Delhi Capitals,AR Patel,11
+1426281,Mumbai Indians,Ishan Kishan,20
+1426281,Mumbai Indians,RG Sharma,8
+1426281,Mumbai Indians,SA Yadav,26
+1426281,Mumbai Indians,Tilak Varma,63
+1426281,Mumbai Indians,HH Pandya,46
+1426281,Mumbai Indians,N Wadhera,4
+1426281,Mumbai Indians,TH David,37
+1426281,Mumbai Indians,Mohammad Nabi,7
+1426281,Mumbai Indians,PP Chawla,10
+1426281,Mumbai Indians,L Wood,9
+1473492,Delhi Capitals,KK Nair,0
+1473492,Delhi Capitals,Abishek Porel,8
+1473492,Delhi Capitals,F du Plessis,3
+1473492,Delhi Capitals,KL Rahul,10
+1473492,Delhi Capitals,AR Patel,6
+1473492,Delhi Capitals,T Stubbs,41
+1473492,Delhi Capitals,V Nigam,18
+1473492,Delhi Capitals,Ashutosh Sharma,41
+1473492,Delhi Capitals,MA Starc,1
+1473486,Chennai Super Kings,SK Rasheed,11
+1473486,Chennai Super Kings,A Mhatre,7
+1473486,Chennai Super Kings,SM Curran,88
+1473486,Chennai Super Kings,RA Jadeja,17
+1473486,Chennai Super Kings,D Brevis,32
+1473486,Chennai Super Kings,S Dube,6
+1473486,Chennai Super Kings,MS Dhoni,11
+1473486,Chennai Super Kings,DJ Hooda,2
+1473486,Chennai Super Kings,A Kamboj,0
+1473486,Chennai Super Kings,Noor Ahmad,0
+1473486,Punjab Kings,Priyansh Arya,23
+1473486,Punjab Kings,P Simran Singh,54
+1473486,Punjab Kings,SS Iyer,72
+1473486,Punjab Kings,N Wadhera,5
+1473486,Punjab Kings,Shashank Singh,23
+1473486,Punjab Kings,JP Inglis,6
+1473486,Punjab Kings,Suryansh Shedge,1
+1473486,Punjab Kings,M Jansen,4
+1473451,Royal Challengers Bengaluru,PD Salt,14
+1473451,Royal Challengers Bengaluru,V Kohli,7
+1473451,Royal Challengers Bengaluru,D Padikkal,4
+1473451,Royal Challengers Bengaluru,RM Patidar,12
+1473451,Royal Challengers Bengaluru,LS Livingstone,54
+1473451,Royal Challengers Bengaluru,JM Sharma,33
+1473451,Royal Challengers Bengaluru,KH Pandya,5
+1473451,Royal Challengers Bengaluru,TH David,32
+1473451,Royal Challengers Bengaluru,B Kumar,1
+1473451,Gujarat Titans,B Sai Sudharsan,49
+1473451,Gujarat Titans,Shubman Gill,14
+1473451,Gujarat Titans,JC Buttler,73
+1473451,Gujarat Titans,SE Rutherford,30
+1473445,Royal Challengers Bengaluru,PD Salt,32
+1473445,Royal Challengers Bengaluru,V Kohli,31
+1473445,Royal Challengers Bengaluru,D Padikkal,27
+1473445,Royal Challengers Bengaluru,RM Patidar,51
+1473445,Royal Challengers Bengaluru,LS Livingstone,10
+1473445,Royal Challengers Bengaluru,JM Sharma,12
+1473445,Royal Challengers Bengaluru,TH David,22
+1473445,Royal Challengers Bengaluru,KH Pandya,0
+1473445,Royal Challengers Bengaluru,B Kumar,0
+1473445,Chennai Super Kings,R Ravindra,41
+1473445,Chennai Super Kings,RA Tripathi,5
+1473445,Chennai Super Kings,RD Gaikwad,0
+1473445,Chennai Super Kings,DJ Hooda,4
+1473445,Chennai Super Kings,SM Curran,8
+1473445,Chennai Super Kings,S Dube,19
+1473445,Chennai Super Kings,RA Jadeja,25
+1473445,Chennai Super Kings,R Ashwin,11
+1473445,Chennai Super Kings,MS Dhoni,30
+1473445,Chennai Super Kings,Noor Ahmad,0
+1473479,Royal Challengers Bengaluru,PD Salt,26
+1473479,Royal Challengers Bengaluru,V Kohli,70
+1473479,Royal Challengers Bengaluru,D Padikkal,50
+1473479,Royal Challengers Bengaluru,TH David,23
+1473479,Royal Challengers Bengaluru,RM Patidar,1
+1473479,Royal Challengers Bengaluru,JM Sharma,20
+1473479,Rajasthan Royals,YBK Jaiswal,49
+1473479,Rajasthan Royals,V Suryavanshi,16
+1473479,Rajasthan Royals,N Rana,28
+1473479,Rajasthan Royals,R Parag,22
+1473479,Rajasthan Royals,Dhruv Jurel,47
+1473479,Rajasthan Royals,SO Hetmyer,11
+1473479,Rajasthan Royals,SB Dubey,12
+1473479,Rajasthan Royals,JC Archer,0
+1473479,Rajasthan Royals,PWH de Silva,1
+1473479,Rajasthan Royals,TU Deshpande,1
+1473479,Rajasthan Royals,Fazalhaq Farooqi,2
+1473478,Sunrisers Hyderabad,TM Head,0
+1473478,Sunrisers Hyderabad,Abhishek Sharma,8
+1473478,Sunrisers Hyderabad,Ishan Kishan,1
+1473478,Sunrisers Hyderabad,Nithish Kumar Reddy,2
+1473478,Sunrisers Hyderabad,H Klaasen,71
+1473478,Sunrisers Hyderabad,Aniket Verma,12
+1473478,Sunrisers Hyderabad,A Manohar,43
+1473478,Sunrisers Hyderabad,PJ Cummins,1
+1473478,Sunrisers Hyderabad,HV Patel,1
+1473478,Mumbai Indians,RD Rickelton,11
+1473478,Mumbai Indians,RG Sharma,70
+1473478,Mumbai Indians,WG Jacks,22
+1473478,Mumbai Indians,SA Yadav,40
+1473478,Mumbai Indians,Tilak Varma,2
+1473444,Sunrisers Hyderabad,TM Head,47
+1473444,Sunrisers Hyderabad,Abhishek Sharma,6
+1473444,Sunrisers Hyderabad,Ishan Kishan,0
+1473444,Sunrisers Hyderabad,Nithish Kumar Reddy,32
+1473444,Sunrisers Hyderabad,H Klaasen,26
+1473444,Sunrisers Hyderabad,Aniket Verma,36
+1473444,Sunrisers Hyderabad,A Manohar,2
+1473444,Sunrisers Hyderabad,HV Patel,12
+1473444,Sunrisers Hyderabad,PJ Cummins,18
+1473444,Sunrisers Hyderabad,Mohammed Shami,1
+1473444,Sunrisers Hyderabad,Simarjeet Singh,3
+1473444,Lucknow Super Giants,MR Marsh,52
+1473444,Lucknow Super Giants,AK Markram,1
+1473444,Lucknow Super Giants,N Pooran,70
+1473444,Lucknow Super Giants,RR Pant,15
+1473444,Lucknow Super Giants,A Badoni,6
+1473444,Lucknow Super Giants,DA Miller,13
+1473444,Lucknow Super Giants,Abdul Samad,22
+1473450,Lucknow Super Giants,AK Markram,28
+1473450,Lucknow Super Giants,MR Marsh,0
+1473450,Lucknow Super Giants,N Pooran,44
+1473450,Lucknow Super Giants,RR Pant,2
+1473450,Lucknow Super Giants,A Badoni,41
+1473450,Lucknow Super Giants,DA Miller,19
+1473450,Lucknow Super Giants,Abdul Samad,27
+1473450,Lucknow Super Giants,SN Thakur,3
+1473450,Lucknow Super Giants,Avesh Khan,0
+1473450,Punjab Kings,Priyansh Arya,8
+1473450,Punjab Kings,P Simran Singh,69
+1473450,Punjab Kings,SS Iyer,52
+1473450,Punjab Kings,N Wadhera,43
+1473487,Mumbai Indians,RD Rickelton,61
+1473487,Mumbai Indians,RG Sharma,53
+1473487,Mumbai Indians,SA Yadav,48
+1473487,Mumbai Indians,HH Pandya,48
+1473487,Rajasthan Royals,YBK Jaiswal,13
+1473487,Rajasthan Royals,V Suryavanshi,0
+1473487,Rajasthan Royals,N Rana,9
+1473487,Rajasthan Royals,R Parag,16
+1473487,Rajasthan Royals,Dhruv Jurel,11
+1473487,Rajasthan Royals,SO Hetmyer,0
+1473487,Rajasthan Royals,SB Dubey,15
+1473487,Rajasthan Royals,JC Archer,30
+1473487,Rajasthan Royals,M Theekshana,2
+1473487,Rajasthan Royals,K Kartikeya,2
+1473487,Rajasthan Royals,Akash Madhwal,4
+1473493,Mumbai Indians,RD Rickelton,2
+1473493,Mumbai Indians,WG Jacks,53
+1473493,Mumbai Indians,RG Sharma,7
+1473493,Mumbai Indians,SA Yadav,35
+1473493,Mumbai Indians,Tilak Varma,7
+1473493,Mumbai Indians,HH Pandya,1
+1473493,Mumbai Indians,Naman Dhir,7
+1473493,Mumbai Indians,C Bosch,27
+1473493,Mumbai Indians,DL Chahar,8
+1473493,Mumbai Indians,KV Sharma,1
+1473493,Gujarat Titans,B Sai Sudharsan,5
+1473493,Gujarat Titans,Shubman Gill,43
+1473493,Gujarat Titans,JC Buttler,30
+1473493,Gujarat Titans,SE Rutherford,28
+1473493,Gujarat Titans,M Shahrukh Khan,6
+1473493,Gujarat Titans,R Tewatia,11
+1473493,Gujarat Titans,Rashid Khan,2
+1473493,Gujarat Titans,G Coetzee,12
+1473493,Gujarat Titans,Arshad Khan,1
+1426280,Kolkata Knight Riders,PD Salt,75
+1426280,Kolkata Knight Riders,SP Narine,71
+1426280,Kolkata Knight Riders,VR Iyer,39
+1426280,Kolkata Knight Riders,AD Russell,24
+1426280,Kolkata Knight Riders,SS Iyer,28
+1426280,Kolkata Knight Riders,RK Singh,5
+1426280,Kolkata Knight Riders,Ramandeep Singh,6
+1426280,Punjab Kings,P Simran Singh,54
+1426280,Punjab Kings,JM Bairstow,108
+1426280,Punjab Kings,RR Rossouw,26
+1426280,Punjab Kings,Shashank Singh,68
+1426294,Delhi Capitals,J Fraser-McGurk,50
+1426294,Delhi Capitals,Abishek Porel,65
+1426294,Delhi Capitals,SD Hope,1
+1426294,Delhi Capitals,AR Patel,15
+1426294,Delhi Capitals,RR Pant,15
+1426294,Delhi Capitals,T Stubbs,41
+1426294,Delhi Capitals,Gulbadin Naib,19
+1426294,Delhi Capitals,Rasikh Salam,9
+1426294,Delhi Capitals,Kuldeep Yadav,5
+1426294,Rajasthan Royals,YBK Jaiswal,4
+1426294,Rajasthan Royals,SV Samson,86
+1426294,Rajasthan Royals,JC Buttler,19
+1426294,Rajasthan Royals,R Parag,27
+1426294,Rajasthan Royals,SB Dubey,25
+1426294,Rajasthan Royals,R Powell,13
+1426294,Rajasthan Royals,D Ferreira,1
+1426294,Rajasthan Royals,R Ashwin,2
+1426294,Rajasthan Royals,TA Boult,2
+1426294,Rajasthan Royals,Avesh Khan,7
+1426282,Lucknow Super Giants,Q de Kock,8
+1426282,Lucknow Super Giants,MP Stoinis,0
+1426282,Lucknow Super Giants,KL Rahul,76
+1426282,Lucknow Super Giants,DJ Hooda,50
+1426282,Lucknow Super Giants,N Pooran,11
+1426282,Lucknow Super Giants,A Badoni,18
+1426282,Lucknow Super Giants,KH Pandya,15
+1426282,Rajasthan Royals,YBK Jaiswal,24
+1426282,Rajasthan Royals,JC Buttler,34
+1426282,Rajasthan Royals,SV Samson,71
+1426282,Rajasthan Royals,R Parag,14
+1426282,Rajasthan Royals,Dhruv Jurel,52
+1426296,Royal Challengers Bengaluru,V Kohli,92
+1426296,Royal Challengers Bengaluru,F du Plessis,9
+1426296,Royal Challengers Bengaluru,WG Jacks,12
+1426296,Royal Challengers Bengaluru,RM Patidar,55
+1426296,Royal Challengers Bengaluru,C Green,46
+1426296,Royal Challengers Bengaluru,KD Karthik,18
+1426296,Royal Challengers Bengaluru,MK Lomror,0
+1426296,Royal Challengers Bengaluru,Swapnil Singh,1
+1426296,Punjab Kings,P Simran Singh,6
+1426296,Punjab Kings,RR Rossouw,61
+1426296,Punjab Kings,JM Bairstow,27
+1426296,Punjab Kings,Shashank Singh,37
+1426296,Punjab Kings,JM Sharma,5
+1426296,Punjab Kings,LS Livingstone,0
+1426296,Punjab Kings,SM Curran,22
+1426296,Punjab Kings,Ashutosh Sharma,8
+1426296,Punjab Kings,RD Chahar,5
+1426296,Punjab Kings,HV Patel,0
+1426296,Punjab Kings,Arshdeep Singh,4
+1426269,Kolkata Knight Riders,PD Salt,10
+1426269,Kolkata Knight Riders,SP Narine,109
+1426269,Kolkata Knight Riders,A Raghuvanshi,30
+1426269,Kolkata Knight Riders,SS Iyer,11
+1426269,Kolkata Knight Riders,AD Russell,13
+1426269,Kolkata Knight Riders,RK Singh,20
+1426269,Kolkata Knight Riders,VR Iyer,8
+1426269,Kolkata Knight Riders,Ramandeep Singh,1
+1426269,Rajasthan Royals,YBK Jaiswal,19
+1426269,Rajasthan Royals,JC Buttler,107
+1426269,Rajasthan Royals,SV Samson,12
+1426269,Rajasthan Royals,R Parag,34
+1426269,Rajasthan Royals,Dhruv Jurel,2
+1426269,Rajasthan Royals,R Ashwin,8
+1426269,Rajasthan Royals,SO Hetmyer,0
+1426269,Rajasthan Royals,R Powell,26
+1426269,Rajasthan Royals,TA Boult,0
+1473485,Kolkata Knight Riders,Rahmanullah Gurbaz,26
+1473485,Kolkata Knight Riders,SP Narine,27
+1473485,Kolkata Knight Riders,AM Rahane,26
+1473485,Kolkata Knight Riders,A Raghuvanshi,44
+1473485,Kolkata Knight Riders,VR Iyer,7
+1473485,Kolkata Knight Riders,RK Singh,36
+1473485,Kolkata Knight Riders,AD Russell,17
+1473485,Kolkata Knight Riders,R Powell,5
+1473485,Kolkata Knight Riders,AS Roy,0
+1473485,Kolkata Knight Riders,Harshit Rana,0
+1473485,Kolkata Knight Riders,CV Varun,1
+1473485,Delhi Capitals,Abishek Porel,4
+1473485,Delhi Capitals,KK Nair,15
+1473485,Delhi Capitals,F du Plessis,62
+1473485,Delhi Capitals,KL Rahul,7
+1473485,Delhi Capitals,AR Patel,43
+1473485,Delhi Capitals,T Stubbs,1
+1473485,Delhi Capitals,V Nigam,38
+1473485,Delhi Capitals,Ashutosh Sharma,7
+1473485,Delhi Capitals,MA Starc,0
+1473485,Delhi Capitals,PVD Chameera,2
+1473485,Delhi Capitals,Kuldeep Yadav,1
+1473491,Punjab Kings,Priyansh Arya,1
+1473491,Punjab Kings,P Simran Singh,91
+1473491,Punjab Kings,JP Inglis,30
+1473491,Punjab Kings,SS Iyer,45
+1473491,Punjab Kings,N Wadhera,16
+1473491,Punjab Kings,Shashank Singh,33
+1473491,Punjab Kings,MP Stoinis,15
+1473491,Lucknow Super Giants,AK Markram,13
+1473491,Lucknow Super Giants,MR Marsh,0
+1473491,Lucknow Super Giants,N Pooran,6
+1473491,Lucknow Super Giants,RR Pant,18
+1473491,Lucknow Super Giants,A Badoni,74
+1473491,Lucknow Super Giants,DA Miller,11
+1473491,Lucknow Super Giants,Abdul Samad,45
+1473491,Lucknow Super Giants,Avesh Khan,19
+1473491,Lucknow Super Giants,Prince Yadav,1
+1473446,Gujarat Titans,B Sai Sudharsan,63
+1473446,Gujarat Titans,Shubman Gill,38
+1473446,Gujarat Titans,JC Buttler,39
+1473446,Gujarat Titans,M Shahrukh Khan,9
+1473446,Gujarat Titans,SE Rutherford,18
+1473446,Gujarat Titans,K Rabada,7
+1473446,Gujarat Titans,Rashid Khan,6
+1473446,Gujarat Titans,R Sai Kishore,1
+1473446,Mumbai Indians,RG Sharma,8
+1473446,Mumbai Indians,Tilak Varma,39
+1473446,Mumbai Indians,RD Rickelton,6
+1473446,Mumbai Indians,SA Yadav,48
+1473446,Mumbai Indians,R Minz,3
+1473446,Mumbai Indians,HH Pandya,11
+1473446,Mumbai Indians,Naman Dhir,18
+1473446,Mumbai Indians,MJ Santner,18
+1426309,Sunrisers Hyderabad,TM Head,0
+1426309,Sunrisers Hyderabad,RA Tripathi,55
+1426309,Sunrisers Hyderabad,Abhishek Sharma,3
+1426309,Sunrisers Hyderabad,Nithish Kumar Reddy,9
+1426309,Sunrisers Hyderabad,Shahbaz Ahmed,0
+1426309,Sunrisers Hyderabad,H Klaasen,32
+1426309,Sunrisers Hyderabad,Abdul Samad,16
+1426309,Sunrisers Hyderabad,Sanvir Singh,0
+1426309,Sunrisers Hyderabad,PJ Cummins,30
+1426309,Sunrisers Hyderabad,B Kumar,0
+1426309,Sunrisers Hyderabad,V Viyaskanth,7
+1426309,Kolkata Knight Riders,Rahmanullah Gurbaz,23
+1426309,Kolkata Knight Riders,SP Narine,21
+1426309,Kolkata Knight Riders,VR Iyer,51
+1426309,Kolkata Knight Riders,SS Iyer,58
+1473452,Kolkata Knight Riders,Q de Kock,1
+1473452,Kolkata Knight Riders,SP Narine,7
+1473452,Kolkata Knight Riders,AM Rahane,38
+1473452,Kolkata Knight Riders,A Raghuvanshi,50
+1473452,Kolkata Knight Riders,VR Iyer,60
+1473452,Kolkata Knight Riders,RK Singh,32
+1473452,Kolkata Knight Riders,AD Russell,1
+1473452,Sunrisers Hyderabad,TM Head,4
+1473452,Sunrisers Hyderabad,Ishan Kishan,2
+1473452,Sunrisers Hyderabad,Abhishek Sharma,2
+1473452,Sunrisers Hyderabad,PHKD Mendis,27
+1473452,Sunrisers Hyderabad,Nithish Kumar Reddy,19
+1473452,Sunrisers Hyderabad,H Klaasen,33
+1473452,Sunrisers Hyderabad,Aniket Verma,6
+1473452,Sunrisers Hyderabad,PJ Cummins,14
+1473452,Sunrisers Hyderabad,HV Patel,3
+1473452,Sunrisers Hyderabad,Simarjeet Singh,0
+1473452,Sunrisers Hyderabad,Mohammed Shami,2
+1473453,Lucknow Super Giants,MR Marsh,60
+1473453,Lucknow Super Giants,AK Markram,53
+1473453,Lucknow Super Giants,N Pooran,12
+1473453,Lucknow Super Giants,RR Pant,2
+1473453,Lucknow Super Giants,A Badoni,30
+1473453,Lucknow Super Giants,DA Miller,27
+1473453,Lucknow Super Giants,Abdul Samad,4
+1473453,Lucknow Super Giants,SN Thakur,5
+1473453,Lucknow Super Giants,Akash Deep,0
+1473453,Lucknow Super Giants,Avesh Khan,2
+1473453,Mumbai Indians,WG Jacks,5
+1473453,Mumbai Indians,RD Rickelton,10
+1473453,Mumbai Indians,Naman Dhir,46
+1473453,Mumbai Indians,SA Yadav,67
+1473453,Mumbai Indians,Tilak Varma,25
+1473453,Mumbai Indians,HH Pandya,28
+1473453,Mumbai Indians,MJ Santner,2
+1473447,Sunrisers Hyderabad,Abhishek Sharma,1
+1473447,Sunrisers Hyderabad,TM Head,22
+1473447,Sunrisers Hyderabad,Ishan Kishan,2
+1473447,Sunrisers Hyderabad,Nithish Kumar Reddy,0
+1473447,Sunrisers Hyderabad,Aniket Verma,74
+1473447,Sunrisers Hyderabad,H Klaasen,32
+1473447,Sunrisers Hyderabad,A Manohar,4
+1473447,Sunrisers Hyderabad,PJ Cummins,2
+1473447,Sunrisers Hyderabad,PWA Mulder,9
+1473447,Sunrisers Hyderabad,HV Patel,5
+1473447,Sunrisers Hyderabad,Mohammed Shami,1
+1473447,Delhi Capitals,J Fraser-McGurk,38
+1473447,Delhi Capitals,F du Plessis,50
+1473447,Delhi Capitals,Abishek Porel,34
+1473447,Delhi Capitals,KL Rahul,15
+1473447,Delhi Capitals,T Stubbs,21
+1473490,Kolkata Knight Riders,Rahmanullah Gurbaz,35
+1473490,Kolkata Knight Riders,SP Narine,11
+1473490,Kolkata Knight Riders,AM Rahane,30
+1473490,Kolkata Knight Riders,A Raghuvanshi,44
+1473490,Kolkata Knight Riders,AD Russell,57
+1473490,Kolkata Knight Riders,RK Singh,19
+1473490,Rajasthan Royals,YBK Jaiswal,34
+1473490,Rajasthan Royals,V Suryavanshi,4
+1473490,Rajasthan Royals,KS Rathore,0
+1473490,Rajasthan Royals,R Parag,95
+1473490,Rajasthan Royals,Dhruv Jurel,0
+1473490,Rajasthan Royals,PWH de Silva,0
+1473490,Rajasthan Royals,SO Hetmyer,29
+1473490,Rajasthan Royals,SB Dubey,25
+1473490,Rajasthan Royals,JC Archer,12
+1473484,Gujarat Titans,B Sai Sudharsan,39
+1473484,Gujarat Titans,Shubman Gill,84
+1473484,Gujarat Titans,JC Buttler,50
+1473484,Gujarat Titans,Washington Sundar,13
+1473484,Gujarat Titans,R Tewatia,9
+1473484,Gujarat Titans,M Shahrukh Khan,5
+1473484,Rajasthan Royals,YBK Jaiswal,70
+1473484,Rajasthan Royals,V Suryavanshi,101
+1473484,Rajasthan Royals,N Rana,4
+1473484,Rajasthan Royals,R Parag,32
+1426268,Sunrisers Hyderabad,Abhishek Sharma,34
+1426268,Sunrisers Hyderabad,TM Head,102
+1426268,Sunrisers Hyderabad,H Klaasen,67
+1426268,Sunrisers Hyderabad,AK Markram,32
+1426268,Sunrisers Hyderabad,Abdul Samad,37
+1426268,Royal Challengers Bengaluru,V Kohli,42
+1426268,Royal Challengers Bengaluru,F du Plessis,62
+1426268,Royal Challengers Bengaluru,WG Jacks,7
+1426268,Royal Challengers Bengaluru,RM Patidar,9
+1426268,Royal Challengers Bengaluru,KD Karthik,83
+1426268,Royal Challengers Bengaluru,Saurav Chauhan,0
+1426268,Royal Challengers Bengaluru,MK Lomror,19
+1426268,Royal Challengers Bengaluru,Anuj Rawat,25
+1426268,Royal Challengers Bengaluru,Vijaykumar Vyshak,1
+1426297,Gujarat Titans,B Sai Sudharsan,103
+1426297,Gujarat Titans,Shubman Gill,104
+1426297,Gujarat Titans,DA Miller,16
+1426297,Gujarat Titans,M Shahrukh Khan,2
+1426297,Chennai Super Kings,AM Rahane,1
+1426297,Chennai Super Kings,R Ravindra,1
+1426297,Chennai Super Kings,DJ Mitchell,63
+1426297,Chennai Super Kings,RD Gaikwad,0
+1426297,Chennai Super Kings,MM Ali,56
+1426297,Chennai Super Kings,S Dube,21
+1426297,Chennai Super Kings,RA Jadeja,18
+1426297,Chennai Super Kings,MS Dhoni,26
+1426297,Chennai Super Kings,MJ Santner,0
+1426297,Chennai Super Kings,SN Thakur,3
+1426283,Gujarat Titans,WP Saha,5
+1426283,Gujarat Titans,Shubman Gill,16
+1426283,Gujarat Titans,B Sai Sudharsan,84
+1426283,Gujarat Titans,M Shahrukh Khan,58
+1426283,Gujarat Titans,DA Miller,26
+1426283,Royal Challengers Bengaluru,V Kohli,70
+1426283,Royal Challengers Bengaluru,F du Plessis,24
+1426283,Royal Challengers Bengaluru,WG Jacks,100

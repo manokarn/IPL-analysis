@@ -1,0 +1,56 @@
+import os
+import csv
+
+batting = []
+
+for filename in os.listdir("ipl_male_csv"):
+
+    if filename.endswith(".csv"):
+
+        match_id = None
+        scores = {}
+
+        with open("ipl_male_csv/" + filename, "r") as file:
+            reader = csv.reader(file)
+
+            for row in reader:
+
+                if len(row) >= 3 and row[0] == "info":
+                    if row[1] == "match_id":
+                        match_id = row[2]
+
+                elif len(row) >= 9 and row[0] == "ball":
+
+                    team = row[3]
+                    player = row[4]
+                    runs = int(row[7])
+
+                    key = (team, player)
+
+                    if key not in scores:
+                        scores[key] = 0
+
+                    scores[key] += runs
+
+        if match_id is not None:
+            for (team, player), runs in scores.items():
+
+                batting.append({
+                    "Match_ID": match_id,
+                    "Team": team,
+                    "Player": player,
+                    "Runs": runs
+                })
+
+with open("batting.csv", "w", newline="") as file:
+
+    writer = csv.DictWriter(
+        file,
+        fieldnames=["Match_ID", "Team", "Player", "Runs"]
+    )
+
+    writer.writeheader()
+    writer.writerows(batting)
+
+print("Total batting records:", len(batting))
+print("Batting dataset created successfully!")
